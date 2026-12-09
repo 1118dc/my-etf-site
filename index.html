@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>統一投信全系列 ETF 持股追蹤</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; background: #f5f7fa; color: #1f2937; }
+    .container { max-width: 980px; margin: 0 auto; padding: 24px 16px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 16px; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    .meta { font-size: 0.9rem; color: #6b7280; }
+    .badge { background: #dbeafe; color: #1d4ed8; padding: 2px 10px; border-radius: 999px; font-weight: 600; font-size: 0.82rem; }
+    .box { background: #fff; border-radius: 12px; padding: 16px 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-bottom: 16px; }
+    .search-row, .filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    input[type="text"] { flex: 1; min-width: 200px; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 1rem; }
+    button { padding: 8px 16px; border: 1px solid #d1d5db; border-radius: 8px; background: #fff; color: #374151; font-size: 0.92rem; cursor: pointer; }
+    button.primary, button.active { background: #2563eb; border-color: #2563eb; color: #fff; }
+    .etf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+    .etf-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 6px; }
+    .etf-code { font-weight: 700; font-size: 1.05rem; }
+    .buy { color: #dc2626; font-weight: 600; }
+    .sell { color: #16a34a; font-weight: 600; }
+    .muted { color: #6b7280; font-size: 0.86rem; }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0; font-size: 0.83rem; }
+    .tag { background: #f3f4f6; padding: 2px 8px; border-radius: 6px; }
+    details summary { cursor: pointer; color: #2563eb; font-size: 0.9rem; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid #e5e7eb; }
+    th { color: #6b7280; font-weight: 600; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>統一投信全系列 ETF 持股追蹤</h1>
+      <div class="meta">
+        最新資料日：<span id="trade-date" class="badge">載入中...</span>
+        <span id="updated-at"></span>
+      </div>
+    </header>
+
+    <section class="box">
+      <strong>股票反查 ETF（輸入多檔看交集）</strong>
+      <div class="muted">輸入 1 檔代號（如 2330 或 NVDA），或用空白隔開多檔查詢同時持有的 ETF。</div>
+      <div class="search-row">
+        <input id="stock-input" type="text" placeholder="例如：2330 或 2330 2383" />
+        <button id="search-btn" class="primary">查詢</button>
+      </div>
+      <div id="search-result" style="margin-top: 12px;"></div>
+    </section>
+
+    <div class="filter-row" style="margin-bottom: 16px;">
+      <button class="filter-btn active" data-cat="all">全部 ETF</button>
+      <button class="filter-btn" data-cat="active">主動式 ETF</button>
+      <button class="filter-btn" data-cat="passive">被動式 ETF</button>
+    </div>
+
+    <section id="etf-list" class="etf-grid"></section>
+  </div>
+
+  <script>
+    let globalData = null;
+    let currentFilter = "all";
+
+    function formatSigned(num, unit = "") {
+      if (num > 0) return `<span class="buy">+${num}${unit}</span>`;
+      if (num < 0) return `<span class="sell">${num}${unit}</span>`;
+      return `<span class="muted">0${unit}</span>`;
+    }
+
+    function renderEtfs() {
+      if (!globalData) return;
+      const list = globalData.etfs.filter(e => currentFilter === "all" || e.category === currentFilter);
+      const container = document.getElementById("etf-list");
+
+      container.innerHTML = list.map(etf => {
+        const s = etf.summary;
+        const rows = etf.holdings.map(h => `
+          <tr>
+            <td>${h.name} <span class="muted">${h.code}</span></td>
+            <td class="num">${h.weight}%</td>
+            <td class="num">${formatSigned(h.diff_lots)}</td>
+            <td class="num">${formatSigned(h.est_trade_bn, " 億")}</td>
+          </tr>
+        `).join("");
+
+        return `
+          <div class="box" style="margin-bottom: 0;">
+            <div class="etf-top">
+              <span class="etf-code">${etf.etf_code} ${etf.etf_name}</span>
+              <span class="badge">${etf.data_date}</span>
+            </div>
+            <div class="muted" style="margin-bottom: 6px;">資產規模：約 ${etf.aum_bn.toLocaleString()} 億</div>
+            <div>持股淨買賣：${formatSigned(s.net_trade_bn, " 億")}</div>
+            <div class="tags">
+              <span class="tag">新進 ${s.counts.NEW}</span>
+              <span class="tag">加碼 ${s.counts.BUY}</span>
+              <span class="tag">減碼 ${s.counts.SELL}</span>
+              <span class="tag">出清 ${s.counts.EXIT}</span>
+            </div>
+            <details>
+              <summary>查看完整成分（${etf.holdings.length} 檔）</summary>
+              <table>
+                <thead>
+                  <tr><th>標的</th><th class="num">權重</th><th class="num">增減(張)</th><th class="num">估值</th></tr>
+                </thead>
+                <tbody>${rows}</tbody>
+              </table>
+            </details>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function searchStockIntersection() {
+      const raw = document.getElementById("stock-input").value.trim().toUpperCase();
+      const resultEl = document.getElementById("search-result");
+      if (!raw || !globalData) { resultEl.innerHTML = ""; return; }
+
+      const codes = [...new Set(raw.split(/[\s,，]+/).filter(Boolean))];
+      const index = globalData.stock_to_etf || {};
+
+      const lists = codes.map(code => index[code] || []);
+      let commonCodes = new Set(lists[0].map(item => item.etf_code));
+      for (let i = 1; i < lists.length; i++) {
+        const nextSet = new Set(lists[i].map(item => item.etf_code));
+        commonCodes = new Set([...commonCodes].filter(c => nextSet.has(c)));
+      }
+
+      if (commonCodes.size === 0) {
+        resultEl.innerHTML = `<div class="muted">目前沒有同時持有 ${codes.join("、")} 的統一 ETF。</div>`;
+        return;
+      }
+
+      const matched = [...commonCodes].map(etfCode => {
+        const etf = globalData.etfs.find(e => e.etf_code === etfCode);
+        return `<li><strong>${etf.etf_code} ${etf.etf_name}</strong>（資料日 ${etf.data_date}）</li>`;
+      }).join("");
+
+      resultEl.innerHTML = `<div>同時持有 <strong>${codes.join("、")}</strong> 的 ETF（共 ${commonCodes.size} 檔）：<ul>${matched}</ul></div>`;
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.dataset.cat;
+        renderEtfs();
+      });
+    });
+
+    async function init() {
+      try {
+        const resp = await fetch("./data/latest.json?t=" + Date.now());
+        if (!resp.ok) throw new Error("找不到 latest.json");
+        globalData = await resp.json();
+
+        document.getElementById("trade-date").textContent = globalData.trade_date;
+        document.getElementById("updated-at").textContent = `（更新於 ${globalData.updated_at}）`;
+        renderEtfs();
+      } catch (err) {
+        document.getElementById("trade-date").textContent = "尚未建立資料";
+        document.getElementById("etf-list").innerHTML = `<div class="box">請先執行 <code>python scripts/update_etf_data.py</code> 產生真實資料。</div>`;
+      }
+    }
+
+    document.getElementById("search-btn").addEventListener("click", searchStockIntersection);
+    document.getElementById("stock-input").addEventListener("keydown", e => { if (e.key === "Enter") searchStockIntersection(); });
+    init();
+  </script>
+</body>
+</html>
