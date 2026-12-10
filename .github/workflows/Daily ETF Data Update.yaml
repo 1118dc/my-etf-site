@@ -3,7 +3,7 @@ name: Daily ETF Data Update
 on:
   schedule:
     # 台灣時間 (UTC+8) 週一至週五 19:30、20:30、21:30 自動執行
-    - cron: "30 11,12,13 * * 1-5"
+    - cron: "30 1,3,5,11,12,13,14,15,16,17,18 * * 1-5"
   workflow_dispatch: # 允許隨時在 GitHub 網頁手動按按鈕執行
 
 permissions:
