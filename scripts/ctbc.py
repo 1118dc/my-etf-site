@@ -145,7 +145,7 @@ def fetch_all_etfs() -> list[dict[str, Any]]:
 
         try:
             data = fetch_single_etf(fid)
-            time.sleep(0.3)
+            time.sleep(1.0)
             if not data:
                 continue
             category = (

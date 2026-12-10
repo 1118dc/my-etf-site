@@ -1,7 +1,159 @@
 {
   "trade_date": "2026-12-10",
-  "updated_at": "2026-12-10 22:45:05",
+  "updated_at": "2026-12-11 00:36:13",
   "etfs": [
+    {
+      "etf_code": "0050",
+      "etf_name": "元大台灣卓越50",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 24284.02,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 677934004.0,
+          "curr_lots": 677934.0,
+          "diff_lots": 0.0,
+          "weight": 59.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 14327.57
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "curr_shares": 40906940.0,
+          "curr_lots": 40906.94,
+          "diff_lots": 0.0,
+          "weight": 6.4,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1554.18
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "curr_shares": 338840061.0,
+          "curr_lots": 338840.06,
+          "diff_lots": 0.0,
+          "weight": 2.98,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 723.66
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "curr_shares": 53571604.0,
+          "curr_lots": 53571.6,
+          "diff_lots": 0.0,
+          "weight": 2.31,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 560.96
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "curr_shares": 92075554.0,
+          "curr_lots": 92075.55,
+          "diff_lots": 0.0,
+          "weight": 2.04,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 495.39
+        }
+      ]
+    },
+    {
+      "etf_code": "0056",
+      "etf_name": "元大台灣高股息",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 7365.84,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "1303",
+          "name": "南亞",
+          "curr_shares": 281744668.0,
+          "curr_lots": 281744.67,
+          "diff_lots": 0.0,
+          "weight": 9.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 696.07
+        },
+        {
+          "code": "2880",
+          "name": "華南金",
+          "curr_shares": 775585787.0,
+          "curr_lots": 775585.79,
+          "diff_lots": 0.0,
+          "weight": 4.37,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 321.89
+        },
+        {
+          "code": "2890",
+          "name": "永豐金",
+          "curr_shares": 830255164.0,
+          "curr_lots": 830255.16,
+          "diff_lots": 0.0,
+          "weight": 4.12,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 303.47
+        },
+        {
+          "code": "2357",
+          "name": "華碩",
+          "curr_shares": 37901939.0,
+          "curr_lots": 37901.94,
+          "diff_lots": 0.0,
+          "weight": 3.95,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 290.95
+        },
+        {
+          "code": "2891",
+          "name": "中信金",
+          "curr_shares": 478886972.0,
+          "curr_lots": 478886.97,
+          "diff_lots": 0.0,
+          "weight": 3.92,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 288.74
+        }
+      ]
+    },
     {
       "etf_code": "00919",
       "etf_name": "群益台灣精選高息",
@@ -460,6 +612,38 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 12.51
+        }
+      ]
+    },
+    {
+      "etf_code": "00631L",
+      "etf_name": "元大ETF傘型證券投資信託基金之台灣50單日正向2倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 2716.74,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 43800000.0,
+          "curr_lots": 43800.0,
+          "diff_lots": 0.0,
+          "weight": 34.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 924.23
         }
       ]
     },
@@ -4054,6 +4238,234 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.7
+        }
+      ]
+    },
+    {
+      "etf_code": "00751B",
+      "etf_name": "元大20年期以上AAA至A級美元公司債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 1580.82,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "ZK6870404",
+          "name": "PFIZER INVESTMENT ENTER 5.3% 05/19/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.13,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 17.86
+        },
+        {
+          "code": "YJ7788633",
+          "name": "META PLATFORMS INC 5.625% 11/15/2055",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.09,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 17.23
+        },
+        {
+          "code": "BZ9564338",
+          "name": "UNITEDHEALTH GROUP INC 5.875% 02/15/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.04,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 16.44
+        },
+        {
+          "code": "YJ7788765",
+          "name": "META PLATFORMS INC 5.75% 11/15/2065",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.96,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 15.18
+        },
+        {
+          "code": "BZ9564346",
+          "name": "UNITEDHEALTH GROUP INC 6.05% 02/15/2063",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.93,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 14.7
+        }
+      ]
+    },
+    {
+      "etf_code": "00679B",
+      "etf_name": "元大美國政府20年期債券ETF傘型證券投資信託基金之元大美國政府20年期債券",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 1512.92,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "912810UK2",
+          "name": "US TREASURY N/B 4.75% 05/15/2055",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 5.72,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 86.54
+        },
+        {
+          "code": "912810UG1",
+          "name": "US TREASURY N/B 4.625% 02/15/2055",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 5.65,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 85.48
+        },
+        {
+          "code": "912810TV0",
+          "name": "US TREASURY N/B 4.75% 11/15/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 5.6,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 84.72
+        },
+        {
+          "code": "912810UA4",
+          "name": "US TREASURY N/B 4.625% 05/15/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 5.55,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 83.97
+        },
+        {
+          "code": "912810TX6",
+          "name": "US TREASURY N/B 4.25% 02/15/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 5.3,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 80.18
+        }
+      ]
+    },
+    {
+      "etf_code": "00720B",
+      "etf_name": "元大多元債券ETF傘型證券投資信託基金之元大20年期以上BBB級美元公司債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 1296.18,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "BQ8960495",
+          "name": "AT&T INC 3.5% 09/15/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 14.0
+        },
+        {
+          "code": "YT3909405",
+          "name": "BOEING CO/THE 6.858% 05/01/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.97,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.57
+        },
+        {
+          "code": "YT3909538",
+          "name": "BOEING CO/THE 7.008% 05/01/2064",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.97,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.57
+        },
+        {
+          "code": "BQ8960586",
+          "name": "AT&T INC 3.8% 12/01/2057",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.95,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.31
+        },
+        {
+          "code": "ZL1040761",
+          "name": "AMGEN INC 5.65% 03/02/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.95,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.31
         }
       ]
     },
@@ -10916,6 +11328,82 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00713",
+      "etf_name": "元大台灣高股息低波動ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 1009.09,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "3045",
+          "name": "台灣大",
+          "curr_shares": 82589000.0,
+          "curr_lots": 82589.0,
+          "diff_lots": 0.0,
+          "weight": 10.35,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 104.44
+        },
+        {
+          "code": "1216",
+          "name": "統一",
+          "curr_shares": 118888000.0,
+          "curr_lots": 118888.0,
+          "diff_lots": 0.0,
+          "weight": 9.27,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 93.54
+        },
+        {
+          "code": "2892",
+          "name": "第一金",
+          "curr_shares": 187456000.0,
+          "curr_lots": 187456.0,
+          "diff_lots": 0.0,
+          "weight": 6.73,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 67.91
+        },
+        {
+          "code": "2912",
+          "name": "統一超",
+          "curr_shares": 31507000.0,
+          "curr_lots": 31507.0,
+          "diff_lots": 0.0,
+          "weight": 6.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 65.09
+        },
+        {
+          "code": "4904",
+          "name": "遠傳",
+          "curr_shares": 50923000.0,
+          "curr_lots": 50923.0,
+          "diff_lots": 0.0,
+          "weight": 5.3,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 53.48
         }
       ]
     },
@@ -19077,6 +19565,82 @@
       ]
     },
     {
+      "etf_code": "00940",
+      "etf_name": "元大臺灣價值高息ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 558.36,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2474",
+          "name": "可成",
+          "curr_shares": 9540000.0,
+          "curr_lots": 9540.0,
+          "diff_lots": 0.0,
+          "weight": 3.47,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 19.38
+        },
+        {
+          "code": "3293",
+          "name": "鈊象",
+          "curr_shares": 2241000.0,
+          "curr_lots": 2241.0,
+          "diff_lots": 0.0,
+          "weight": 3.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 18.31
+        },
+        {
+          "code": "1476",
+          "name": "儒鴻",
+          "curr_shares": 4668000.0,
+          "curr_lots": 4668.0,
+          "diff_lots": 0.0,
+          "weight": 3.25,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 18.15
+        },
+        {
+          "code": "6505",
+          "name": "台塑化",
+          "curr_shares": 20467000.0,
+          "curr_lots": 20467.0,
+          "diff_lots": 0.0,
+          "weight": 3.07,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 17.14
+        },
+        {
+          "code": "2610",
+          "name": "華航",
+          "curr_shares": 78660000.0,
+          "curr_lots": 78660.0,
+          "diff_lots": 0.0,
+          "weight": 2.99,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 16.69
+        }
+      ]
+    },
+    {
       "etf_code": "00722B",
       "etf_name": "群益投資級電信債",
       "issuer": "群益投信",
@@ -20062,6 +20626,82 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00646",
+      "etf_name": "元大標普500傘型證券投資信託基金之標普500",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 492.99,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AAPL UQ",
+          "name": "APPLE INC",
+          "curr_shares": 340855.0,
+          "curr_lots": 340.86,
+          "diff_lots": 0.0,
+          "weight": 8.05,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 39.69
+        },
+        {
+          "code": "MSFT UQ",
+          "name": "MICROSOFT CORP",
+          "curr_shares": 173428.0,
+          "curr_lots": 173.43,
+          "diff_lots": 0.0,
+          "weight": 5.32,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 26.23
+        },
+        {
+          "code": "NVDA UQ",
+          "name": "NVIDIA CORP",
+          "curr_shares": 565205.0,
+          "curr_lots": 565.21,
+          "diff_lots": 0.0,
+          "weight": 5.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 24.8
+        },
+        {
+          "code": "AMZN UQ",
+          "name": "AMAZON.COM INC",
+          "curr_shares": 229248.0,
+          "curr_lots": 229.25,
+          "diff_lots": 0.0,
+          "weight": 3.96,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 19.52
+        },
+        {
+          "code": "GOOGL UQ",
+          "name": "ALPHABET INC-CL A",
+          "curr_shares": 137050.0,
+          "curr_lots": 137.05,
+          "diff_lots": 0.0,
+          "weight": 2.6,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.82
         }
       ]
     },
@@ -33641,6 +34281,82 @@
       ]
     },
     {
+      "etf_code": "00850",
+      "etf_name": "元大臺灣ESG永續ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 320.26,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 4589000.0,
+          "curr_lots": 4589.0,
+          "diff_lots": 0.0,
+          "weight": 30.23,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 96.81
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "curr_shares": 772000.0,
+          "curr_lots": 772.0,
+          "diff_lots": 0.0,
+          "weight": 9.15,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 29.3
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "curr_shares": 6194000.0,
+          "curr_lots": 6194.0,
+          "diff_lots": 0.0,
+          "weight": 4.12,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 13.19
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "curr_shares": 962000.0,
+          "curr_lots": 962.0,
+          "diff_lots": 0.0,
+          "weight": 3.14,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 10.06
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "curr_shares": 1700000.0,
+          "curr_lots": 1700.0,
+          "diff_lots": 0.0,
+          "weight": 2.85,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 9.13
+        }
+      ]
+    },
+    {
       "etf_code": "00862B",
       "etf_name": "中信投資級公司債",
       "issuer": "中信投信",
@@ -36660,6 +37376,114 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.13
+        }
+      ]
+    },
+    {
+      "etf_code": "00990A",
+      "etf_name": "元大全球AI新經濟主動式ETF",
+      "issuer": "元大投信",
+      "category": "active",
+      "data_date": "2026-12-09",
+      "aum_bn": 267.72,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "GOOGL US",
+          "name": "ALPHABET INC-CL A",
+          "curr_shares": 159480.0,
+          "curr_lots": 159.48,
+          "diff_lots": 0.0,
+          "weight": 5.56,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 14.89
+        },
+        {
+          "code": "META US",
+          "name": "META PLATFORMS INC-CLASS A",
+          "curr_shares": 63840.0,
+          "curr_lots": 63.84,
+          "diff_lots": 0.0,
+          "weight": 5.13,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 13.73
+        },
+        {
+          "code": "PANW US",
+          "name": "PALO ALTO NETWORKS INC",
+          "curr_shares": 85720.0,
+          "curr_lots": 85.72,
+          "diff_lots": 0.0,
+          "weight": 4.82,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.9
+        },
+        {
+          "code": "PLTR US",
+          "name": "PALANTIR TECHNOLOGIES INC-A",
+          "curr_shares": 199842.0,
+          "curr_lots": 199.84,
+          "diff_lots": 0.0,
+          "weight": 4.65,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.45
+        },
+        {
+          "code": "ANT US",
+          "name": "ANTHROPIC PBC-CL A",
+          "curr_shares": 311200.0,
+          "curr_lots": 311.2,
+          "diff_lots": 0.0,
+          "weight": 4.55,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.18
+        }
+      ]
+    },
+    {
+      "etf_code": "00632R",
+      "etf_name": "元大ETF傘型證券投資信託基金之台灣50單日反向1倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 250.35,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "TX_202612",
+          "name": "TX",
+          "curr_shares": -3200.0,
+          "curr_lots": -3.2,
+          "diff_lots": 0.0,
+          "weight": 99.62,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 249.4
         }
       ]
     },
@@ -39829,6 +40653,82 @@
       ]
     },
     {
+      "etf_code": "00870B",
+      "etf_name": "元大新興債ETF傘型證券投資信託基金之元大15年期以上新興市場主權債ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 153.69,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "EI4660938",
+          "name": "REPUBLIC OF PERU 5.625% 11/18/2050",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 4.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 6.58
+        },
+        {
+          "code": "AS1975802",
+          "name": "STATE OF QATAR 5.103% 04/23/2048",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.32,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.1
+        },
+        {
+          "code": "AP4164574",
+          "name": "ABU DHABI GOVT INT`L 4.125% 10/11/2047",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.26,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.01
+        },
+        {
+          "code": "ZM2329831",
+          "name": "HUNGARY 6.75% 09/25/2052",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.25,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.99
+        },
+        {
+          "code": "AX5423154",
+          "name": "STATE OF QATAR 4.817% 03/14/2049",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.16,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.86
+        }
+      ]
+    },
+    {
       "etf_code": "00934",
       "etf_name": "中信成長高股息",
       "issuer": "中信投信",
@@ -40396,6 +41296,81 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.64
+        }
+      ]
+    },
+    {
+      "etf_code": "00635U",
+      "etf_name": "元大標普高盛黃金ER指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 140.91,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "GC_202702",
+          "name": "GC",
+          "curr_shares": 1130.0,
+          "curr_lots": 1.13,
+          "diff_lots": 0.0,
+          "weight": 100.73,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 141.94
+        }
+      ]
+    },
+    {
+      "etf_code": "00637L",
+      "etf_name": "元大滬深300傘型證券投資信託基金之滬深300單日正向2倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 130.8,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "3188 HK",
+          "name": "CHINAAMC ETF SERIES - CH-HKD",
+          "curr_shares": 6000000.0,
+          "curr_lots": 6000.0,
+          "diff_lots": 0.0,
+          "weight": 9.49,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.41
+        },
+        {
+          "code": "0061",
+          "name": "元大寶滬深",
+          "curr_shares": 8511000.0,
+          "curr_lots": 8511.0,
+          "diff_lots": 0.0,
+          "weight": 1.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.9
         }
       ]
     },
@@ -46412,6 +47387,189 @@
       ]
     },
     {
+      "etf_code": "00719B",
+      "etf_name": "元大多元債券ETF傘型證券投資信託基金之元大美國政府1至3年期債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 94.41,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "91282CMF5",
+          "name": "US TREASURY N/B 4.25% 01/15/2028",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.54,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.34
+        },
+        {
+          "code": "91282CNH0",
+          "name": "US TREASURY N/B 3.875% 06/15/2028",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.52,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.32
+        },
+        {
+          "code": "91282CMS7",
+          "name": "US TREASURY N/B 3.875% 03/15/2028",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.49,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.29
+        },
+        {
+          "code": "912810FF0",
+          "name": "US TREASURY N/B 5.25% 11/15/2028",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.19,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.01
+        },
+        {
+          "code": "91282CMN8",
+          "name": "US TREASURY N/B 4.25% 02/15/2028",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.17,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.99
+        }
+      ]
+    },
+    {
+      "etf_code": "00673R",
+      "etf_name": "元大標普油金傘型期貨信託基金之元大標普高盛原油ER單日反向1倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 94.17,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "CL_202702",
+          "name": "CL",
+          "curr_shares": -2094.0,
+          "curr_lots": -2.09,
+          "diff_lots": 0.0,
+          "weight": 59.64,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 56.16
+        },
+        {
+          "code": "CL_202701",
+          "name": "CL",
+          "curr_shares": -1382.0,
+          "curr_lots": -1.38,
+          "diff_lots": 0.0,
+          "weight": 39.76,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 37.44
+        }
+      ]
+    },
+    {
+      "etf_code": "00738U",
+      "etf_name": "元大道瓊白銀ER指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 91.25,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "SI_202703",
+          "name": "SI",
+          "curr_shares": 1208.0,
+          "curr_lots": 1.21,
+          "diff_lots": 0.0,
+          "weight": 100.36,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 91.58
+        }
+      ]
+    },
+    {
+      "etf_code": "00708L",
+      "etf_name": "元大標普高盛黃金ER單日正向2倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 90.44,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "GC_202702",
+          "name": "GC",
+          "curr_shares": 1435.0,
+          "curr_lots": 1.44,
+          "diff_lots": 0.0,
+          "weight": 199.32,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 180.26
+        }
+      ]
+    },
+    {
       "etf_code": "00997A",
       "etf_name": "主動群益美國增長",
       "issuer": "群益投信",
@@ -46891,6 +48049,158 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.55
+        }
+      ]
+    },
+    {
+      "etf_code": "009820",
+      "etf_name": "元大納斯達克100增強成長精選ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 84.9,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AMZN UQ",
+          "name": "AMAZON.COM INC",
+          "curr_shares": 88149.0,
+          "curr_lots": 88.15,
+          "diff_lots": 0.0,
+          "weight": 8.84,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 7.5
+        },
+        {
+          "code": "MSFT UQ",
+          "name": "MICROSOFT CORP",
+          "curr_shares": 45139.0,
+          "curr_lots": 45.14,
+          "diff_lots": 0.0,
+          "weight": 8.04,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 6.83
+        },
+        {
+          "code": "AVGO UQ",
+          "name": "BROADCOM INC",
+          "curr_shares": 53434.0,
+          "curr_lots": 53.43,
+          "diff_lots": 0.0,
+          "weight": 6.58,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.59
+        },
+        {
+          "code": "META UQ",
+          "name": "META PLATFORMS INC-CLASS A",
+          "curr_shares": 24767.0,
+          "curr_lots": 24.77,
+          "diff_lots": 0.0,
+          "weight": 6.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.33
+        },
+        {
+          "code": "NVDA UQ",
+          "name": "NVIDIA CORP",
+          "curr_shares": 104355.0,
+          "curr_lots": 104.36,
+          "diff_lots": 0.0,
+          "weight": 5.39,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.58
+        }
+      ]
+    },
+    {
+      "etf_code": "00965",
+      "etf_name": "元大全球航太與防衛科技ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 82.74,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "6701 JT",
+          "name": "NEC CORP",
+          "curr_shares": 555100.0,
+          "curr_lots": 555.1,
+          "diff_lots": 0.0,
+          "weight": 7.63,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 6.31
+        },
+        {
+          "code": "PLTR UQ",
+          "name": "PALANTIR TECHNOLOGIES INC-A",
+          "curr_shares": 91389.0,
+          "curr_lots": 91.39,
+          "diff_lots": 0.0,
+          "weight": 6.88,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.69
+        },
+        {
+          "code": "PANW UQ",
+          "name": "PALO ALTO NETWORKS INC",
+          "curr_shares": 34289.0,
+          "curr_lots": 34.29,
+          "diff_lots": 0.0,
+          "weight": 6.24,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.16
+        },
+        {
+          "code": "GE UN",
+          "name": "GENERAL ELECTRIC",
+          "curr_shares": 43841.0,
+          "curr_lots": 43.84,
+          "diff_lots": 0.0,
+          "weight": 6.06,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.01
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 191000.0,
+          "curr_lots": 191.0,
+          "diff_lots": 0.0,
+          "weight": 4.89,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.05
         }
       ]
     },
@@ -51624,6 +52934,114 @@
       ]
     },
     {
+      "etf_code": "00968B",
+      "etf_name": "元大優質債券ETF傘型證券投資信託基金之元大優息10年期以上已開發市場投資級美元公司債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 74.37,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "DK0023731",
+          "name": "META PLATFORMS INC 6.45% 05/15/2066",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.29
+        },
+        {
+          "code": "DG5179586",
+          "name": "AMAZON.COM INC 6.05% 03/13/2076",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.64,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.96
+        },
+        {
+          "code": "DO2184590",
+          "name": "ALPHABET INC 6.5% 08/15/2066",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.59,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.93
+        },
+        {
+          "code": "DG5179578",
+          "name": "AMAZON.COM INC 5.95% 03/13/2066",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.7
+        },
+        {
+          "code": "EH9116177",
+          "name": "CITIGROUP INC 8.125% 07/15/2039",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.15,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.6
+        }
+      ]
+    },
+    {
+      "etf_code": "00680L",
+      "etf_name": "元大美國政府20年期債券ETF傘型證券投資信託基金之元大美國政府20年期債券單日正向2倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 73.24,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "UB_202703",
+          "name": "UB",
+          "curr_shares": 4052.0,
+          "curr_lots": 4.05,
+          "diff_lots": 0.0,
+          "weight": 199.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 145.76
+        }
+      ]
+    },
+    {
       "etf_code": "00955",
       "etf_name": "中信日本商社",
       "issuer": "中信投信",
@@ -52195,6 +53613,158 @@
       ]
     },
     {
+      "etf_code": "00876",
+      "etf_name": "元大全球5G關鍵科技ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 67.07,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AVGO UQ",
+          "name": "BROADCOM INC",
+          "curr_shares": 42170.0,
+          "curr_lots": 42.17,
+          "diff_lots": 0.0,
+          "weight": 6.57,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.41
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 196000.0,
+          "curr_lots": 196.0,
+          "diff_lots": 0.0,
+          "weight": 6.19,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.15
+        },
+        {
+          "code": "APH UN",
+          "name": "AMPHENOL CORP-CL A",
+          "curr_shares": 161461.0,
+          "curr_lots": 161.46,
+          "diff_lots": 0.0,
+          "weight": 6.15,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.13
+        },
+        {
+          "code": "ASML NA",
+          "name": "ASML HOLDING NV",
+          "curr_shares": 8877.0,
+          "curr_lots": 8.88,
+          "diff_lots": 0.0,
+          "weight": 5.7,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.82
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "curr_shares": 102000.0,
+          "curr_lots": 102.0,
+          "diff_lots": 0.0,
+          "weight": 5.48,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.68
+        }
+      ]
+    },
+    {
+      "etf_code": "0055",
+      "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 60.18,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2891",
+          "name": "中信金",
+          "curr_shares": 12865459.0,
+          "curr_lots": 12865.46,
+          "diff_lots": 0.0,
+          "weight": 12.89,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 7.76
+        },
+        {
+          "code": "2881",
+          "name": "富邦金",
+          "curr_shares": 6200218.0,
+          "curr_lots": 6200.22,
+          "diff_lots": 0.0,
+          "weight": 12.67,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 7.62
+        },
+        {
+          "code": "2882",
+          "name": "國泰金",
+          "curr_shares": 7334690.0,
+          "curr_lots": 7334.69,
+          "diff_lots": 0.0,
+          "weight": 11.65,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 7.01
+        },
+        {
+          "code": "2887",
+          "name": "台新新光金",
+          "curr_shares": 17388624.0,
+          "curr_lots": 17388.62,
+          "diff_lots": 0.0,
+          "weight": 9.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.58
+        },
+        {
+          "code": "2885",
+          "name": "元大金",
+          "curr_shares": 8265403.0,
+          "curr_lots": 8265.4,
+          "diff_lots": 0.0,
+          "weight": 8.54,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.14
+        }
+      ]
+    },
+    {
       "etf_code": "00894",
       "etf_name": "中信小資高價30",
       "issuer": "中信投信",
@@ -52546,6 +54116,82 @@
       ]
     },
     {
+      "etf_code": "0053",
+      "etf_name": "元大台灣ETF傘型證券投資信託基金之電子科技",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 55.42,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 1416352.0,
+          "curr_lots": 1416.35,
+          "diff_lots": 0.0,
+          "weight": 53.92,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 29.88
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "curr_shares": 90823.0,
+          "curr_lots": 90.82,
+          "diff_lots": 0.0,
+          "weight": 6.22,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.45
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "curr_shares": 706079.0,
+          "curr_lots": 706.08,
+          "diff_lots": 0.0,
+          "weight": 2.71,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.5
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "curr_shares": 136417.0,
+          "curr_lots": 136.42,
+          "diff_lots": 0.0,
+          "weight": 2.57,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.42
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "curr_shares": 261396.0,
+          "curr_lots": 261.4,
+          "diff_lots": 0.0,
+          "weight": 2.53,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.4
+        }
+      ]
+    },
+    {
       "etf_code": "00753L",
       "etf_name": "中信中國50正2",
       "issuer": "中信投信",
@@ -52574,6 +54220,82 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 4.45
+        }
+      ]
+    },
+    {
+      "etf_code": "00861",
+      "etf_name": "元大全球未來通訊ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 50.27,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AAPL UQ",
+          "name": "APPLE INC",
+          "curr_shares": 43075.0,
+          "curr_lots": 43.08,
+          "diff_lots": 0.0,
+          "weight": 9.97,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.01
+        },
+        {
+          "code": "CSCO UQ",
+          "name": "CISCO SYSTEMS INC",
+          "curr_shares": 120140.0,
+          "curr_lots": 120.14,
+          "diff_lots": 0.0,
+          "weight": 9.52,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.79
+        },
+        {
+          "code": "AVGO UQ",
+          "name": "BROADCOM INC",
+          "curr_shares": 39538.0,
+          "curr_lots": 39.54,
+          "diff_lots": 0.0,
+          "weight": 8.22,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.13
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 192000.0,
+          "curr_lots": 192.0,
+          "diff_lots": 0.0,
+          "weight": 8.1,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.07
+        },
+        {
+          "code": "005930 KP",
+          "name": "SAMSUNG ELECTRONICS CO LTD",
+          "curr_shares": 75848.0,
+          "curr_lots": 75.85,
+          "diff_lots": 0.0,
+          "weight": 6.89,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.46
         }
       ]
     },
@@ -56902,6 +58624,82 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00762",
+      "etf_name": "元大全球人工智慧ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 44.53,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "META UQ",
+          "name": "META PLATFORMS INC-CLASS A",
+          "curr_shares": 20528.0,
+          "curr_lots": 20.53,
+          "diff_lots": 0.0,
+          "weight": 9.92,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.42
+        },
+        {
+          "code": "MSFT UQ",
+          "name": "MICROSOFT CORP",
+          "curr_shares": 26861.0,
+          "curr_lots": 26.86,
+          "diff_lots": 0.0,
+          "weight": 9.13,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.07
+        },
+        {
+          "code": "MU UQ",
+          "name": "MICRON TECHNOLOGY INC",
+          "curr_shares": 14225.0,
+          "curr_lots": 14.22,
+          "diff_lots": 0.0,
+          "weight": 7.8,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.47
+        },
+        {
+          "code": "PLTR UQ",
+          "name": "PALANTIR TECHNOLOGIES INC-A",
+          "curr_shares": 47154.0,
+          "curr_lots": 47.15,
+          "diff_lots": 0.0,
+          "weight": 6.59,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.93
+        },
+        {
+          "code": "NVDA UQ",
+          "name": "NVIDIA CORP",
+          "curr_shares": 61764.0,
+          "curr_lots": 61.76,
+          "diff_lots": 0.0,
+          "weight": 6.09,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.71
         }
       ]
     },
@@ -64844,6 +66642,158 @@
       ]
     },
     {
+      "etf_code": "0051",
+      "etf_name": "元大台灣中型100",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 30.64,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "curr_shares": 26564.0,
+          "curr_lots": 26.56,
+          "diff_lots": 0.0,
+          "weight": 3.61,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.11
+        },
+        {
+          "code": "2379",
+          "name": "瑞昱",
+          "curr_shares": 157070.0,
+          "curr_lots": 157.07,
+          "diff_lots": 0.0,
+          "weight": 3.56,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.09
+        },
+        {
+          "code": "3034",
+          "name": "聯詠",
+          "curr_shares": 183445.0,
+          "curr_lots": 183.44,
+          "diff_lots": 0.0,
+          "weight": 2.66,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.82
+        },
+        {
+          "code": "3481",
+          "name": "群創",
+          "curr_shares": 2361084.0,
+          "curr_lots": 2361.08,
+          "diff_lots": 0.0,
+          "weight": 2.6,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.8
+        },
+        {
+          "code": "1301",
+          "name": "台塑",
+          "curr_shares": 1328737.0,
+          "curr_lots": 1328.74,
+          "diff_lots": 0.0,
+          "weight": 2.59,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.79
+        }
+      ]
+    },
+    {
+      "etf_code": "00697B",
+      "etf_name": "元大美國政府7至10年期債券ETF傘型證券投資信託基金之元大美國政府7至10年期債券",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 23.43,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "91282CMM0",
+          "name": "US TREASURY N/B 4.625% 02/15/2035",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 9.72,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.28
+        },
+        {
+          "code": "91282CNT4",
+          "name": "US TREASURY N/B 4.25% 08/15/2035",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 9.74,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.28
+        },
+        {
+          "code": "91282CKQ3",
+          "name": "US TREASURY N/B 4.375% 05/15/2034",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 9.56,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.24
+        },
+        {
+          "code": "91282CLW9",
+          "name": "US TREASURY N/B 4.25% 11/15/2034",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 9.57,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.24
+        },
+        {
+          "code": "91282CNC1",
+          "name": "US TREASURY N/B 4.25% 05/15/2035",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 9.58,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.24
+        }
+      ]
+    },
+    {
       "etf_code": "00902",
       "etf_name": "中信電池及儲能",
       "issuer": "中信投信",
@@ -66876,6 +68826,70 @@
       ]
     },
     {
+      "etf_code": "0061",
+      "etf_name": "元大標智滬深300",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 20.26,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2827 HK",
+          "name": "BOCI-PRUDENTIAL-W.I.S.E -HKD",
+          "curr_shares": 10946800.0,
+          "curr_lots": 10946.8,
+          "diff_lots": 0.0,
+          "weight": 95.41,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 19.33
+        }
+      ]
+    },
+    {
+      "etf_code": "00706L",
+      "etf_name": "元大標普日圓ER單日正向2倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 19.85,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "JY_202703",
+          "name": "JY",
+          "curr_shares": 1540.0,
+          "curr_lots": 1.54,
+          "diff_lots": 0.0,
+          "weight": 200.42,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 39.79
+        }
+      ]
+    },
+    {
       "etf_code": "00954",
       "etf_name": "中信日本半導體",
       "issuer": "中信投信",
@@ -67447,6 +69461,158 @@
       ]
     },
     {
+      "etf_code": "00661",
+      "etf_name": "元大已開發國家傘型證券投資信託基金之元大日經225",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 18.2,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "9983 JT",
+          "name": "FAST RETAILING CO LTD",
+          "curr_shares": 11100.0,
+          "curr_lots": 11.1,
+          "diff_lots": 0.0,
+          "weight": 9.99,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.82
+        },
+        {
+          "code": "6857 JT",
+          "name": "ADVANTEST CORP",
+          "curr_shares": 29600.0,
+          "curr_lots": 29.6,
+          "diff_lots": 0.0,
+          "weight": 9.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.64
+        },
+        {
+          "code": "8035 JT",
+          "name": "TOKYO ELECTRON LTD",
+          "curr_shares": 69400.0,
+          "curr_lots": 69.4,
+          "diff_lots": 0.0,
+          "weight": 6.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.14
+        },
+        {
+          "code": "9984 JT",
+          "name": "SOFTBANK GROUP CORP",
+          "curr_shares": 111000.0,
+          "curr_lots": 111.0,
+          "diff_lots": 0.0,
+          "weight": 4.33,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.79
+        },
+        {
+          "code": "6098 JT",
+          "name": "RECRUIT HOLDINGS CO LTD",
+          "curr_shares": 13900.0,
+          "curr_lots": 13.9,
+          "diff_lots": 0.0,
+          "weight": 2.78,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.51
+        }
+      ]
+    },
+    {
+      "etf_code": "006203",
+      "etf_name": "元大摩臺",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 16.8,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 447300.0,
+          "curr_lots": 447.3,
+          "diff_lots": 0.0,
+          "weight": 56.18,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 9.44
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "curr_shares": 26509.0,
+          "curr_lots": 26.51,
+          "diff_lots": 0.0,
+          "weight": 5.99,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.01
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "curr_shares": 222588.0,
+          "curr_lots": 222.59,
+          "diff_lots": 0.0,
+          "weight": 2.82,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.47
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "curr_shares": 35331.0,
+          "curr_lots": 35.33,
+          "diff_lots": 0.0,
+          "weight": 2.2,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.37
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "curr_shares": 62199.0,
+          "curr_lots": 62.2,
+          "diff_lots": 0.0,
+          "weight": 1.98,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.33
+        }
+      ]
+    },
+    {
       "etf_code": "00963",
       "etf_name": "中信全球高股息",
       "issuer": "中信投信",
@@ -68014,6 +70180,82 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00967B",
+      "etf_name": "元大優質債券ETF傘型證券投資信託基金之元大優息10年期以上美國政府債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 15.5,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "912810UJ5",
+          "name": "US TREASURY N/B 4.75% 02/15/2045",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 8.85,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.37
+        },
+        {
+          "code": "912810UL0",
+          "name": "US TREASURY N/B 5% 05/15/2045",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 8.81,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.37
+        },
+        {
+          "code": "912810UB2",
+          "name": "US TREASURY N/B 4.625% 05/15/2044",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 8.65,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.34
+        },
+        {
+          "code": "912810TW8",
+          "name": "US TREASURY N/B 4.75% 11/15/2043",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 8.61,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.33
+        },
+        {
+          "code": "912810UF3",
+          "name": "US TREASURY N/B 4.625% 11/15/2044",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 8.42,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.31
         }
       ]
     },
@@ -69628,6 +71870,38 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
+        }
+      ]
+    },
+    {
+      "etf_code": "00642U",
+      "etf_name": "元大標普高盛原油ER指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 13.43,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "CL_202702",
+          "name": "CL",
+          "curr_shares": 500.0,
+          "curr_lots": 0.5,
+          "diff_lots": 0.0,
+          "weight": 99.85,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 13.41
         }
       ]
     },
@@ -71455,6 +73729,82 @@
       ]
     },
     {
+      "etf_code": "006201",
+      "etf_name": "元大櫃買ETF傘型證券投資信託基金之富櫃50",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 10.52,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "5274",
+          "name": "信驊",
+          "curr_shares": 8268.0,
+          "curr_lots": 8.27,
+          "diff_lots": 0.0,
+          "weight": 9.37,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.99
+        },
+        {
+          "code": "6223",
+          "name": "旺矽",
+          "curr_shares": 20850.0,
+          "curr_lots": 20.85,
+          "diff_lots": 0.0,
+          "weight": 8.76,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.92
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "curr_shares": 36328.0,
+          "curr_lots": 36.33,
+          "diff_lots": 0.0,
+          "weight": 5.75,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.6
+        },
+        {
+          "code": "3529",
+          "name": "力旺",
+          "curr_shares": 17060.0,
+          "curr_lots": 17.06,
+          "diff_lots": 0.0,
+          "weight": 5.22,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.55
+        },
+        {
+          "code": "3105",
+          "name": "穩懋",
+          "curr_shares": 90600.0,
+          "curr_lots": 90.6,
+          "diff_lots": 0.0,
+          "weight": 4.87,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.51
+        }
+      ]
+    },
+    {
       "etf_code": "00757",
       "etf_name": "統一FANG+",
       "issuer": "統一投信",
@@ -71582,6 +73932,82 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.68
+        }
+      ]
+    },
+    {
+      "etf_code": "006206",
+      "etf_name": "元大中國傘型證券投資信託基金之上證50",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 9.63,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "600519 CH",
+          "name": "貴州茅臺",
+          "curr_shares": 12443.0,
+          "curr_lots": 12.44,
+          "diff_lots": 0.0,
+          "weight": 9.77,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.94
+        },
+        {
+          "code": "601318 CH",
+          "name": "中國平安",
+          "curr_shares": 246865.0,
+          "curr_lots": 246.87,
+          "diff_lots": 0.0,
+          "weight": 6.99,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.67
+        },
+        {
+          "code": "600036 CH",
+          "name": "招商銀行",
+          "curr_shares": 286713.0,
+          "curr_lots": 286.71,
+          "diff_lots": 0.0,
+          "weight": 6.27,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.6
+        },
+        {
+          "code": "601899 CH",
+          "name": "紫金礦業",
+          "curr_shares": 381700.0,
+          "curr_lots": 381.7,
+          "diff_lots": 0.0,
+          "weight": 4.94,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.48
+        },
+        {
+          "code": "600900 CH",
+          "name": "長江電力",
+          "curr_shares": 283400.0,
+          "curr_lots": 283.4,
+          "diff_lots": 0.0,
+          "weight": 4.42,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.43
         }
       ]
     },
@@ -73075,6 +75501,342 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00969B",
+      "etf_name": "元大優質債券ETF傘型證券投資信託基金之元大零息超長期美國政府債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 7.94,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "912803GH0",
+          "name": "STRIP PRINC 0% 05/15/2052",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 7.7,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.61
+        },
+        {
+          "code": "912803GK3",
+          "name": "STRIP PRINC 0% 08/15/2052",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 7.63,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.61
+        },
+        {
+          "code": "912803GY3",
+          "name": "STRIP PRINC 0% 02/15/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 7.44,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.59
+        },
+        {
+          "code": "912803GS6",
+          "name": "STRIP PRINC 0% 05/15/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 7.29,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.58
+        },
+        {
+          "code": "912803GU1",
+          "name": "STRIP PRINC 0% 08/15/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 7.34,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.58
+        }
+      ]
+    },
+    {
+      "etf_code": "00788B",
+      "etf_name": "元大產業債券ETF傘型證券投資信託基金之元大10年期以上美元投資級公共事業電能債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 6.79,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AS5401839",
+          "name": "CON EDISON CO OF NY INC 4.5% 05/15/2058",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
+          "code": "ZH3000689",
+          "name": "DOMINION ENERGY SOUTH 6.25% 10/15/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.98,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
+          "code": "ZD6999415",
+          "name": "CONSTELLATION EN GEN LLC 5.75% 03/15/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.91,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "ZD8283172",
+          "name": "SAN DIEGO G & E 5.55% 04/15/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.89,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "ZL9054798",
+          "name": "VIRGINIA ELEC & POWER CO 5.45% 04/01/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.87,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        }
+      ]
+    },
+    {
+      "etf_code": "00647L",
+      "etf_name": "元大標普500傘型證券投資信託基金之標普500單日正向2倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 6.12,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "ES_202612",
+          "name": "ES",
+          "curr_shares": 102.0,
+          "curr_lots": 0.1,
+          "diff_lots": 0.0,
+          "weight": 199.87,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 12.24
+        }
+      ]
+    },
+    {
+      "etf_code": "00739",
+      "etf_name": "元大MSCI中國A股國際通ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 6.12,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "600519 CH",
+          "name": "貴州茅臺",
+          "curr_shares": 3829.0,
+          "curr_lots": 3.83,
+          "diff_lots": 0.0,
+          "weight": 4.71,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.29
+        },
+        {
+          "code": "300750 CH",
+          "name": "寧德時代",
+          "curr_shares": 13301.0,
+          "curr_lots": 13.3,
+          "diff_lots": 0.0,
+          "weight": 2.14,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "600036 CH",
+          "name": "招商銀行",
+          "curr_shares": 62381.0,
+          "curr_lots": 62.38,
+          "diff_lots": 0.0,
+          "weight": 2.14,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "600900 CH",
+          "name": "長江電力",
+          "curr_shares": 74027.0,
+          "curr_lots": 74.03,
+          "diff_lots": 0.0,
+          "weight": 1.82,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "688256 CH",
+          "name": "寒武紀",
+          "curr_shares": 1937.0,
+          "curr_lots": 1.94,
+          "diff_lots": 0.0,
+          "weight": 1.62,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        }
+      ]
+    },
+    {
+      "etf_code": "00786B",
+      "etf_name": "元大產業債券ETF傘型證券投資信託基金之元大10年期以上美元投資級銀行債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 5.99,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "EG8763831",
+          "name": "GOLDMAN SACHS GROUP INC 6.75% 10/01/2037",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 4.36,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.26
+        },
+        {
+          "code": "BH2539774",
+          "name": "WELLS FARGO & COMPANY 5.013% 04/04/2051",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.26,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.2
+        },
+        {
+          "code": "BG9922686",
+          "name": "BANK OF AMERICA CORP 4.083% 03/20/2051",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.44,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "EI5482142",
+          "name": "GOLDMAN SACHS GROUP INC 6.25% 02/01/2041",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.55,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "EH1002276",
+          "name": "WELLS FARGO BANK NA 6.6% 01/15/2038",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.29,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.14
         }
       ]
     },
@@ -76201,6 +78963,70 @@
       ]
     },
     {
+      "etf_code": "00648R",
+      "etf_name": "元大標普500傘型證券投資信託基金之標普500單日反向1倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 5.22,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "ES_202612",
+          "name": "ES",
+          "curr_shares": -44.0,
+          "curr_lots": -0.04,
+          "diff_lots": 0.0,
+          "weight": 101.24,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.28
+        }
+      ]
+    },
+    {
+      "etf_code": "00674R",
+      "etf_name": "元大標普油金傘型期貨信託基金之元大標普高盛黃金ER單日反向1倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 4.51,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "GC_202702",
+          "name": "GC",
+          "curr_shares": -36.0,
+          "curr_lots": -0.04,
+          "diff_lots": 0.0,
+          "weight": 100.33,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.52
+        }
+      ]
+    },
+    {
       "etf_code": "00956",
       "etf_name": "中信日經高股息",
       "issuer": "中信投信",
@@ -77427,6 +80253,394 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00787B",
+      "etf_name": "元大產業債券ETF傘型證券投資信託基金之元大10年期以上美元投資級醫療保健債券ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 3.68,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AR6336036",
+          "name": "CVS HEALTH CORP 5.05% 03/25/2048",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 4.31,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.16
+        },
+        {
+          "code": "ZL1040761",
+          "name": "AMGEN INC 5.65% 03/02/2053",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.52,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "ZD2443392",
+          "name": "ABBVIE INC 5.4% 03/15/2054",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.95,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "EH7597287",
+          "name": "PFIZER INC 7.2% 03/15/2039",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 2.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.09
+        },
+        {
+          "code": "AL3302604",
+          "name": "ABBOTT LABORATORIES 4.9% 11/30/2046",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.8,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        }
+      ]
+    },
+    {
+      "etf_code": "00660",
+      "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 3.2,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "ASML NA",
+          "name": "ASML HOLDING NV",
+          "curr_shares": 573.0,
+          "curr_lots": 0.57,
+          "diff_lots": 0.0,
+          "weight": 7.72,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.25
+        },
+        {
+          "code": "SAP GY",
+          "name": "SAP SE",
+          "curr_shares": 1900.0,
+          "curr_lots": 1.9,
+          "diff_lots": 0.0,
+          "weight": 4.12,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "SIE GY",
+          "name": "SIEMENS AG-REG",
+          "curr_shares": 1385.0,
+          "curr_lots": 1.39,
+          "diff_lots": 0.0,
+          "weight": 4.15,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "TTE FP",
+          "name": "TOTALENERGIES SE",
+          "curr_shares": 4307.0,
+          "curr_lots": 4.31,
+          "diff_lots": 0.0,
+          "weight": 3.91,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "ALV GY",
+          "name": "ALLIANZ SE-REG",
+          "curr_shares": 718.0,
+          "curr_lots": 0.72,
+          "diff_lots": 0.0,
+          "weight": 3.81,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        }
+      ]
+    },
+    {
+      "etf_code": "00683L",
+      "etf_name": "元大標普美元指數傘型期貨信託基金之元大標普美元ER單日正向2倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 2.62,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "DX_202703",
+          "name": "DX",
+          "curr_shares": 152.0,
+          "curr_lots": 0.15,
+          "diff_lots": 0.0,
+          "weight": 199.66,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.24
+        }
+      ]
+    },
+    {
+      "etf_code": "00707R",
+      "etf_name": "元大標普日圓ER單日反向1倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 2.27,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "JY_202703",
+          "name": "JY",
+          "curr_shares": -88.0,
+          "curr_lots": -0.09,
+          "diff_lots": 0.0,
+          "weight": 100.07,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.27
+        }
+      ]
+    },
+    {
+      "etf_code": "00771",
+      "etf_name": "元大標普美國高息特別股ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 2.12,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "C N",
+          "name": "C 10.6936",
+          "curr_shares": 15559.0,
+          "curr_lots": 15.56,
+          "diff_lots": 0.0,
+          "weight": 6.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.14
+        },
+        {
+          "code": "WFC Z",
+          "name": "WFC 4 3/4 PERP",
+          "curr_shares": 13942.0,
+          "curr_lots": 13.94,
+          "diff_lots": 0.0,
+          "weight": 3.57,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.08
+        },
+        {
+          "code": "COF I",
+          "name": "COF 5 PERP",
+          "curr_shares": 10392.0,
+          "curr_lots": 10.39,
+          "diff_lots": 0.0,
+          "weight": 2.65,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "T C",
+          "name": "T 4 3/4 PERP",
+          "curr_shares": 12123.0,
+          "curr_lots": 12.12,
+          "diff_lots": 0.0,
+          "weight": 2.89,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "GS D",
+          "name": "GS 4.97946 PERP",
+          "curr_shares": 9352.0,
+          "curr_lots": 9.35,
+          "diff_lots": 0.0,
+          "weight": 2.58,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        }
+      ]
+    },
+    {
+      "etf_code": "00681R",
+      "etf_name": "元大美國政府20年期債券ETF傘型證券投資信託基金之元大美國政府20年期債券單日反向1倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 1.69,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "UB_202703",
+          "name": "UB",
+          "curr_shares": -48.0,
+          "curr_lots": -0.05,
+          "diff_lots": 0.0,
+          "weight": 102.37,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.73
+        }
+      ]
+    },
+    {
+      "etf_code": "00682U",
+      "etf_name": "元大標普美元指數傘型期貨信託基金之元大標普美元ER指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 1.67,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "DX_202703",
+          "name": "DX",
+          "curr_shares": 49.0,
+          "curr_lots": 0.05,
+          "diff_lots": 0.0,
+          "weight": 101.41,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.69
+        }
+      ]
+    },
+    {
+      "etf_code": "00638R",
+      "etf_name": "元大滬深300傘型證券投資信託基金之滬深300單日反向1倍",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 1.55,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "CN_202612",
+          "name": "CN",
+          "curr_shares": -365.0,
+          "curr_lots": -0.36,
+          "diff_lots": 0.0,
+          "weight": 98.67,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.53
         }
       ]
     },
@@ -80385,6 +83599,38 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00684R",
+      "etf_name": "元大標普美元指數傘型期貨信託基金之元大標普美元ER單日反向1倍指數股票型",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-09",
+      "aum_bn": 1.4,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "DX_202703",
+          "name": "DX",
+          "curr_shares": -41.0,
+          "curr_lots": -0.04,
+          "diff_lots": 0.0,
+          "weight": 100.96,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.41
         }
       ]
     },
@@ -83993,6 +87239,866 @@
     }
   ],
   "stock_to_etf": {
+    "2330": [
+      {
+        "etf_code": "0050",
+        "etf_name": "元大台灣卓越50",
+        "lots": 677934.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 14327.57
+      },
+      {
+        "etf_code": "00631L",
+        "etf_name": "元大ETF傘型證券投資信託基金之台灣50單日正向2倍",
+        "lots": 43800.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 924.23
+      },
+      {
+        "etf_code": "00981A",
+        "etf_name": "主動統一台股增長",
+        "lots": 20216.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 426.56
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 7892.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 166.52
+      },
+      {
+        "etf_code": "00403A",
+        "etf_name": "主動統一升級50",
+        "lots": 8850.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 186.74
+      },
+      {
+        "etf_code": "00927",
+        "etf_name": "群益半導體收益",
+        "lots": 4931.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 104.04
+      },
+      {
+        "etf_code": "00891",
+        "etf_name": "中信關鍵半導體",
+        "lots": 13496.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 284.77
+      },
+      {
+        "etf_code": "00992A",
+        "etf_name": "主動群益科技創新",
+        "lots": 1246.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 26.29
+      },
+      {
+        "etf_code": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "lots": 1609.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 33.95
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 6708.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 141.54
+      },
+      {
+        "etf_code": "00850",
+        "etf_name": "元大臺灣ESG永續ETF",
+        "lots": 4589.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 96.81
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 671.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 14.16
+      },
+      {
+        "etf_code": "00415A",
+        "etf_name": "主動群益核心50",
+        "lots": 701.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 14.79
+      },
+      {
+        "etf_code": "00997A",
+        "etf_name": "主動群益美國增長",
+        "lots": 132.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.8
+      },
+      {
+        "etf_code": "00965",
+        "etf_name": "元大全球航太與防衛科技ETF",
+        "lots": 191.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.05
+      },
+      {
+        "etf_code": "00876",
+        "etf_name": "元大全球5G關鍵科技ETF",
+        "lots": 196.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.15
+      },
+      {
+        "etf_code": "00894",
+        "etf_name": "中信小資高價30",
+        "lots": 893.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 18.84
+      },
+      {
+        "etf_code": "0053",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之電子科技",
+        "lots": 1416.35,
+        "diff_lots": 0.0,
+        "market_value_bn": 29.88
+      },
+      {
+        "etf_code": "00861",
+        "etf_name": "元大全球未來通訊ETF",
+        "lots": 192.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.07
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 148.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.12
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 476.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 10.05
+      },
+      {
+        "etf_code": "006203",
+        "etf_name": "元大摩臺",
+        "lots": 447.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 9.44
+      }
+    ],
+    "2454": [
+      {
+        "etf_code": "0050",
+        "etf_name": "元大台灣卓越50",
+        "lots": 40906.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 1554.18
+      },
+      {
+        "etf_code": "00981A",
+        "etf_name": "主動統一台股增長",
+        "lots": 6012.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 228.16
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 3368.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 127.82
+      },
+      {
+        "etf_code": "00403A",
+        "etf_name": "主動統一升級50",
+        "lots": 2140.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 81.21
+      },
+      {
+        "etf_code": "00927",
+        "etf_name": "群益半導體收益",
+        "lots": 2663.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 101.06
+      },
+      {
+        "etf_code": "00891",
+        "etf_name": "中信關鍵半導體",
+        "lots": 2269.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 86.11
+      },
+      {
+        "etf_code": "00992A",
+        "etf_name": "主動群益科技創新",
+        "lots": 371.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 14.08
+      },
+      {
+        "etf_code": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "lots": 957.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 36.32
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 818.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 31.04
+      },
+      {
+        "etf_code": "00850",
+        "etf_name": "元大臺灣ESG永續ETF",
+        "lots": 772.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 29.3
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 131.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.97
+      },
+      {
+        "etf_code": "00415A",
+        "etf_name": "主動群益核心50",
+        "lots": 100.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.79
+      },
+      {
+        "etf_code": "00876",
+        "etf_name": "元大全球5G關鍵科技ETF",
+        "lots": 102.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.68
+      },
+      {
+        "etf_code": "0053",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之電子科技",
+        "lots": 90.82,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.45
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 70.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.66
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 27.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.04
+      },
+      {
+        "etf_code": "006203",
+        "etf_name": "元大摩臺",
+        "lots": 26.51,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.01
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 207.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 7.46
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 13.0,
+        "diff_lots": -11.0,
+        "market_value_bn": 0.47
+      }
+    ],
+    "2317": [
+      {
+        "etf_code": "0050",
+        "etf_name": "元大台灣卓越50",
+        "lots": 338840.06,
+        "diff_lots": 0.0,
+        "market_value_bn": 723.66
+      },
+      {
+        "etf_code": "00981A",
+        "etf_name": "主動統一台股增長",
+        "lots": 4637.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 9.88
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 2345.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.99
+      },
+      {
+        "etf_code": "00403A",
+        "etf_name": "主動統一升級50",
+        "lots": 3200.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 6.82
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 6655.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 14.18
+      },
+      {
+        "etf_code": "00850",
+        "etf_name": "元大臺灣ESG永續ETF",
+        "lots": 6194.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 13.19
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 3804.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 8.1
+      },
+      {
+        "etf_code": "0053",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之電子科技",
+        "lots": 706.08,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.5
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 110.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.23
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 2.95,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "006203",
+        "etf_name": "元大摩臺",
+        "lots": 222.59,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.47
+      }
+    ],
+    "2308": [
+      {
+        "etf_code": "0050",
+        "etf_name": "元大台灣卓越50",
+        "lots": 53571.6,
+        "diff_lots": 0.0,
+        "market_value_bn": 560.96
+      },
+      {
+        "etf_code": "00981A",
+        "etf_name": "主動統一台股增長",
+        "lots": 8106.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 84.71
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 3823.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 39.95
+      },
+      {
+        "etf_code": "00992A",
+        "etf_name": "主動群益科技創新",
+        "lots": 350.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.66
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 1134.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 11.85
+      },
+      {
+        "etf_code": "00850",
+        "etf_name": "元大臺灣ESG永續ETF",
+        "lots": 962.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 10.06
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 614.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 6.42
+      },
+      {
+        "etf_code": "0053",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之電子科技",
+        "lots": 136.42,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.42
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 73.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.76
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 33.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.35
+      },
+      {
+        "etf_code": "006203",
+        "etf_name": "元大摩臺",
+        "lots": 35.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.37
+      }
+    ],
+    "3711": [
+      {
+        "etf_code": "0050",
+        "etf_name": "元大台灣卓越50",
+        "lots": 92075.55,
+        "diff_lots": 0.0,
+        "market_value_bn": 495.39
+      },
+      {
+        "etf_code": "00981A",
+        "etf_name": "主動統一台股增長",
+        "lots": 27417.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 146.96
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 13670.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 73.27
+      },
+      {
+        "etf_code": "00403A",
+        "etf_name": "主動統一升級50",
+        "lots": 6000.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 32.16
+      },
+      {
+        "etf_code": "00927",
+        "etf_name": "群益半導體收益",
+        "lots": 9745.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 52.23
+      },
+      {
+        "etf_code": "00891",
+        "etf_name": "中信關鍵半導體",
+        "lots": 5576.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 29.89
+      },
+      {
+        "etf_code": "00992A",
+        "etf_name": "主動群益科技創新",
+        "lots": 755.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.05
+      },
+      {
+        "etf_code": "00982A",
+        "etf_name": "主動群益台灣強棒",
+        "lots": 1888.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 10.12
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 1846.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 9.89
+      },
+      {
+        "etf_code": "00850",
+        "etf_name": "元大臺灣ESG永續ETF",
+        "lots": 1700.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 9.13
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 419.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.25
+      },
+      {
+        "etf_code": "00415A",
+        "etf_name": "主動群益核心50",
+        "lots": 1114.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.97
+      },
+      {
+        "etf_code": "00894",
+        "etf_name": "中信小資高價30",
+        "lots": 557.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.99
+      },
+      {
+        "etf_code": "0053",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之電子科技",
+        "lots": 261.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.4
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 231.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.24
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 34.23,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.18
+      },
+      {
+        "etf_code": "006203",
+        "etf_name": "元大摩臺",
+        "lots": 62.2,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.33
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 1500.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 7.91
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 110.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.58
+      }
+    ],
+    "1303": [
+      {
+        "etf_code": "0056",
+        "etf_name": "元大台灣高股息",
+        "lots": 281744.67,
+        "diff_lots": 0.0,
+        "market_value_bn": 696.07
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 23028.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 56.88
+      },
+      {
+        "etf_code": "00403A",
+        "etf_name": "主動統一升級50",
+        "lots": 10700.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 26.43
+      },
+      {
+        "etf_code": "00992A",
+        "etf_name": "主動群益科技創新",
+        "lots": 5245.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.95
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 2068.8,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.11
+      },
+      {
+        "etf_code": "00415A",
+        "etf_name": "主動群益核心50",
+        "lots": 1242.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.07
+      },
+      {
+        "etf_code": "00894",
+        "etf_name": "中信小資高價30",
+        "lots": 1051.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.6
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 442.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.09
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 2.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 4800.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 11.47
+      }
+    ],
+    "2880": [
+      {
+        "etf_code": "0056",
+        "etf_name": "元大台灣高股息",
+        "lots": 775585.79,
+        "diff_lots": 0.0,
+        "market_value_bn": 321.89
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 28151.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 11.67
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 557.01,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.23
+      }
+    ],
+    "2890": [
+      {
+        "etf_code": "0056",
+        "etf_name": "元大台灣高股息",
+        "lots": 830255.16,
+        "diff_lots": 0.0,
+        "market_value_bn": 303.47
+      },
+      {
+        "etf_code": "00406A",
+        "etf_name": "主動中信台灣收益",
+        "lots": 10300.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.76
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 6164.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.25
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 1403.88,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.51
+      }
+    ],
+    "2357": [
+      {
+        "etf_code": "0056",
+        "etf_name": "元大台灣高股息",
+        "lots": 37901.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 290.95
+      },
+      {
+        "etf_code": "00919",
+        "etf_name": "群益台灣精選高息",
+        "lots": 41480.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 318.56
+      },
+      {
+        "etf_code": "00992A",
+        "etf_name": "主動群益科技創新",
+        "lots": 206.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.58
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 402.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.09
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 1746.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 13.41
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 908.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 6.97
+      },
+      {
+        "etf_code": "00415A",
+        "etf_name": "主動群益核心50",
+        "lots": 2.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "00894",
+        "etf_name": "中信小資高價30",
+        "lots": 247.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.9
+      },
+      {
+        "etf_code": "00946",
+        "etf_name": "群益科技高息成長",
+        "lots": 518.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.98
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 8.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 1.48,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00964",
+        "etf_name": "中信亞太高股息",
+        "lots": 33.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.26
+      }
+    ],
+    "2891": [
+      {
+        "etf_code": "0056",
+        "etf_name": "元大台灣高股息",
+        "lots": 478886.97,
+        "diff_lots": 0.0,
+        "market_value_bn": 288.74
+      },
+      {
+        "etf_code": "00919",
+        "etf_name": "群益台灣精選高息",
+        "lots": 954537.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 575.58
+      },
+      {
+        "etf_code": "00981A",
+        "etf_name": "主動統一台股增長",
+        "lots": 9355.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.64
+      },
+      {
+        "etf_code": "00403A",
+        "etf_name": "主動統一升級50",
+        "lots": 3000.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.81
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 7449.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.49
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 20942.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.63
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 1199.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.72
+      },
+      {
+        "etf_code": "0055",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
+        "lots": 12865.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 7.76
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 10.78,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
     "2881": [
       {
         "etf_code": "00919",
@@ -84028,6 +88134,13 @@
         "lots": 14059.65,
         "diff_lots": 0.0,
         "market_value_bn": 17.29
+      },
+      {
+        "etf_code": "0055",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
+        "lots": 6200.22,
+        "diff_lots": 0.0,
+        "market_value_bn": 7.62
       },
       {
         "etf_code": "00912",
@@ -84074,62 +88187,18 @@
         "market_value_bn": 15.25
       },
       {
+        "etf_code": "0055",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
+        "lots": 7334.69,
+        "diff_lots": 0.0,
+        "market_value_bn": 7.01
+      },
+      {
         "etf_code": "00912",
         "etf_name": "中信臺灣智慧50",
         "lots": 273.11,
         "diff_lots": 0.0,
         "market_value_bn": 0.26
-      }
-    ],
-    "2891": [
-      {
-        "etf_code": "00919",
-        "etf_name": "群益台灣精選高息",
-        "lots": 954537.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 575.58
-      },
-      {
-        "etf_code": "00981A",
-        "etf_name": "主動統一台股增長",
-        "lots": 9355.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 5.64
-      },
-      {
-        "etf_code": "00403A",
-        "etf_name": "主動統一升級50",
-        "lots": 3000.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.81
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 7449.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.49
-      },
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 20942.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 12.63
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 1199.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.72
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 10.78,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
       }
     ],
     "2382": [
@@ -84220,90 +88289,18 @@
         "market_value_bn": 14.72
       },
       {
+        "etf_code": "0055",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
+        "lots": 17388.62,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.58
+      },
+      {
         "etf_code": "00912",
         "etf_name": "中信臺灣智慧50",
         "lots": 1256.97,
         "diff_lots": 0.0,
         "market_value_bn": 0.4
-      }
-    ],
-    "2357": [
-      {
-        "etf_code": "00919",
-        "etf_name": "群益台灣精選高息",
-        "lots": 41480.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 318.56
-      },
-      {
-        "etf_code": "00992A",
-        "etf_name": "主動群益科技創新",
-        "lots": 206.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.58
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 402.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.09
-      },
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 1746.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 13.41
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 908.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 6.97
-      },
-      {
-        "etf_code": "00415A",
-        "etf_name": "主動群益核心50",
-        "lots": 2.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      },
-      {
-        "etf_code": "00894",
-        "etf_name": "中信小資高價30",
-        "lots": 247.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.9
-      },
-      {
-        "etf_code": "00946",
-        "etf_name": "群益科技高息成長",
-        "lots": 518.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.98
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 8.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.06
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 1.48,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00964",
-        "etf_name": "中信亞太高股息",
-        "lots": 33.7,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.26
       }
     ],
     "2603": [
@@ -84431,6 +88428,13 @@
         "market_value_bn": 0.16
       },
       {
+        "etf_code": "0051",
+        "etf_name": "元大台灣中型100",
+        "lots": 157.07,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.09
+      },
+      {
         "etf_code": "00912",
         "etf_name": "中信臺灣智慧50",
         "lots": 11.4,
@@ -84487,6 +88491,13 @@
         "lots": 959.0,
         "diff_lots": 0.0,
         "market_value_bn": 4.26
+      },
+      {
+        "etf_code": "0051",
+        "etf_name": "元大台灣中型100",
+        "lots": 183.44,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.82
       },
       {
         "etf_code": "00964",
@@ -84570,6 +88581,13 @@
         "lots": 12550.0,
         "diff_lots": 0.0,
         "market_value_bn": 102.66
+      },
+      {
+        "etf_code": "00940",
+        "etf_name": "元大臺灣價值高息ETF",
+        "lots": 2241.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 18.31
       },
       {
         "etf_code": "00939",
@@ -84699,6 +88717,13 @@
         "lots": 26720.0,
         "diff_lots": 0.0,
         "market_value_bn": 54.24
+      },
+      {
+        "etf_code": "00940",
+        "etf_name": "元大臺灣價值高息ETF",
+        "lots": 9540.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 19.38
       },
       {
         "etf_code": "00934",
@@ -85060,206 +89085,6 @@
         "market_value_bn": 0.79
       }
     ],
-    "2330": [
-      {
-        "etf_code": "00981A",
-        "etf_name": "主動統一台股增長",
-        "lots": 20216.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 426.56
-      },
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 7892.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 166.52
-      },
-      {
-        "etf_code": "00403A",
-        "etf_name": "主動統一升級50",
-        "lots": 8850.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 186.74
-      },
-      {
-        "etf_code": "00927",
-        "etf_name": "群益半導體收益",
-        "lots": 4931.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 104.04
-      },
-      {
-        "etf_code": "00891",
-        "etf_name": "中信關鍵半導體",
-        "lots": 13496.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 284.77
-      },
-      {
-        "etf_code": "00992A",
-        "etf_name": "主動群益科技創新",
-        "lots": 1246.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 26.29
-      },
-      {
-        "etf_code": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "lots": 1609.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 33.95
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 6708.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 141.54
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 671.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 14.16
-      },
-      {
-        "etf_code": "00415A",
-        "etf_name": "主動群益核心50",
-        "lots": 701.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 14.79
-      },
-      {
-        "etf_code": "00997A",
-        "etf_name": "主動群益美國增長",
-        "lots": 132.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.8
-      },
-      {
-        "etf_code": "00894",
-        "etf_name": "中信小資高價30",
-        "lots": 893.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 18.84
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 148.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.12
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 476.12,
-        "diff_lots": 0.0,
-        "market_value_bn": 10.05
-      }
-    ],
-    "2454": [
-      {
-        "etf_code": "00981A",
-        "etf_name": "主動統一台股增長",
-        "lots": 6012.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 228.16
-      },
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 3368.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 127.82
-      },
-      {
-        "etf_code": "00403A",
-        "etf_name": "主動統一升級50",
-        "lots": 2140.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 81.21
-      },
-      {
-        "etf_code": "00927",
-        "etf_name": "群益半導體收益",
-        "lots": 2663.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 101.06
-      },
-      {
-        "etf_code": "00891",
-        "etf_name": "中信關鍵半導體",
-        "lots": 2269.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 86.11
-      },
-      {
-        "etf_code": "00992A",
-        "etf_name": "主動群益科技創新",
-        "lots": 371.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 14.08
-      },
-      {
-        "etf_code": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "lots": 957.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 36.32
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 818.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 31.04
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 131.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.97
-      },
-      {
-        "etf_code": "00415A",
-        "etf_name": "主動群益核心50",
-        "lots": 100.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.79
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 70.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.66
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 27.4,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.04
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 207.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 7.46
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 13.0,
-        "diff_lots": -11.0,
-        "market_value_bn": 0.47
-      }
-    ],
     "2383": [
       {
         "etf_code": "00981A",
@@ -85430,113 +89255,6 @@
         "lots": 1.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.03
-      }
-    ],
-    "3711": [
-      {
-        "etf_code": "00981A",
-        "etf_name": "主動統一台股增長",
-        "lots": 27417.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 146.96
-      },
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 13670.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 73.27
-      },
-      {
-        "etf_code": "00403A",
-        "etf_name": "主動統一升級50",
-        "lots": 6000.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 32.16
-      },
-      {
-        "etf_code": "00927",
-        "etf_name": "群益半導體收益",
-        "lots": 9745.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 52.23
-      },
-      {
-        "etf_code": "00891",
-        "etf_name": "中信關鍵半導體",
-        "lots": 5576.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 29.89
-      },
-      {
-        "etf_code": "00992A",
-        "etf_name": "主動群益科技創新",
-        "lots": 755.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.05
-      },
-      {
-        "etf_code": "00982A",
-        "etf_name": "主動群益台灣強棒",
-        "lots": 1888.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 10.12
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 1846.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 9.89
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 419.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.25
-      },
-      {
-        "etf_code": "00415A",
-        "etf_name": "主動群益核心50",
-        "lots": 1114.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 5.97
-      },
-      {
-        "etf_code": "00894",
-        "etf_name": "中信小資高價30",
-        "lots": 557.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.99
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 231.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.24
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 34.23,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.18
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 1500.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 7.91
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 110.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.58
       }
     ],
     "2345": [
@@ -85839,6 +89557,13 @@
         "lots": 110.0,
         "diff_lots": 0.0,
         "market_value_bn": 4.42
+      },
+      {
+        "etf_code": "006201",
+        "etf_name": "元大櫃買ETF傘型證券投資信託基金之富櫃50",
+        "lots": 20.85,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.92
       }
     ],
     "2327": [
@@ -85890,57 +89615,6 @@
         "lots": 1.36,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
-      }
-    ],
-    "2308": [
-      {
-        "etf_code": "00981A",
-        "etf_name": "主動統一台股增長",
-        "lots": 8106.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 84.71
-      },
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 3823.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 39.95
-      },
-      {
-        "etf_code": "00992A",
-        "etf_name": "主動群益科技創新",
-        "lots": 350.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.66
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 1134.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 11.85
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 614.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 6.42
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 73.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.76
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 33.1,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.35
       }
     ],
     "3443": [
@@ -86447,6 +90121,13 @@
         "lots": 6.57,
         "diff_lots": 0.0,
         "market_value_bn": 0.78
+      },
+      {
+        "etf_code": "006201",
+        "etf_name": "元大櫃買ETF傘型證券投資信託基金之富櫃50",
+        "lots": 8.27,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.99
       }
     ],
     "6669": [
@@ -86737,57 +90418,6 @@
         "lots": 4.79,
         "diff_lots": 0.0,
         "market_value_bn": 0.11
-      }
-    ],
-    "2317": [
-      {
-        "etf_code": "00981A",
-        "etf_name": "主動統一台股增長",
-        "lots": 4637.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 9.88
-      },
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 2345.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.99
-      },
-      {
-        "etf_code": "00403A",
-        "etf_name": "主動統一升級50",
-        "lots": 3200.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 6.82
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 6655.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 14.18
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 3804.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 8.1
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 110.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.23
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 2.95,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
       }
     ],
     "3264": [
@@ -87434,71 +91064,6 @@
         "market_value_bn": 0.33
       }
     ],
-    "1303": [
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 23028.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 56.88
-      },
-      {
-        "etf_code": "00403A",
-        "etf_name": "主動統一升級50",
-        "lots": 10700.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 26.43
-      },
-      {
-        "etf_code": "00992A",
-        "etf_name": "主動群益科技創新",
-        "lots": 5245.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 12.95
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 2068.8,
-        "diff_lots": 0.0,
-        "market_value_bn": 5.11
-      },
-      {
-        "etf_code": "00415A",
-        "etf_name": "主動群益核心50",
-        "lots": 1242.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.07
-      },
-      {
-        "etf_code": "00894",
-        "etf_name": "中信小資高價30",
-        "lots": 1051.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.6
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 442.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.09
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 2.94,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 4800.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 11.47
-      }
-    ],
     "2059": [
       {
         "etf_code": "00406A",
@@ -87590,6 +91155,13 @@
         "etf_code": "00928",
         "etf_name": "中信上櫃ESG30",
         "lots": 90.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.51
+      },
+      {
+        "etf_code": "006201",
+        "etf_name": "元大櫃買ETF傘型證券投資信託基金之富櫃50",
+        "lots": 90.6,
         "diff_lots": 0.0,
         "market_value_bn": 0.51
       }
@@ -87805,6 +91377,13 @@
         "lots": 17.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.71
+      },
+      {
+        "etf_code": "0051",
+        "etf_name": "元大台灣中型100",
+        "lots": 26.56,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.11
       }
     ],
     "2886": [
@@ -87886,6 +91465,13 @@
         "lots": 20837.43,
         "diff_lots": 0.0,
         "market_value_bn": 12.96
+      },
+      {
+        "etf_code": "0055",
+        "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
+        "lots": 8265.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.14
       },
       {
         "etf_code": "00995A",
@@ -88124,6 +91710,13 @@
         "lots": 13.58,
         "diff_lots": 0.0,
         "market_value_bn": 0.44
+      },
+      {
+        "etf_code": "006201",
+        "etf_name": "元大櫃買ETF傘型證券投資信託基金之富櫃50",
+        "lots": 17.06,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.55
       }
     ],
     "3491": [
@@ -88191,29 +91784,6 @@
         "lots": 122.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.26
-      }
-    ],
-    "2890": [
-      {
-        "etf_code": "00406A",
-        "etf_name": "主動中信台灣收益",
-        "lots": 10300.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.76
-      },
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 6164.5,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.25
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 1403.88,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.51
       }
     ],
     "1727": [
@@ -88588,6 +92158,13 @@
         "lots": 41.76,
         "diff_lots": 0.0,
         "market_value_bn": 0.7
+      },
+      {
+        "etf_code": "006201",
+        "etf_name": "元大櫃買ETF傘型證券投資信託基金之富櫃50",
+        "lots": 36.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.6
       }
     ],
     "6196": [
@@ -96401,6 +99978,184 @@
         "market_value_bn": 0.0
       }
     ],
+    "3045": [
+      {
+        "etf_code": "00713",
+        "etf_name": "元大台灣高股息低波動ETF",
+        "lots": 82589.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 104.44
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 720.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.91
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 6759.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 8.55
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 671.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.85
+      },
+      {
+        "etf_code": "00896",
+        "etf_name": "中信綠能及電動車",
+        "lots": 1869.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.36
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 5.84,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "1216": [
+      {
+        "etf_code": "00713",
+        "etf_name": "元大台灣高股息低波動ETF",
+        "lots": 118888.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 93.54
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 1609.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.27
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 5332.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.2
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 1021.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.8
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 9.54,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "2892": [
+      {
+        "etf_code": "00713",
+        "etf_name": "元大台灣高股息低波動ETF",
+        "lots": 187456.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 67.91
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 4481.58,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.62
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 27363.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 9.92
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 2205.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.8
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 787.35,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.29
+      }
+    ],
+    "2912": [
+      {
+        "etf_code": "00713",
+        "etf_name": "元大台灣高股息低波動ETF",
+        "lots": 31507.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 65.09
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 625.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.29
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 1384.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.86
+      }
+    ],
+    "4904": [
+      {
+        "etf_code": "00713",
+        "etf_name": "元大台灣高股息低波動ETF",
+        "lots": 50923.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 53.48
+      },
+      {
+        "etf_code": "00923",
+        "etf_name": "群益台ESG低碳50",
+        "lots": 842.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.88
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 4022.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.22
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 770.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.81
+      },
+      {
+        "etf_code": "00946",
+        "etf_name": "群益科技高息成長",
+        "lots": 238.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.25
+      }
+    ],
     "US404280DW61": [
       {
         "etf_code": "00773B",
@@ -97646,6 +101401,155 @@
         "lots": 290.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.55
+      }
+    ],
+    "1476": [
+      {
+        "etf_code": "00940",
+        "etf_name": "元大臺灣價值高息ETF",
+        "lots": 4668.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 18.15
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 844.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.28
+      }
+    ],
+    "6505": [
+      {
+        "etf_code": "00940",
+        "etf_name": "元大臺灣價值高息ETF",
+        "lots": 20467.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 17.14
+      },
+      {
+        "etf_code": "00912",
+        "etf_name": "中信臺灣智慧50",
+        "lots": 6.89,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "2610": [
+      {
+        "etf_code": "00940",
+        "etf_name": "元大臺灣價值高息ETF",
+        "lots": 78660.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 16.69
+      },
+      {
+        "etf_code": "00939",
+        "etf_name": "統一台灣高息動能",
+        "lots": 5564.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.18
+      },
+      {
+        "etf_code": "00934",
+        "etf_name": "中信成長高股息",
+        "lots": 3843.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.82
+      },
+      {
+        "etf_code": "00995A",
+        "etf_name": "主動中信台灣卓越",
+        "lots": 2.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "AAPL UQ": [
+      {
+        "etf_code": "00646",
+        "etf_name": "元大標普500傘型證券投資信託基金之標普500",
+        "lots": 340.86,
+        "diff_lots": 0.0,
+        "market_value_bn": 39.69
+      },
+      {
+        "etf_code": "00861",
+        "etf_name": "元大全球未來通訊ETF",
+        "lots": 43.08,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.01
+      }
+    ],
+    "MSFT UQ": [
+      {
+        "etf_code": "00646",
+        "etf_name": "元大標普500傘型證券投資信託基金之標普500",
+        "lots": 173.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 26.23
+      },
+      {
+        "etf_code": "009820",
+        "etf_name": "元大納斯達克100增強成長精選ETF",
+        "lots": 45.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 6.83
+      },
+      {
+        "etf_code": "00762",
+        "etf_name": "元大全球人工智慧ETF",
+        "lots": 26.86,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.07
+      }
+    ],
+    "NVDA UQ": [
+      {
+        "etf_code": "00646",
+        "etf_name": "元大標普500傘型證券投資信託基金之標普500",
+        "lots": 565.21,
+        "diff_lots": 0.0,
+        "market_value_bn": 24.8
+      },
+      {
+        "etf_code": "009820",
+        "etf_name": "元大納斯達克100增強成長精選ETF",
+        "lots": 104.36,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.58
+      },
+      {
+        "etf_code": "00762",
+        "etf_name": "元大全球人工智慧ETF",
+        "lots": 61.76,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.71
+      }
+    ],
+    "AMZN UQ": [
+      {
+        "etf_code": "00646",
+        "etf_name": "元大標普500傘型證券投資信託基金之標普500",
+        "lots": 229.25,
+        "diff_lots": 0.0,
+        "market_value_bn": 19.52
+      },
+      {
+        "etf_code": "009820",
+        "etf_name": "元大納斯達克100增強成長精選ETF",
+        "lots": 88.15,
+        "diff_lots": 0.0,
+        "market_value_bn": 7.5
+      }
+    ],
+    "GOOGL UQ": [
+      {
+        "etf_code": "00646",
+        "etf_name": "元大標普500傘型證券投資信託基金之標普500",
+        "lots": 137.05,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.82
       }
     ],
     "3026": [
@@ -101480,66 +105384,6 @@
         "market_value_bn": 0.01
       }
     ],
-    "2892": [
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 4481.58,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.62
-      },
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 27363.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 9.92
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 2205.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.8
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 787.35,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.29
-      }
-    ],
-    "1216": [
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 1609.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.27
-      },
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 5332.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.2
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 1021.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.8
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 9.54,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
     "5880": [
       {
         "etf_code": "00923",
@@ -101547,43 +105391,6 @@
         "lots": 4203.65,
         "diff_lots": 0.0,
         "market_value_bn": 1.1
-      }
-    ],
-    "3045": [
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 720.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.91
-      },
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 6759.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 8.55
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 671.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.85
-      },
-      {
-        "etf_code": "00896",
-        "etf_name": "中信綠能及電動車",
-        "lots": 1869.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.36
-      },
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 5.84,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
       }
     ],
     "2801": [
@@ -101616,36 +105423,6 @@
         "lots": 7846.0,
         "diff_lots": 0.0,
         "market_value_bn": 1.89
-      }
-    ],
-    "4904": [
-      {
-        "etf_code": "00923",
-        "etf_name": "群益台ESG低碳50",
-        "lots": 842.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.88
-      },
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 4022.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.22
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 770.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.81
-      },
-      {
-        "etf_code": "00946",
-        "etf_name": "群益科技高息成長",
-        "lots": 238.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.25
       }
     ],
     "2207": [
@@ -103499,20 +107276,294 @@
         "market_value_bn": 0.13
       }
     ],
-    "2880": [
+    "GOOGL US": [
       {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 28151.33,
+        "etf_code": "00990A",
+        "etf_name": "元大全球AI新經濟主動式ETF",
+        "lots": 159.48,
         "diff_lots": 0.0,
-        "market_value_bn": 11.67
+        "market_value_bn": 14.89
       },
       {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 557.01,
+        "etf_code": "00997A",
+        "etf_name": "主動群益美國增長",
+        "lots": 26.9,
         "diff_lots": 0.0,
-        "market_value_bn": 0.23
+        "market_value_bn": 2.51
+      },
+      {
+        "etf_code": "009824",
+        "etf_name": "群益美國科技巨頭",
+        "lots": 14.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.34
+      },
+      {
+        "etf_code": "009800",
+        "etf_name": "中信NASDAQ",
+        "lots": 11.76,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009823",
+        "etf_name": "群益S&P500",
+        "lots": 9.09,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.85
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 44.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      },
+      {
+        "etf_code": "00757",
+        "etf_name": "統一FANG+",
+        "lots": 320.81,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.91
+      },
+      {
+        "etf_code": "00983A",
+        "etf_name": "主動中信ARK創新",
+        "lots": 1.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 13.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      },
+      {
+        "etf_code": "009811",
+        "etf_name": "統一美國50",
+        "lots": 12.59,
+        "diff_lots": -0.04,
+        "market_value_bn": 0.04
+      }
+    ],
+    "META US": [
+      {
+        "etf_code": "00990A",
+        "etf_name": "元大全球AI新經濟主動式ETF",
+        "lots": 63.84,
+        "diff_lots": 0.0,
+        "market_value_bn": 13.73
+      },
+      {
+        "etf_code": "009824",
+        "etf_name": "群益美國科技巨頭",
+        "lots": 4.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.96
+      },
+      {
+        "etf_code": "009800",
+        "etf_name": "中信NASDAQ",
+        "lots": 5.96,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      },
+      {
+        "etf_code": "009823",
+        "etf_name": "群益S&P500",
+        "lots": 3.42,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.74
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 10.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.07
+      },
+      {
+        "etf_code": "00757",
+        "etf_name": "統一FANG+",
+        "lots": 163.37,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.06
+      },
+      {
+        "etf_code": "00983A",
+        "etf_name": "主動中信ARK創新",
+        "lots": 1.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 0.99,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009811",
+        "etf_name": "統一美國50",
+        "lots": 4.74,
+        "diff_lots": -0.01,
+        "market_value_bn": 0.03
+      }
+    ],
+    "PANW US": [
+      {
+        "etf_code": "00990A",
+        "etf_name": "元大全球AI新經濟主動式ETF",
+        "lots": 85.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.9
+      },
+      {
+        "etf_code": "00997A",
+        "etf_name": "主動群益美國增長",
+        "lots": 14.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.17
+      },
+      {
+        "etf_code": "009824",
+        "etf_name": "群益美國科技巨頭",
+        "lots": 1.85,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.28
+      },
+      {
+        "etf_code": "009800",
+        "etf_name": "中信NASDAQ",
+        "lots": 4.51,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "009823",
+        "etf_name": "群益S&P500",
+        "lots": 1.26,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 140.0,
+        "diff_lots": 15.0,
+        "market_value_bn": 0.64
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 7.39,
+        "diff_lots": 2.67,
+        "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009811",
+        "etf_name": "統一美國50",
+        "lots": 1.74,
+        "diff_lots": -0.01,
+        "market_value_bn": 0.01
+      }
+    ],
+    "PLTR US": [
+      {
+        "etf_code": "00990A",
+        "etf_name": "元大全球AI新經濟主動式ETF",
+        "lots": 199.84,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.45
+      },
+      {
+        "etf_code": "00997A",
+        "etf_name": "主動群益美國增長",
+        "lots": 29.99,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.87
+      },
+      {
+        "etf_code": "009824",
+        "etf_name": "群益美國科技巨頭",
+        "lots": 22.26,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.39
+      },
+      {
+        "etf_code": "009800",
+        "etf_name": "中信NASDAQ",
+        "lots": 12.73,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "009823",
+        "etf_name": "群益S&P500",
+        "lots": 3.56,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 410.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.77
+      },
+      {
+        "etf_code": "00757",
+        "etf_name": "統一FANG+",
+        "lots": 630.92,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.19
+      },
+      {
+        "etf_code": "00983A",
+        "etf_name": "主動中信ARK創新",
+        "lots": 5.65,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 51.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
+      },
+      {
+        "etf_code": "009811",
+        "etf_name": "統一美國50",
+        "lots": 4.76,
+        "diff_lots": -0.01,
+        "market_value_bn": 0.01
+      }
+    ],
+    "ANT US": [
+      {
+        "etf_code": "00990A",
+        "etf_name": "元大全球AI新經濟主動式ETF",
+        "lots": 311.2,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.18
+      },
+      {
+        "etf_code": "00988A",
+        "etf_name": "主動統一全球創新",
+        "lots": 380.16,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.45
+      },
+      {
+        "etf_code": "00411A",
+        "etf_name": "主動統一前沿科技",
+        "lots": 54.03,
+        "diff_lots": 8.59,
+        "market_value_bn": 0.06
       }
     ],
     "3042": [
@@ -103522,22 +107573,6 @@
         "lots": 1207.0,
         "diff_lots": 0.0,
         "market_value_bn": 1.5
-      }
-    ],
-    "2912": [
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 625.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.29
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 1384.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.86
       }
     ],
     "2609": [
@@ -103563,29 +107598,6 @@
         "lots": 2583.0,
         "diff_lots": 0.0,
         "market_value_bn": 1.19
-      }
-    ],
-    "2610": [
-      {
-        "etf_code": "00939",
-        "etf_name": "統一台灣高息動能",
-        "lots": 5564.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.18
-      },
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 3843.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.82
-      },
-      {
-        "etf_code": "00995A",
-        "etf_name": "主動中信台灣卓越",
-        "lots": 2.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
       }
     ],
     "6409": [
@@ -105403,15 +109415,6 @@
         "market_value_bn": 3.52
       }
     ],
-    "1476": [
-      {
-        "etf_code": "00934",
-        "etf_name": "中信成長高股息",
-        "lots": 844.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.28
-      }
-    ],
     "3005": [
       {
         "etf_code": "00934",
@@ -105503,6 +109506,40 @@
         "lots": 680.41,
         "diff_lots": 0.0,
         "market_value_bn": 0.94
+      }
+    ],
+    "GC_202702": [
+      {
+        "etf_code": "00635U",
+        "etf_name": "元大標普高盛黃金ER指數股票型",
+        "lots": 1.13,
+        "diff_lots": 0.0,
+        "market_value_bn": 141.94
+      },
+      {
+        "etf_code": "00708L",
+        "etf_name": "元大標普高盛黃金ER單日正向2倍指數股票型",
+        "lots": 1.44,
+        "diff_lots": 0.0,
+        "market_value_bn": 180.26
+      }
+    ],
+    "3188 HK": [
+      {
+        "etf_code": "00637L",
+        "etf_name": "元大滬深300傘型證券投資信託基金之滬深300單日正向2倍",
+        "lots": 6000.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.41
+      }
+    ],
+    "0061": [
+      {
+        "etf_code": "00637L",
+        "etf_name": "元大滬深300傘型證券投資信託基金之滬深300單日正向2倍",
+        "lots": 8511.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.9
       }
     ],
     "000150 KP": [
@@ -105675,6 +109712,13 @@
         "lots": 4440.0,
         "diff_lots": 0.0,
         "market_value_bn": 2.65
+      },
+      {
+        "etf_code": "0051",
+        "etf_name": "元大台灣中型100",
+        "lots": 1328.74,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.79
       }
     ],
     "3481": [
@@ -105684,6 +109728,13 @@
         "lots": 7824.0,
         "diff_lots": 0.0,
         "market_value_bn": 2.64
+      },
+      {
+        "etf_code": "0051",
+        "etf_name": "元大台灣中型100",
+        "lots": 2361.08,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.8
       },
       {
         "etf_code": "00912",
@@ -106305,6 +110356,20 @@
         "lots": 13.5,
         "diff_lots": 0.0,
         "market_value_bn": 0.16
+      },
+      {
+        "etf_code": "00876",
+        "etf_name": "元大全球5G關鍵科技ETF",
+        "lots": 8.88,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.82
+      },
+      {
+        "etf_code": "00660",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+        "lots": 0.57,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.25
       }
     ],
     "LRCX US": [
@@ -106537,6 +110602,15 @@
         "lots": 3.2,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      }
+    ],
+    "SI_202703": [
+      {
+        "etf_code": "00738U",
+        "etf_name": "元大道瓊白銀ER指數股票型",
+        "lots": 1.21,
+        "diff_lots": 0.0,
+        "market_value_bn": 91.58
       }
     ],
     "AAPL US": [
@@ -106944,71 +111018,6 @@
         "market_value_bn": 0.07
       }
     ],
-    "GOOGL US": [
-      {
-        "etf_code": "00997A",
-        "etf_name": "主動群益美國增長",
-        "lots": 26.9,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.51
-      },
-      {
-        "etf_code": "009824",
-        "etf_name": "群益美國科技巨頭",
-        "lots": 14.39,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.34
-      },
-      {
-        "etf_code": "009800",
-        "etf_name": "中信NASDAQ",
-        "lots": 11.76,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.03
-      },
-      {
-        "etf_code": "009823",
-        "etf_name": "群益S&P500",
-        "lots": 9.09,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.85
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 44.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.12
-      },
-      {
-        "etf_code": "00757",
-        "etf_name": "統一FANG+",
-        "lots": 320.81,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.91
-      },
-      {
-        "etf_code": "00983A",
-        "etf_name": "主動中信ARK創新",
-        "lots": 1.39,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 13.14,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.04
-      },
-      {
-        "etf_code": "009811",
-        "etf_name": "統一美國50",
-        "lots": 12.59,
-        "diff_lots": -0.04,
-        "market_value_bn": 0.04
-      }
-    ],
     "CRL US": [
       {
         "etf_code": "00997A",
@@ -107099,57 +111108,6 @@
         "market_value_bn": 0.01
       }
     ],
-    "PANW US": [
-      {
-        "etf_code": "00997A",
-        "etf_name": "主動群益美國增長",
-        "lots": 14.43,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.17
-      },
-      {
-        "etf_code": "009824",
-        "etf_name": "群益美國科技巨頭",
-        "lots": 1.85,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.28
-      },
-      {
-        "etf_code": "009800",
-        "etf_name": "中信NASDAQ",
-        "lots": 4.51,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      },
-      {
-        "etf_code": "009823",
-        "etf_name": "群益S&P500",
-        "lots": 1.26,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.19
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 140.0,
-        "diff_lots": 15.0,
-        "market_value_bn": 0.64
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 7.39,
-        "diff_lots": 2.67,
-        "market_value_bn": 0.03
-      },
-      {
-        "etf_code": "009811",
-        "etf_name": "統一美國50",
-        "lots": 1.74,
-        "diff_lots": -0.01,
-        "market_value_bn": 0.01
-      }
-    ],
     "009150 KS": [
       {
         "etf_code": "00997A",
@@ -107187,71 +111145,6 @@
         "lots": 0.63,
         "diff_lots": -0.0,
         "market_value_bn": 0.0
-      }
-    ],
-    "PLTR US": [
-      {
-        "etf_code": "00997A",
-        "etf_name": "主動群益美國增長",
-        "lots": 29.99,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.87
-      },
-      {
-        "etf_code": "009824",
-        "etf_name": "群益美國科技巨頭",
-        "lots": 22.26,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.39
-      },
-      {
-        "etf_code": "009800",
-        "etf_name": "中信NASDAQ",
-        "lots": 12.73,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      },
-      {
-        "etf_code": "009823",
-        "etf_name": "群益S&P500",
-        "lots": 3.56,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.22
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 410.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.77
-      },
-      {
-        "etf_code": "00757",
-        "etf_name": "統一FANG+",
-        "lots": 630.92,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.19
-      },
-      {
-        "etf_code": "00983A",
-        "etf_name": "主動中信ARK創新",
-        "lots": 5.65,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 51.3,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.1
-      },
-      {
-        "etf_code": "009811",
-        "etf_name": "統一美國50",
-        "lots": 4.76,
-        "diff_lots": -0.01,
-        "market_value_bn": 0.01
       }
     ],
     "SN US": [
@@ -107796,6 +111689,104 @@
         "market_value_bn": 0.0
       }
     ],
+    "AVGO UQ": [
+      {
+        "etf_code": "009820",
+        "etf_name": "元大納斯達克100增強成長精選ETF",
+        "lots": 53.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.59
+      },
+      {
+        "etf_code": "00876",
+        "etf_name": "元大全球5G關鍵科技ETF",
+        "lots": 42.17,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.41
+      },
+      {
+        "etf_code": "00861",
+        "etf_name": "元大全球未來通訊ETF",
+        "lots": 39.54,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.13
+      }
+    ],
+    "META UQ": [
+      {
+        "etf_code": "009820",
+        "etf_name": "元大納斯達克100增強成長精選ETF",
+        "lots": 24.77,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.33
+      },
+      {
+        "etf_code": "00762",
+        "etf_name": "元大全球人工智慧ETF",
+        "lots": 20.53,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.42
+      }
+    ],
+    "6701 JT": [
+      {
+        "etf_code": "00965",
+        "etf_name": "元大全球航太與防衛科技ETF",
+        "lots": 555.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 6.31
+      }
+    ],
+    "PLTR UQ": [
+      {
+        "etf_code": "00965",
+        "etf_name": "元大全球航太與防衛科技ETF",
+        "lots": 91.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.69
+      },
+      {
+        "etf_code": "00762",
+        "etf_name": "元大全球人工智慧ETF",
+        "lots": 47.15,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.93
+      }
+    ],
+    "PANW UQ": [
+      {
+        "etf_code": "00965",
+        "etf_name": "元大全球航太與防衛科技ETF",
+        "lots": 34.29,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.16
+      }
+    ],
+    "GE UN": [
+      {
+        "etf_code": "00965",
+        "etf_name": "元大全球航太與防衛科技ETF",
+        "lots": 43.84,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.01
+      },
+      {
+        "etf_code": "009801",
+        "etf_name": "中信美國創新科技",
+        "lots": 1.78,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "UB_202703": [
+      {
+        "etf_code": "00680L",
+        "etf_name": "元大美國政府20年期債券ETF傘型證券投資信託基金之元大美國政府20年期債券單日正向2倍",
+        "lots": 4.05,
+        "diff_lots": 0.0,
+        "market_value_bn": 145.76
+      }
+    ],
     "8001 JP": [
       {
         "etf_code": "00955",
@@ -108281,6 +112272,22 @@
         "market_value_bn": 0.33
       }
     ],
+    "APH UN": [
+      {
+        "etf_code": "00876",
+        "etf_name": "元大全球5G關鍵科技ETF",
+        "lots": 161.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.13
+      },
+      {
+        "etf_code": "009801",
+        "etf_name": "中信美國創新科技",
+        "lots": 4.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
     "2492": [
       {
         "etf_code": "00894",
@@ -108329,6 +112336,24 @@
         "lots": 21760.0,
         "diff_lots": 0.0,
         "market_value_bn": 4.45
+      }
+    ],
+    "CSCO UQ": [
+      {
+        "etf_code": "00861",
+        "etf_name": "元大全球未來通訊ETF",
+        "lots": 120.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 4.79
+      }
+    ],
+    "005930 KP": [
+      {
+        "etf_code": "00861",
+        "etf_name": "元大全球未來通訊ETF",
+        "lots": 75.85,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.46
       }
     ],
     "US912810EZ76": [
@@ -111756,6 +115781,15 @@
         "market_value_bn": 0.0
       }
     ],
+    "MU UQ": [
+      {
+        "etf_code": "00762",
+        "etf_name": "元大全球人工智慧ETF",
+        "lots": 14.22,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.47
+      }
+    ],
     "AMZN US": [
       {
         "etf_code": "009824",
@@ -111863,64 +115897,6 @@
         "lots": 6.99,
         "diff_lots": -0.02,
         "market_value_bn": 0.02
-      }
-    ],
-    "META US": [
-      {
-        "etf_code": "009824",
-        "etf_name": "群益美國科技巨頭",
-        "lots": 4.46,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.96
-      },
-      {
-        "etf_code": "009800",
-        "etf_name": "中信NASDAQ",
-        "lots": 5.96,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.04
-      },
-      {
-        "etf_code": "009823",
-        "etf_name": "群益S&P500",
-        "lots": 3.42,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.74
-      },
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 10.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.07
-      },
-      {
-        "etf_code": "00757",
-        "etf_name": "統一FANG+",
-        "lots": 163.37,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.06
-      },
-      {
-        "etf_code": "00983A",
-        "etf_name": "主動中信ARK創新",
-        "lots": 1.72,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 0.99,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "009811",
-        "etf_name": "統一美國50",
-        "lots": 4.74,
-        "diff_lots": -0.01,
-        "market_value_bn": 0.03
       }
     ],
     "NFLX US": [
@@ -117569,15 +121545,6 @@
         "market_value_bn": 0.02
       }
     ],
-    "6505": [
-      {
-        "etf_code": "00912",
-        "etf_name": "中信臺灣智慧50",
-        "lots": 6.89,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
     "US698299BZ66": [
       {
         "etf_code": "00884B",
@@ -118208,6 +122175,24 @@
         "market_value_bn": 0.0
       }
     ],
+    "2827 HK": [
+      {
+        "etf_code": "0061",
+        "etf_name": "元大標智滬深300",
+        "lots": 10946.8,
+        "diff_lots": 0.0,
+        "market_value_bn": 19.33
+      }
+    ],
+    "JY_202703": [
+      {
+        "etf_code": "00706L",
+        "etf_name": "元大標普日圓ER單日正向2倍指數股票型",
+        "lots": 1.54,
+        "diff_lots": 0.0,
+        "market_value_bn": 39.79
+      }
+    ],
     "285A JP": [
       {
         "etf_code": "00954",
@@ -118573,6 +122558,51 @@
         "lots": 1.1,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
+      }
+    ],
+    "9983 JT": [
+      {
+        "etf_code": "00661",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大日經225",
+        "lots": 11.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.82
+      }
+    ],
+    "6857 JT": [
+      {
+        "etf_code": "00661",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大日經225",
+        "lots": 29.6,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.64
+      }
+    ],
+    "8035 JT": [
+      {
+        "etf_code": "00661",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大日經225",
+        "lots": 69.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.14
+      }
+    ],
+    "9984 JT": [
+      {
+        "etf_code": "00661",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大日經225",
+        "lots": 111.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.79
+      }
+    ],
+    "6098 JT": [
+      {
+        "etf_code": "00661",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大日經225",
+        "lots": 13.9,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.51
       }
     ],
     "9101 JP": [
@@ -118991,6 +123021,13 @@
         "lots": 10.25,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00660",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+        "lots": 4.31,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
       }
     ],
     "MBG GY": [
@@ -119405,6 +123442,15 @@
         "lots": 195.8,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      }
+    ],
+    "CL_202702": [
+      {
+        "etf_code": "00642U",
+        "etf_name": "元大標普高盛原油ER指數股票型",
+        "lots": 0.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 13.41
       }
     ],
     "002371 CH": [
@@ -120314,22 +124360,6 @@
         "market_value_bn": 0.08
       }
     ],
-    "ANT US": [
-      {
-        "etf_code": "00988A",
-        "etf_name": "主動統一全球創新",
-        "lots": 380.16,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.45
-      },
-      {
-        "etf_code": "00411A",
-        "etf_name": "主動統一前沿科技",
-        "lots": 54.03,
-        "diff_lots": 8.59,
-        "market_value_bn": 0.06
-      }
-    ],
     "ZS US": [
       {
         "etf_code": "00988A",
@@ -120367,6 +124397,72 @@
         "lots": 14.41,
         "diff_lots": 0.0,
         "market_value_bn": 0.04
+      }
+    ],
+    "600519 CH": [
+      {
+        "etf_code": "006206",
+        "etf_name": "元大中國傘型證券投資信託基金之上證50",
+        "lots": 12.44,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.94
+      },
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 3.83,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.29
+      }
+    ],
+    "601318 CH": [
+      {
+        "etf_code": "006206",
+        "etf_name": "元大中國傘型證券投資信託基金之上證50",
+        "lots": 246.87,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.67
+      }
+    ],
+    "600036 CH": [
+      {
+        "etf_code": "006206",
+        "etf_name": "元大中國傘型證券投資信託基金之上證50",
+        "lots": 286.71,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.6
+      },
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 62.38,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "601899 CH": [
+      {
+        "etf_code": "006206",
+        "etf_name": "元大中國傘型證券投資信託基金之上證50",
+        "lots": 381.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.48
+      }
+    ],
+    "600900 CH": [
+      {
+        "etf_code": "006206",
+        "etf_name": "元大中國傘型證券投資信託基金之上證50",
+        "lots": 283.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.43
+      },
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 74.03,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
       }
     ],
     "AAPL UW": [
@@ -120432,15 +124528,6 @@
         "market_value_bn": 0.01
       }
     ],
-    "GE UN": [
-      {
-        "etf_code": "009801",
-        "etf_name": "中信美國創新科技",
-        "lots": 1.78,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
     "META UW": [
       {
         "etf_code": "009801",
@@ -120491,15 +124578,6 @@
         "etf_code": "009801",
         "etf_name": "中信美國創新科技",
         "lots": 1.75,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "APH UN": [
-      {
-        "etf_code": "009801",
-        "etf_name": "中信美國創新科技",
-        "lots": 4.12,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
       }
@@ -121026,6 +125104,33 @@
         "lots": 2.06,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      }
+    ],
+    "ES_202612": [
+      {
+        "etf_code": "00647L",
+        "etf_name": "元大標普500傘型證券投資信託基金之標普500單日正向2倍",
+        "lots": 0.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 12.24
+      }
+    ],
+    "300750 CH": [
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 13.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "688256 CH": [
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 1.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
       }
     ],
     "AA UN": [
@@ -124032,6 +128137,94 @@
         "lots": 0.36,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      }
+    ],
+    "SAP GY": [
+      {
+        "etf_code": "00660",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+        "lots": 1.9,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "SIE GY": [
+      {
+        "etf_code": "00660",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+        "lots": 1.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "ALV GY": [
+      {
+        "etf_code": "00660",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+        "lots": 0.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      }
+    ],
+    "DX_202703": [
+      {
+        "etf_code": "00683L",
+        "etf_name": "元大標普美元指數傘型期貨信託基金之元大標普美元ER單日正向2倍指數股票型",
+        "lots": 0.15,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.24
+      },
+      {
+        "etf_code": "00682U",
+        "etf_name": "元大標普美元指數傘型期貨信託基金之元大標普美元ER指數股票型",
+        "lots": 0.05,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.69
+      }
+    ],
+    "C N": [
+      {
+        "etf_code": "00771",
+        "etf_name": "元大標普美國高息特別股ETF",
+        "lots": 15.56,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      }
+    ],
+    "WFC Z": [
+      {
+        "etf_code": "00771",
+        "etf_name": "元大標普美國高息特別股ETF",
+        "lots": 13.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.08
+      }
+    ],
+    "COF I": [
+      {
+        "etf_code": "00771",
+        "etf_name": "元大標普美國高息特別股ETF",
+        "lots": 10.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      }
+    ],
+    "T C": [
+      {
+        "etf_code": "00771",
+        "etf_name": "元大標普美國高息特別股ETF",
+        "lots": 12.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      }
+    ],
+    "GS D": [
+      {
+        "etf_code": "00771",
+        "etf_name": "元大標普美國高息特別股ETF",
+        "lots": 9.35,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       }
     ],
     "US12189LAA98": [

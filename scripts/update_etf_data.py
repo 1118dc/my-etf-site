@@ -15,11 +15,13 @@ if str(SCRIPT_DIR) not in sys.path:
 import ezmoney
 import capital
 import ctbc
+import yuanta
 
 PROVIDERS = [
     ezmoney,
     capital,
     ctbc,
+    yuanta,
 ]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
