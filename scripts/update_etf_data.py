@@ -1,23 +1,30 @@
-import html
 import json
-import re
+import sys
 import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from bs4 import BeautifulSoup
 import requests
+
+# 確保不論從 Spyder 或 GitHub Actions 執行，都找得到同資料夾裡的投信模組
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+import ezmoney
+import capital
+
+PROVIDERS = [
+    ezmoney,
+    capital,
+]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
-EZMONEY_BASE = "https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode={fund_code}"
+HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-}
-
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = SCRIPT_DIR.parent
 OUTPUT_DIR = BASE_DIR / "public" / "data"
 LATEST_PATH = OUTPUT_DIR / "latest.json"
 
@@ -50,9 +57,7 @@ def fetch_json_with_retry(url: str, retries: int = 3, delay_sec: int = 10) -> li
 
 
 def fetch_market_prices_strict() -> dict[str, dict[str, Any]]:
-    """抓取台股上市（TWSE）與上櫃（TPEx）盤後收盤價與 VWAP 均價。"""
     prices: dict[str, dict[str, Any]] = {}
-
     for row in fetch_json_with_retry(TWSE_URL):
         code = str(row.get("Code", "")).strip()
         if not code:
@@ -77,93 +82,15 @@ def fetch_market_prices_strict() -> dict[str, dict[str, Any]]:
     return prices
 
 
-def discover_ezmoney_etfs() -> dict[str, dict[str, str]]:
-    """自動掃描統一投信官網全部 ETF（未來推出新商品會自動納入）。"""
-    resp = requests.get(EZMONEY_BASE.format(fund_code="49YTW"), headers=HEADERS, timeout=20)
-    resp.raise_for_status()
-    resp.encoding = "utf-8"
-
-    soup = BeautifulSoup(resp.text, "html.parser")
-    found: dict[str, dict[str, str]] = {}
-
-    for a in soup.find_all("a", href=True):
-        fc_match = re.search(r"fundCode=([A-Za-z0-9]+)", a["href"])
-        if not fc_match:
-            continue
-        text = a.get_text(strip=True)
-        m = re.match(r"^(00\d{2,4}[A-Z]?)\s+(.+)$", text)
-        if not m:
-            continue
-
-        etf_code, etf_name = m.group(1), m.group(2).strip()
-        category = "active" if (etf_code.endswith("A") or "主動" in etf_name) else "passive"
-        found[etf_code] = {
-            "name": etf_name,
-            "fund_code": fc_match.group(1),
-            "category": category,
-        }
-
-    print(f"[OK] 自動掃描到統一投信共 {len(found)} 檔 ETF")
-    return found
-
-
-def fetch_ezmoney_etf(fund_code: str) -> dict[str, Any] | None:
-    """抓取單檔統一 ETF 的真實資料日、資產規模與成分股／債券明細。"""
-    resp = requests.get(EZMONEY_BASE.format(fund_code=fund_code), headers=HEADERS, timeout=20)
-    resp.raise_for_status()
-    resp.encoding = "utf-8"
-
-    clean_text = html.unescape(resp.text)
-    matches = re.findall(r'\{[^{}]*"TranDate"[^{}]*"DetailCode"[^{}]*\}', clean_text)
-    all_items = [json.loads(m) for m in matches]
-    if not all_items:
-        return None
-
-    # 股票型優先抓 AssetCode == "ST"；若是債券型則改抓有權重且非現金/期貨的部位
-    items = [x for x in all_items if x.get("AssetCode") == "ST" and float(x.get("Share", 0)) > 0]
-    if not items:
-        items = [
-            x for x in all_items
-            if float(x.get("Share", 0)) > 0
-            and float(x.get("NavRate", 0)) > 0
-            and not str(x.get("DetailCode", "")).startswith(("C_", "M_", "RP_", "RDI_"))
-        ]
-    if not items:
-        return None
-
-    data_date = items[0]["TranDate"][:10]
-    items.sort(key=lambda x: float(x.get("NavRate", 0)), reverse=True)
-
-    top = items[0]
-    nav_rate = float(top.get("NavRate", 0))
-    aum_bn = round((float(top.get("Amount", 0)) / (nav_rate / 100)) / 1e8, 2) if nav_rate > 0 else 0.0
-
-    holdings: dict[str, dict[str, Any]] = {}
-    for x in items:
-        code = str(x["DetailCode"]).strip()
-        if not code:
-            continue
-        holdings[code] = {
-            "name": str(x.get("DetailName", code)).strip(),
-            "shares": float(x.get("Share", 0)),
-            "amount": float(x.get("Amount", 0)),
-            "weight": round(float(x.get("NavRate", 0)), 2),
-        }
-
-    return {"data_date": data_date, "aum_bn": aum_bn, "holdings": holdings}
-
-
 def build_etf_record(
-    etf_code: str,
-    meta: dict[str, str],
     fetched: dict[str, Any],
     prev_record: dict[str, Any] | None,
     prices: dict[str, dict[str, Any]],
 ) -> dict[str, Any]:
     prev_map = {
-    h["code"]: h.get("curr_shares", h.get("curr_lots", 0.0) * 1000)
-    for h in (prev_record or {}).get("holdings", [])
-}
+        h["code"]: h.get("curr_shares", h.get("curr_lots", 0.0) * 1000)
+        for h in (prev_record or {}).get("holdings", [])
+    }
     is_first_day = not bool(prev_map)
     curr_map = fetched["holdings"]
     all_codes = sorted(set(prev_map.keys()) | set(curr_map.keys()))
@@ -192,7 +119,6 @@ def build_etf_record(
         if action in counts:
             counts[action] += 1
 
-        # 單價：台股優先用證交所 VWAP，海外股／債券用官網 Amount ÷ Share 換算台幣單價
         tw_price = prices.get(code)
         if tw_price and tw_price["vwap"] > 0:
             unit_price = tw_price["vwap"]
@@ -226,9 +152,10 @@ def build_etf_record(
 
     holdings_detail.sort(key=lambda x: x["market_value_bn"], reverse=True)
     return {
-        "etf_code": etf_code,
-        "etf_name": meta["name"],
-        "category": meta["category"],
+        "etf_code": fetched["etf_code"],
+        "etf_name": fetched["etf_name"],
+        "issuer": fetched["issuer"],
+        "category": fetched["category"],
         "data_date": fetched["data_date"],
         "aum_bn": fetched["aum_bn"],
         "summary": {
@@ -245,43 +172,43 @@ def main() -> None:
     prev_payload = json.loads(LATEST_PATH.read_text(encoding="utf-8")) if LATEST_PATH.exists() else {}
     prev_etf_map = {e["etf_code"]: e for e in prev_payload.get("etfs", [])}
 
-    discovered = discover_ezmoney_etfs()
     prices = fetch_market_prices_strict()
 
+    # 依序收集各家投信的最新資料
+    fetched_map: dict[str, dict[str, Any]] = {}
+    for provider in PROVIDERS:
+        try:
+            for item in provider.fetch_all_etfs():
+                fetched_map[item["etf_code"]] = item
+        except Exception as exc:
+            print(f"[警告] {provider.__name__} 模組執行失敗，沿用該投信舊檔：{exc}")
+
+    all_etf_codes = sorted(set(prev_etf_map.keys()) | set(fetched_map.keys()))
     updated_etfs: list[dict[str, Any]] = []
     any_changed = not bool(prev_payload)
 
-    for etf_code, meta in sorted(discovered.items()):
+    for etf_code in all_etf_codes:
         prev_rec = prev_etf_map.get(etf_code)
-        try:
-            fetched = fetch_ezmoney_etf(meta["fund_code"])
-            time.sleep(1)
-        except Exception as exc:
-            print(f"[保留前日] {etf_code} 抓取異常（{exc}）")
-            if prev_rec:
-                updated_etfs.append(prev_rec)
-            continue
+        fetched = fetched_map.get(etf_code)
 
         if not fetched:
             if prev_rec:
                 updated_etfs.append(prev_rec)
             continue
 
-        # 只有出現比舊紀錄更新的日期（或新上市 ETF）才重新計算，否則沿用前日真實紀錄
         if prev_rec and fetched["data_date"] <= prev_rec.get("data_date", ""):
             print(f"[維持現狀] {etf_code} 資料日仍為 {fetched['data_date']}")
             updated_etfs.append(prev_rec)
         else:
-            rec = build_etf_record(etf_code, meta, fetched, prev_rec, prices)
+            rec = build_etf_record(fetched, prev_rec, prices)
             updated_etfs.append(rec)
             any_changed = True
-            print(f"[已更新] {etf_code} {meta['name']} -> {fetched['data_date']}（規模 {fetched['aum_bn']} 億）")
+            print(f"[已更新] {etf_code} {fetched['etf_name']} -> {fetched['data_date']}（規模 {fetched['aum_bn']} 億）")
 
     if not any_changed:
         print("[跳過] 所有 ETF 皆無新資料，不覆蓋檔案")
         return
 
-    # 依資產規模由大到小排列，並重建股票反查索引
     updated_etfs.sort(key=lambda x: x["aum_bn"], reverse=True)
     stock_to_etf: dict[str, list[dict[str, Any]]] = {}
     for etf in updated_etfs:
@@ -309,7 +236,7 @@ def main() -> None:
 
     LATEST_PATH.write_text(text, encoding="utf-8")
     (history_dir / f"{latest_date}.json").write_text(text, encoding="utf-8")
-    print(f"[DONE] 已輸出 {len(updated_etfs)} 檔統一 ETF 真實資料！")
+    print(f"[DONE] 已輸出 {len(updated_etfs)} 檔 ETF 真實資料！")
 
 
 if __name__ == "__main__":
