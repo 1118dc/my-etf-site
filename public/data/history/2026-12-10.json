@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-10",
-  "updated_at": "2026-12-11 11:52:02",
+  "updated_at": "2026-12-11 12:08:47",
   "etfs": [
     {
       "etf_code": "0050",
@@ -56207,8 +56207,8 @@
       "etf_name": "國泰智能電動車",
       "issuer": "國泰投信",
       "category": "passive",
-      "data_date": "2026-12-09",
-      "aum_bn": 130.29,
+      "data_date": "2026-12-10",
+      "aum_bn": 126.85,
       "summary": {
         "net_trade_bn": 0.0,
         "buy_bn": 0.0,
@@ -56227,10 +56227,10 @@
           "curr_shares": 197100.0,
           "curr_lots": 197.1,
           "diff_lots": 0.0,
-          "weight": 17.45,
+          "weight": 17.86,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 22.74
+          "market_value_bn": 22.66
         },
         {
           "code": "AMD.US",
@@ -56238,10 +56238,10 @@
           "curr_shares": 132228.0,
           "curr_lots": 132.23,
           "diff_lots": 0.0,
-          "weight": 14.68,
+          "weight": 14.03,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 19.13
+          "market_value_bn": 17.8
         },
         {
           "code": "TXN.US",
@@ -56249,10 +56249,10 @@
           "curr_shares": 196272.0,
           "curr_lots": 196.27,
           "diff_lots": 0.0,
-          "weight": 14.16,
+          "weight": 13.79,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 18.45
+          "market_value_bn": 17.49
         },
         {
           "code": "NVDA.US",
@@ -56260,10 +56260,10 @@
           "curr_shares": 326509.0,
           "curr_lots": 326.51,
           "diff_lots": 0.0,
-          "weight": 11.0,
+          "weight": 10.68,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 14.33
+          "market_value_bn": 13.55
         },
         {
           "code": "ABBN.SW",
@@ -56271,21 +56271,10 @@
           "curr_shares": 342456.0,
           "curr_lots": 342.46,
           "diff_lots": 0.0,
-          "weight": 7.06,
+          "weight": 7.26,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 9.2
-        },
-        {
-          "code": "IFX.GR",
-          "name": "Infineon Technolo N",
-          "curr_shares": 315119.0,
-          "curr_lots": 315.12,
-          "diff_lots": 0.0,
-          "weight": 4.01,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 5.22
+          "market_value_bn": 9.21
         },
         {
           "code": "300750.CH",
@@ -56293,10 +56282,21 @@
           "curr_shares": 518200.0,
           "curr_lots": 518.2,
           "diff_lots": 0.0,
-          "weight": 3.93,
+          "weight": 4.09,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 5.12
+          "market_value_bn": 5.19
+        },
+        {
+          "code": "IFX.GR",
+          "name": "Infineon Technolo N",
+          "curr_shares": 315119.0,
+          "curr_lots": 315.12,
+          "diff_lots": 0.0,
+          "weight": 4.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.1
         },
         {
           "code": "2308",
@@ -56304,10 +56304,10 @@
           "curr_shares": 477000.0,
           "curr_lots": 477.0,
           "diff_lots": 0.0,
-          "weight": 3.81,
+          "weight": 3.93,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 4.96
+          "market_value_bn": 4.99
         },
         {
           "code": "NXPI.US",
@@ -56315,10 +56315,10 @@
           "curr_shares": 53823.0,
           "curr_lots": 53.82,
           "diff_lots": 0.0,
-          "weight": 3.58,
+          "weight": 3.52,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 4.66
+          "market_value_bn": 4.47
         },
         {
           "code": "BE.US",
@@ -56326,10 +56326,10 @@
           "curr_shares": 71520.0,
           "curr_lots": 71.52,
           "diff_lots": 0.0,
-          "weight": 3.51,
+          "weight": 3.36,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 4.57
+          "market_value_bn": 4.26
         },
         {
           "code": "009150.KS",
@@ -56337,10 +56337,10 @@
           "curr_shares": 14927.0,
           "curr_lots": 14.93,
           "diff_lots": 0.0,
-          "weight": 2.71,
+          "weight": 2.87,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.53
+          "market_value_bn": 3.64
         },
         {
           "code": "6752.JP",
@@ -56348,10 +56348,10 @@
           "curr_shares": 567000.0,
           "curr_lots": 567.0,
           "diff_lots": 0.0,
-          "weight": 2.65,
+          "weight": 2.77,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.45
+          "market_value_bn": 3.51
         },
         {
           "code": "1211.HK",
@@ -56359,10 +56359,10 @@
           "curr_shares": 775700.0,
           "curr_lots": 775.7,
           "diff_lots": 0.0,
-          "weight": 1.34,
+          "weight": 1.43,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.75
+          "market_value_bn": 1.81
         },
         {
           "code": "6902.JP",
@@ -56370,10 +56370,10 @@
           "curr_shares": 406000.0,
           "curr_lots": 406.0,
           "diff_lots": 0.0,
-          "weight": 1.25,
+          "weight": 1.3,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.63
+          "market_value_bn": 1.65
         },
         {
           "code": "006400.KS",
@@ -56381,10 +56381,10 @@
           "curr_shares": 12061.0,
           "curr_lots": 12.06,
           "diff_lots": 0.0,
-          "weight": 1.07,
+          "weight": 1.13,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.39
+          "market_value_bn": 1.43
         },
         {
           "code": "MG.CN",
@@ -56392,21 +56392,10 @@
           "curr_shares": 49900.0,
           "curr_lots": 49.9,
           "diff_lots": 0.0,
-          "weight": 0.81,
+          "weight": 0.82,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.06
-        },
-        {
-          "code": "SWKS.US",
-          "name": "SKYWORKS SOLUTIONS INC",
-          "curr_shares": 33058.0,
-          "curr_lots": 33.06,
-          "diff_lots": 0.0,
-          "weight": 0.66,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.86
+          "market_value_bn": 1.04
         },
         {
           "code": "RIVN.US",
@@ -56414,21 +56403,21 @@
           "curr_shares": 233256.0,
           "curr_lots": 233.26,
           "diff_lots": 0.0,
-          "weight": 0.64,
+          "weight": 0.67,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.83
+          "market_value_bn": 0.85
         },
         {
-          "code": "ALB.US",
-          "name": "Albemarle Corp",
-          "curr_shares": 26817.0,
-          "curr_lots": 26.82,
+          "code": "SWKS.US",
+          "name": "SKYWORKS SOLUTIONS INC",
+          "curr_shares": 33058.0,
+          "curr_lots": 33.06,
           "diff_lots": 0.0,
-          "weight": 0.56,
+          "weight": 0.65,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.73
+          "market_value_bn": 0.82
         },
         {
           "code": "373220.KS",
@@ -56436,7 +56425,7 @@
           "curr_shares": 8539.0,
           "curr_lots": 8.54,
           "diff_lots": 0.0,
-          "weight": 0.55,
+          "weight": 0.57,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.72
@@ -56447,10 +56436,21 @@
           "curr_shares": 44029.0,
           "curr_lots": 44.03,
           "diff_lots": 0.0,
+          "weight": 0.56,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.71
+        },
+        {
+          "code": "ALB.US",
+          "name": "Albemarle Corp",
+          "curr_shares": 26817.0,
+          "curr_lots": 26.82,
+          "diff_lots": 0.0,
           "weight": 0.55,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.72
+          "market_value_bn": 0.7
         },
         {
           "code": "051910.KS",
@@ -56458,10 +56458,32 @@
           "curr_shares": 9186.0,
           "curr_lots": 9.19,
           "diff_lots": 0.0,
-          "weight": 0.46,
+          "weight": 0.47,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.6
+        },
+        {
+          "code": "300014.CH",
+          "name": "EVE Energy (A)",
+          "curr_shares": 288414.0,
+          "curr_lots": 288.41,
+          "diff_lots": 0.0,
+          "weight": 0.46,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.58
+        },
+        {
+          "code": "603799.CH",
+          "name": "華友鈷業",
+          "curr_shares": 336965.0,
+          "curr_lots": 336.96,
+          "diff_lots": 0.0,
+          "weight": 0.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.57
         },
         {
           "code": "ALV.US",
@@ -56472,29 +56494,7 @@
           "weight": 0.45,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.59
-        },
-        {
-          "code": "300014.CH",
-          "name": "EVE Energy (A)",
-          "curr_shares": 288414.0,
-          "curr_lots": 288.41,
-          "diff_lots": 0.0,
-          "weight": 0.44,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
           "market_value_bn": 0.57
-        },
-        {
-          "code": "603799.CH",
-          "name": "華友鈷業",
-          "curr_shares": 336965.0,
-          "curr_lots": 336.96,
-          "diff_lots": 0.0,
-          "weight": 0.42,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.55
         },
         {
           "code": "2015.HK",
@@ -56502,7 +56502,7 @@
           "curr_shares": 248100.0,
           "curr_lots": 248.1,
           "diff_lots": 0.0,
-          "weight": 0.33,
+          "weight": 0.34,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.43
@@ -56513,10 +56513,10 @@
           "curr_shares": 306000.0,
           "curr_lots": 306.0,
           "diff_lots": 0.0,
-          "weight": 0.31,
+          "weight": 0.34,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.4
+          "market_value_bn": 0.43
         },
         {
           "code": "002709.CH",
@@ -56524,7 +56524,7 @@
           "curr_shares": 277300.0,
           "curr_lots": 277.3,
           "diff_lots": 0.0,
-          "weight": 0.25,
+          "weight": 0.26,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.33
@@ -56535,7 +56535,7 @@
           "curr_shares": 9922.0,
           "curr_lots": 9.92,
           "diff_lots": 0.0,
-          "weight": 0.25,
+          "weight": 0.26,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.33
@@ -56546,10 +56546,10 @@
           "curr_shares": 379130.0,
           "curr_lots": 379.13,
           "diff_lots": 0.0,
-          "weight": 0.22,
+          "weight": 0.24,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.29
+          "market_value_bn": 0.3
         }
       ]
     },
@@ -70607,15 +70607,15 @@
       "etf_name": "元大全球5G關鍵科技ETF",
       "issuer": "元大投信",
       "category": "passive",
-      "data_date": "2026-12-09",
-      "aum_bn": 67.07,
+      "data_date": "2026-12-10",
+      "aum_bn": 66.06,
       "summary": {
-        "net_trade_bn": 0.0,
-        "buy_bn": 0.0,
+        "net_trade_bn": 0.15,
+        "buy_bn": 0.15,
         "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
-          "BUY": 0,
+          "BUY": 5,
           "SELL": 0,
           "EXIT": 0
         }
@@ -70624,57 +70624,57 @@
         {
           "code": "AVGO UQ",
           "name": "BROADCOM INC",
-          "curr_shares": 42170.0,
-          "curr_lots": 42.17,
-          "diff_lots": 0.0,
-          "weight": 6.57,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 4.41
+          "curr_shares": 42480.0,
+          "curr_lots": 42.48,
+          "diff_lots": 0.31,
+          "weight": 6.86,
+          "action": "BUY",
+          "est_trade_bn": 0.03,
+          "market_value_bn": 4.53
         },
         {
           "code": "2330",
           "name": "台積電",
-          "curr_shares": 196000.0,
-          "curr_lots": 196.0,
-          "diff_lots": 0.0,
-          "weight": 6.19,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 4.15
+          "curr_shares": 197000.0,
+          "curr_lots": 197.0,
+          "diff_lots": 1.0,
+          "weight": 6.29,
+          "action": "BUY",
+          "est_trade_bn": 0.02,
+          "market_value_bn": 4.16
         },
         {
           "code": "APH UN",
           "name": "AMPHENOL CORP-CL A",
-          "curr_shares": 161461.0,
-          "curr_lots": 161.46,
-          "diff_lots": 0.0,
-          "weight": 6.15,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 4.13
-        },
-        {
-          "code": "ASML NA",
-          "name": "ASML HOLDING NV",
-          "curr_shares": 8877.0,
-          "curr_lots": 8.88,
-          "diff_lots": 0.0,
-          "weight": 5.7,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 3.82
+          "curr_shares": 162649.0,
+          "curr_lots": 162.65,
+          "diff_lots": 1.19,
+          "weight": 5.96,
+          "action": "BUY",
+          "est_trade_bn": 0.03,
+          "market_value_bn": 3.94
         },
         {
           "code": "2454",
           "name": "聯發科",
-          "curr_shares": 102000.0,
-          "curr_lots": 102.0,
-          "diff_lots": 0.0,
-          "weight": 5.48,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 3.68
+          "curr_shares": 103000.0,
+          "curr_lots": 103.0,
+          "diff_lots": 1.0,
+          "weight": 5.92,
+          "action": "BUY",
+          "est_trade_bn": 0.04,
+          "market_value_bn": 3.91
+        },
+        {
+          "code": "ASML NA",
+          "name": "ASML HOLDING NV",
+          "curr_shares": 8942.0,
+          "curr_lots": 8.94,
+          "diff_lots": 0.07,
+          "weight": 5.76,
+          "action": "BUY",
+          "est_trade_bn": 0.03,
+          "market_value_bn": 3.81
         }
       ]
     },
@@ -79333,346 +79333,6 @@
       ]
     },
     {
-      "etf_code": "00909",
-      "etf_name": "國泰數位支付服務",
-      "issuer": "國泰投信",
-      "category": "passive",
-      "data_date": "2026-12-09",
-      "aum_bn": 38.97,
-      "summary": {
-        "net_trade_bn": 0.0,
-        "buy_bn": 0.0,
-        "sell_bn": 0.0,
-        "counts": {
-          "NEW": 0,
-          "BUY": 0,
-          "SELL": 0,
-          "EXIT": 0
-        }
-      },
-      "holdings": [
-        {
-          "code": "V.US",
-          "name": "Visa Inc A",
-          "curr_shares": 23793.0,
-          "curr_lots": 23.79,
-          "diff_lots": 0.0,
-          "weight": 8.87,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 3.46
-        },
-        {
-          "code": "RIOT.US",
-          "name": "RIOT BLOCKCHAIN INC",
-          "curr_shares": 468220.0,
-          "curr_lots": 468.22,
-          "diff_lots": 0.0,
-          "weight": 7.5,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.92
-        },
-        {
-          "code": "XYZ.US",
-          "name": "BLOCK INC",
-          "curr_shares": 106948.0,
-          "curr_lots": 106.95,
-          "diff_lots": 0.0,
-          "weight": 7.03,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.74
-        },
-        {
-          "code": "AMD.US",
-          "name": "ADV MICRO DEVICES",
-          "curr_shares": 17247.0,
-          "curr_lots": 17.25,
-          "diff_lots": 0.0,
-          "weight": 6.4,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.49
-        },
-        {
-          "code": "CRCL.US",
-          "name": "CIRCLE INTERNET GROUP INC",
-          "curr_shares": 143123.0,
-          "curr_lots": 143.12,
-          "diff_lots": 0.0,
-          "weight": 5.92,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.31
-        },
-        {
-          "code": "BMNR.US",
-          "name": "BitMine Immersion Technologi",
-          "curr_shares": 551514.0,
-          "curr_lots": 551.51,
-          "diff_lots": 0.0,
-          "weight": 5.85,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.28
-        },
-        {
-          "code": "MSTR.US",
-          "name": "STRATEGY INC",
-          "curr_shares": 91230.0,
-          "curr_lots": 91.23,
-          "diff_lots": 0.0,
-          "weight": 5.42,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.11
-        },
-        {
-          "code": "HOOD.US",
-          "name": "ROBINHOOD MARKETS INC - A",
-          "curr_shares": 85531.0,
-          "curr_lots": 85.53,
-          "diff_lots": 0.0,
-          "weight": 5.39,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.1
-        },
-        {
-          "code": "COIN.US",
-          "name": "COINBASE GLOBAL INC -CLASS A",
-          "curr_shares": 54414.0,
-          "curr_lots": 54.41,
-          "diff_lots": 0.0,
-          "weight": 4.95,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.93
-        },
-        {
-          "code": "NVDA.US",
-          "name": "NVIDIA CORPORATION",
-          "curr_shares": 41421.0,
-          "curr_lots": 41.42,
-          "diff_lots": 0.0,
-          "weight": 4.66,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.82
-        },
-        {
-          "code": "WULF.US",
-          "name": "TERAWULF INC",
-          "curr_shares": 470798.0,
-          "curr_lots": 470.8,
-          "diff_lots": 0.0,
-          "weight": 4.47,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.74
-        },
-        {
-          "code": "CORZ.US",
-          "name": "CORE SCIENTIFIC INC",
-          "curr_shares": 408293.0,
-          "curr_lots": 408.29,
-          "diff_lots": 0.0,
-          "weight": 4.1,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.6
-        },
-        {
-          "code": "9449.JP",
-          "name": "GMO INTERNET GROUP INC",
-          "curr_shares": 202700.0,
-          "curr_lots": 202.7,
-          "diff_lots": 0.0,
-          "weight": 3.62,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.41
-        },
-        {
-          "code": "APLD.US",
-          "name": "應用數位公司",
-          "curr_shares": 325732.0,
-          "curr_lots": 325.73,
-          "diff_lots": 0.0,
-          "weight": 3.6,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.4
-        },
-        {
-          "code": "MARA.US",
-          "name": "MARATHON DIGITAL HOLDINGS INC",
-          "curr_shares": 756602.0,
-          "curr_lots": 756.6,
-          "diff_lots": 0.0,
-          "weight": 3.54,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.38
-        },
-        {
-          "code": "GLXY.US",
-          "name": "GALAXY DIGITAL INC",
-          "curr_shares": 379998.0,
-          "curr_lots": 380.0,
-          "diff_lots": 0.0,
-          "weight": 3.48,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.36
-        },
-        {
-          "code": "CIFR.US",
-          "name": "CIPHER MINING INC",
-          "curr_shares": 486885.0,
-          "curr_lots": 486.88,
-          "diff_lots": 0.0,
-          "weight": 3.12,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.22
-        },
-        {
-          "code": "IREN.US",
-          "name": "IRIS ENERGY LTD",
-          "curr_shares": 249869.0,
-          "curr_lots": 249.87,
-          "diff_lots": 0.0,
-          "weight": 3.03,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.18
-        },
-        {
-          "code": "CLSK.US",
-          "name": "CLEANSPARK INC",
-          "curr_shares": 509220.0,
-          "curr_lots": 509.22,
-          "diff_lots": 0.0,
-          "weight": 2.3,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.9
-        },
-        {
-          "code": "SBET.US",
-          "name": "SHARPLINK GAMING LTD",
-          "curr_shares": 421481.0,
-          "curr_lots": 421.48,
-          "diff_lots": 0.0,
-          "weight": 1.6,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.62
-        },
-        {
-          "code": "8698.JP",
-          "name": "MONEX GROUP INC",
-          "curr_shares": 470400.0,
-          "curr_lots": 470.4,
-          "diff_lots": 0.0,
-          "weight": 1.33,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.52
-        },
-        {
-          "code": "BTDR.US",
-          "name": "BITDEER TECHNOLOGIES GROUP",
-          "curr_shares": 393243.0,
-          "curr_lots": 393.24,
-          "diff_lots": 0.0,
-          "weight": 1.24,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.48
-        },
-        {
-          "code": "HIVE.CN",
-          "name": "HIVE BLOCKCHAIN TECHNOLOGIES",
-          "curr_shares": 517500.0,
-          "curr_lots": 517.5,
-          "diff_lots": 0.0,
-          "weight": 0.62,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.24
-        },
-        {
-          "code": "RPAY.US",
-          "name": "REPAY HOLDINGS CORP",
-          "curr_shares": 164314.0,
-          "curr_lots": 164.31,
-          "diff_lots": 0.0,
-          "weight": 0.51,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.2
-        },
-        {
-          "code": "BTBT.US",
-          "name": "BIT DIGITAL INC",
-          "curr_shares": 692942.0,
-          "curr_lots": 692.94,
-          "diff_lots": 0.0,
-          "weight": 0.33,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.13
-        },
-        {
-          "code": "ORBS.US",
-          "name": "EIGHTCO HOLDINGS INC",
-          "curr_shares": 769979.0,
-          "curr_lots": 769.98,
-          "diff_lots": 0.0,
-          "weight": 0.33,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.13
-        },
-        {
-          "code": "BKKT.US",
-          "name": "BAKKT HOLDINGS INC",
-          "curr_shares": 88530.0,
-          "curr_lots": 88.53,
-          "diff_lots": 0.0,
-          "weight": 0.15,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.06
-        },
-        {
-          "code": "GEMI.US",
-          "name": "GEMINI SPACE STATION INC",
-          "curr_shares": 87639.0,
-          "curr_lots": 87.64,
-          "diff_lots": 0.0,
-          "weight": 0.11,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.04
-        },
-        {
-          "code": "CAN.US",
-          "name": "CANAAN INC",
-          "curr_shares": 53651.0,
-          "curr_lots": 53.65,
-          "diff_lots": 0.0,
-          "weight": 0.06,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.02
-        }
-      ]
-    },
-    {
       "etf_code": "009800",
       "etf_name": "中信NASDAQ",
       "issuer": "中信投信",
@@ -80801,6 +80461,346 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "00909",
+      "etf_name": "國泰數位支付服務",
+      "issuer": "國泰投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 36.78,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "V.US",
+          "name": "Visa Inc A",
+          "curr_shares": 23793.0,
+          "curr_lots": 23.79,
+          "diff_lots": 0.0,
+          "weight": 9.2,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.38
+        },
+        {
+          "code": "RIOT.US",
+          "name": "RIOT BLOCKCHAIN INC",
+          "curr_shares": 468220.0,
+          "curr_lots": 468.22,
+          "diff_lots": 0.0,
+          "weight": 7.49,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.75
+        },
+        {
+          "code": "XYZ.US",
+          "name": "BLOCK INC",
+          "curr_shares": 106948.0,
+          "curr_lots": 106.95,
+          "diff_lots": 0.0,
+          "weight": 7.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.6
+        },
+        {
+          "code": "AMD.US",
+          "name": "ADV MICRO DEVICES",
+          "curr_shares": 17247.0,
+          "curr_lots": 17.25,
+          "diff_lots": 0.0,
+          "weight": 6.31,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.32
+        },
+        {
+          "code": "CRCL.US",
+          "name": "CIRCLE INTERNET GROUP INC",
+          "curr_shares": 143123.0,
+          "curr_lots": 143.12,
+          "diff_lots": 0.0,
+          "weight": 5.9,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.17
+        },
+        {
+          "code": "BMNR.US",
+          "name": "BitMine Immersion Technologi",
+          "curr_shares": 551514.0,
+          "curr_lots": 551.51,
+          "diff_lots": 0.0,
+          "weight": 5.77,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.12
+        },
+        {
+          "code": "HOOD.US",
+          "name": "ROBINHOOD MARKETS INC - A",
+          "curr_shares": 85531.0,
+          "curr_lots": 85.53,
+          "diff_lots": 0.0,
+          "weight": 5.32,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.96
+        },
+        {
+          "code": "MSTR.US",
+          "name": "STRATEGY INC",
+          "curr_shares": 91230.0,
+          "curr_lots": 91.23,
+          "diff_lots": 0.0,
+          "weight": 5.27,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.94
+        },
+        {
+          "code": "COIN.US",
+          "name": "COINBASE GLOBAL INC -CLASS A",
+          "curr_shares": 54414.0,
+          "curr_lots": 54.41,
+          "diff_lots": 0.0,
+          "weight": 4.92,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.81
+        },
+        {
+          "code": "NVDA.US",
+          "name": "NVIDIA CORPORATION",
+          "curr_shares": 41421.0,
+          "curr_lots": 41.42,
+          "diff_lots": 0.0,
+          "weight": 4.67,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.72
+        },
+        {
+          "code": "WULF.US",
+          "name": "TERAWULF INC",
+          "curr_shares": 470798.0,
+          "curr_lots": 470.8,
+          "diff_lots": 0.0,
+          "weight": 4.31,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.59
+        },
+        {
+          "code": "CORZ.US",
+          "name": "CORE SCIENTIFIC INC",
+          "curr_shares": 408293.0,
+          "curr_lots": 408.29,
+          "diff_lots": 0.0,
+          "weight": 4.07,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.5
+        },
+        {
+          "code": "9449.JP",
+          "name": "GMO INTERNET GROUP INC",
+          "curr_shares": 202700.0,
+          "curr_lots": 202.7,
+          "diff_lots": 0.0,
+          "weight": 3.88,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.43
+        },
+        {
+          "code": "MARA.US",
+          "name": "MARATHON DIGITAL HOLDINGS INC",
+          "curr_shares": 756602.0,
+          "curr_lots": 756.6,
+          "diff_lots": 0.0,
+          "weight": 3.45,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.27
+        },
+        {
+          "code": "APLD.US",
+          "name": "應用數位公司",
+          "curr_shares": 325732.0,
+          "curr_lots": 325.73,
+          "diff_lots": 0.0,
+          "weight": 3.41,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.25
+        },
+        {
+          "code": "GLXY.US",
+          "name": "GALAXY DIGITAL INC",
+          "curr_shares": 379998.0,
+          "curr_lots": 380.0,
+          "diff_lots": 0.0,
+          "weight": 3.4,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.25
+        },
+        {
+          "code": "CIFR.US",
+          "name": "CIPHER MINING INC",
+          "curr_shares": 486885.0,
+          "curr_lots": 486.88,
+          "diff_lots": 0.0,
+          "weight": 3.23,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.19
+        },
+        {
+          "code": "IREN.US",
+          "name": "IRIS ENERGY LTD",
+          "curr_shares": 249869.0,
+          "curr_lots": 249.87,
+          "diff_lots": 0.0,
+          "weight": 3.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.13
+        },
+        {
+          "code": "CLSK.US",
+          "name": "CLEANSPARK INC",
+          "curr_shares": 509220.0,
+          "curr_lots": 509.22,
+          "diff_lots": 0.0,
+          "weight": 2.35,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.86
+        },
+        {
+          "code": "SBET.US",
+          "name": "SHARPLINK GAMING LTD",
+          "curr_shares": 421481.0,
+          "curr_lots": 421.48,
+          "diff_lots": 0.0,
+          "weight": 1.62,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.6
+        },
+        {
+          "code": "8698.JP",
+          "name": "MONEX GROUP INC",
+          "curr_shares": 470400.0,
+          "curr_lots": 470.4,
+          "diff_lots": 0.0,
+          "weight": 1.44,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.53
+        },
+        {
+          "code": "BTDR.US",
+          "name": "BITDEER TECHNOLOGIES GROUP",
+          "curr_shares": 393243.0,
+          "curr_lots": 393.24,
+          "diff_lots": 0.0,
+          "weight": 1.21,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.45
+        },
+        {
+          "code": "HIVE.CN",
+          "name": "HIVE BLOCKCHAIN TECHNOLOGIES",
+          "curr_shares": 517500.0,
+          "curr_lots": 517.5,
+          "diff_lots": 0.0,
+          "weight": 0.61,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "RPAY.US",
+          "name": "REPAY HOLDINGS CORP",
+          "curr_shares": 164314.0,
+          "curr_lots": 164.31,
+          "diff_lots": 0.0,
+          "weight": 0.53,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "BTBT.US",
+          "name": "BIT DIGITAL INC",
+          "curr_shares": 692942.0,
+          "curr_lots": 692.94,
+          "diff_lots": 0.0,
+          "weight": 0.33,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        },
+        {
+          "code": "ORBS.US",
+          "name": "EIGHTCO HOLDINGS INC",
+          "curr_shares": 769979.0,
+          "curr_lots": 769.98,
+          "diff_lots": 0.0,
+          "weight": 0.33,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        },
+        {
+          "code": "BKKT.US",
+          "name": "BAKKT HOLDINGS INC",
+          "curr_shares": 88530.0,
+          "curr_lots": 88.53,
+          "diff_lots": 0.0,
+          "weight": 0.16,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "GEMI.US",
+          "name": "GEMINI SPACE STATION INC",
+          "curr_shares": 87639.0,
+          "curr_lots": 87.64,
+          "diff_lots": 0.0,
+          "weight": 0.1,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "CAN.US",
+          "name": "CANAAN INC",
+          "curr_shares": 53651.0,
+          "curr_lots": 53.65,
+          "diff_lots": 0.0,
+          "weight": 0.06,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
         }
       ]
     },
@@ -97058,566 +97058,6 @@
       ]
     },
     {
-      "etf_code": "00898",
-      "etf_name": "國泰基因免疫革命",
-      "issuer": "國泰投信",
-      "category": "passive",
-      "data_date": "2026-12-09",
-      "aum_bn": 11.3,
-      "summary": {
-        "net_trade_bn": 0.0,
-        "buy_bn": 0.0,
-        "sell_bn": 0.0,
-        "counts": {
-          "NEW": 0,
-          "BUY": 0,
-          "SELL": 0,
-          "EXIT": 0
-        }
-      },
-      "holdings": [
-        {
-          "code": "CRSP.US",
-          "name": "CRISPR THERAPEUTICS AG",
-          "curr_shares": 24045.0,
-          "curr_lots": 24.05,
-          "diff_lots": 0.0,
-          "weight": 3.26,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.37
-        },
-        {
-          "code": "PRAX.US",
-          "name": "PRAXIS PRECISION MEDICINES INC",
-          "curr_shares": 2921.0,
-          "curr_lots": 2.92,
-          "diff_lots": 0.0,
-          "weight": 3.19,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.36
-        },
-        {
-          "code": "KYMR.US",
-          "name": "KYMERA THERAPEUTICS INC",
-          "curr_shares": 6487.0,
-          "curr_lots": 6.49,
-          "diff_lots": 0.0,
-          "weight": 3.12,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.35
-        },
-        {
-          "code": "STOK.US",
-          "name": "STOKE THERAPEUTICS INC",
-          "curr_shares": 29692.0,
-          "curr_lots": 29.69,
-          "diff_lots": 0.0,
-          "weight": 2.98,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.34
-        },
-        {
-          "code": "NTRA.US",
-          "name": "NATERA INC",
-          "curr_shares": 3320.0,
-          "curr_lots": 3.32,
-          "diff_lots": 0.0,
-          "weight": 2.89,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.33
-        },
-        {
-          "code": "NRIX.US",
-          "name": "NURIX THERAPEUTICS INC",
-          "curr_shares": 57172.0,
-          "curr_lots": 57.17,
-          "diff_lots": 0.0,
-          "weight": 2.72,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.31
-        },
-        {
-          "code": "TWST.US",
-          "name": "TWIST BIOSCIENCE CORP",
-          "curr_shares": 8507.0,
-          "curr_lots": 8.51,
-          "diff_lots": 0.0,
-          "weight": 2.75,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.31
-        },
-        {
-          "code": "SAN.FP",
-          "name": "SANOFI SA",
-          "curr_shares": 8517.0,
-          "curr_lots": 8.52,
-          "diff_lots": 0.0,
-          "weight": 2.67,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.3
-        },
-        {
-          "code": "ZYME.US",
-          "name": "ZYMEWORKS INC",
-          "curr_shares": 32325.0,
-          "curr_lots": 32.33,
-          "diff_lots": 0.0,
-          "weight": 2.64,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.3
-        },
-        {
-          "code": "TLX.AU",
-          "name": "TELIX PHARMACEUTICALS LTD",
-          "curr_shares": 101718.0,
-          "curr_lots": 101.72,
-          "diff_lots": 0.0,
-          "weight": 2.57,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.29
-        },
-        {
-          "code": "TXG.US",
-          "name": "10X GENOMICS INC",
-          "curr_shares": 13912.0,
-          "curr_lots": 13.91,
-          "diff_lots": 0.0,
-          "weight": 2.58,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.29
-        },
-        {
-          "code": "6160.HK",
-          "name": "BEIGENE LTD",
-          "curr_shares": 25300.0,
-          "curr_lots": 25.3,
-          "diff_lots": 0.0,
-          "weight": 2.52,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.28
-        },
-        {
-          "code": "GH.US",
-          "name": "GUARDANT HEALTH INC",
-          "curr_shares": 5133.0,
-          "curr_lots": 5.13,
-          "diff_lots": 0.0,
-          "weight": 2.47,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.28
-        },
-        {
-          "code": "NTLA.US",
-          "name": "INTELLIA THERA CS",
-          "curr_shares": 76282.0,
-          "curr_lots": 76.28,
-          "diff_lots": 0.0,
-          "weight": 2.46,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.28
-        },
-        {
-          "code": "REGN.US",
-          "name": "REGENERON PHARMACEUTICALS",
-          "curr_shares": 817.0,
-          "curr_lots": 0.82,
-          "diff_lots": 0.0,
-          "weight": 2.51,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.28
-        },
-        {
-          "code": "JNJ.US",
-          "name": "Johnson & Johnson",
-          "curr_shares": 3117.0,
-          "curr_lots": 3.12,
-          "diff_lots": 0.0,
-          "weight": 2.43,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.27
-        },
-        {
-          "code": "TEVA.IT",
-          "name": "TEVA PHARMACEUTICAL IND LTD",
-          "curr_shares": 21351.0,
-          "curr_lots": 21.35,
-          "diff_lots": 0.0,
-          "weight": 2.43,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.27
-        },
-        {
-          "code": "WGS.US",
-          "name": "GENEDX HOLDINGS CORP",
-          "curr_shares": 12726.0,
-          "curr_lots": 12.73,
-          "diff_lots": 0.0,
-          "weight": 2.36,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.27
-        },
-        {
-          "code": "IBRX.US",
-          "name": "IMMUNITYBIO INC",
-          "curr_shares": 158026.0,
-          "curr_lots": 158.03,
-          "diff_lots": 0.0,
-          "weight": 2.29,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.26
-        },
-        {
-          "code": "BIIB.US",
-          "name": "BIOGEN INC",
-          "curr_shares": 2478.0,
-          "curr_lots": 2.48,
-          "diff_lots": 0.0,
-          "weight": 2.19,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.25
-        },
-        {
-          "code": "BLLN.US",
-          "name": "BILLIONTOONE INC.",
-          "curr_shares": 7543.0,
-          "curr_lots": 7.54,
-          "diff_lots": 0.0,
-          "weight": 2.2,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.25
-        },
-        {
-          "code": "CAI.US",
-          "name": "CARIS LIFE SCIENCES INC",
-          "curr_shares": 41326.0,
-          "curr_lots": 41.33,
-          "diff_lots": 0.0,
-          "weight": 2.18,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.25
-        },
-        {
-          "code": "LEGN.US",
-          "name": "LEGEND BIOTECH CORP",
-          "curr_shares": 44626.0,
-          "curr_lots": 44.63,
-          "diff_lots": 0.0,
-          "weight": 2.22,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.25
-        },
-        {
-          "code": "RXRX.US",
-          "name": "RXRX.OQ",
-          "curr_shares": 236782.0,
-          "curr_lots": 236.78,
-          "diff_lots": 0.0,
-          "weight": 2.16,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.24
-        },
-        {
-          "code": "VIR.US",
-          "name": "VIR BIOTECHNOLOGY INC",
-          "curr_shares": 63749.0,
-          "curr_lots": 63.75,
-          "diff_lots": 0.0,
-          "weight": 2.01,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.23
-        },
-        {
-          "code": "1548.HK",
-          "name": "GENSCRIPT BIOTECH CORP",
-          "curr_shares": 180500.0,
-          "curr_lots": 180.5,
-          "diff_lots": 0.0,
-          "weight": 1.99,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.22
-        },
-        {
-          "code": "PFE.US",
-          "name": "Pfizer Inc",
-          "curr_shares": 23389.0,
-          "curr_lots": 23.39,
-          "diff_lots": 0.0,
-          "weight": 1.94,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.22
-        },
-        {
-          "code": "JAZZ.US",
-          "name": "JAZZ PHARMACEUTICALS PLC",
-          "curr_shares": 2440.0,
-          "curr_lots": 2.44,
-          "diff_lots": 0.0,
-          "weight": 1.82,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.21
-        },
-        {
-          "code": "MRK.US",
-          "name": "Merck & Co Inc",
-          "curr_shares": 4584.0,
-          "curr_lots": 4.58,
-          "diff_lots": 0.0,
-          "weight": 1.9,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.21
-        },
-        {
-          "code": "RLAY.US",
-          "name": "RELAY THERAPEUTICS INC",
-          "curr_shares": 30896.0,
-          "curr_lots": 30.9,
-          "diff_lots": 0.0,
-          "weight": 1.74,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.2
-        },
-        {
-          "code": "13.HK",
-          "name": "HUTCHMED CHINA LTD",
-          "curr_shares": 194500.0,
-          "curr_lots": 194.5,
-          "diff_lots": 0.0,
-          "weight": 1.71,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.19
-        },
-        {
-          "code": "LLY.US",
-          "name": "ELI LILLY & CO",
-          "curr_shares": 418.0,
-          "curr_lots": 0.42,
-          "diff_lots": 0.0,
-          "weight": 1.72,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.19
-        },
-        {
-          "code": "LONN.SW",
-          "name": "LONZA GROUP AG",
-          "curr_shares": 700.0,
-          "curr_lots": 0.7,
-          "diff_lots": 0.0,
-          "weight": 1.69,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.19
-        },
-        {
-          "code": "MRNA.US",
-          "name": "MODERNA INC",
-          "curr_shares": 2240.0,
-          "curr_lots": 2.24,
-          "diff_lots": 0.0,
-          "weight": 1.64,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.19
-        },
-        {
-          "code": "GEHC.US",
-          "name": "GE HEALTHCARE TECHNOLOGIES INC",
-          "curr_shares": 6587.0,
-          "curr_lots": 6.59,
-          "diff_lots": 0.0,
-          "weight": 1.55,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.18
-        },
-        {
-          "code": "GILD.US",
-          "name": "Gilead Sciences Inc",
-          "curr_shares": 2954.0,
-          "curr_lots": 2.95,
-          "diff_lots": 0.0,
-          "weight": 1.48,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.17
-        },
-        {
-          "code": "QGEN.US",
-          "name": "QIAGEN NV",
-          "curr_shares": 10454.0,
-          "curr_lots": 10.45,
-          "diff_lots": 0.0,
-          "weight": 1.51,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.17
-        },
-        {
-          "code": "SRRK.US",
-          "name": "SCHOLAR ROCK HOLDING CORP",
-          "curr_shares": 9382.0,
-          "curr_lots": 9.38,
-          "diff_lots": 0.0,
-          "weight": 1.39,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.16
-        },
-        {
-          "code": "6990.HK",
-          "name": "SKB BIO ORD H",
-          "curr_shares": 7700.0,
-          "curr_lots": 7.7,
-          "diff_lots": 0.0,
-          "weight": 1.31,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.15
-        },
-        {
-          "code": "9969.HK",
-          "name": "INNOCARE PHARMA LTD",
-          "curr_shares": 327000.0,
-          "curr_lots": 327.0,
-          "diff_lots": 0.0,
-          "weight": 1.29,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.15
-        },
-        {
-          "code": "ERAS.US",
-          "name": "ERASCA INC",
-          "curr_shares": 25952.0,
-          "curr_lots": 25.95,
-          "diff_lots": 0.0,
-          "weight": 1.37,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.15
-        },
-        {
-          "code": "IDYA.US",
-          "name": "IDEAYA BIOSCIENCES INC",
-          "curr_shares": 16728.0,
-          "curr_lots": 16.73,
-          "diff_lots": 0.0,
-          "weight": 1.36,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.15
-        },
-        {
-          "code": "RVTY.US",
-          "name": "REVVITY INC",
-          "curr_shares": 3066.0,
-          "curr_lots": 3.07,
-          "diff_lots": 0.0,
-          "weight": 1.36,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.15
-        },
-        {
-          "code": "BBIO.US",
-          "name": "BRIDGEBIO PHARMA INC",
-          "curr_shares": 4737.0,
-          "curr_lots": 4.74,
-          "diff_lots": 0.0,
-          "weight": 1.24,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.14
-        },
-        {
-          "code": "IONS.US",
-          "name": "IONIS PHARMACEUTICALS INC",
-          "curr_shares": 14459.0,
-          "curr_lots": 14.46,
-          "diff_lots": 0.0,
-          "weight": 1.25,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.14
-        },
-        {
-          "code": "SRPT.US",
-          "name": "SAREPTA THERAPEUTICS INC",
-          "curr_shares": 29317.0,
-          "curr_lots": 29.32,
-          "diff_lots": 0.0,
-          "weight": 1.26,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.14
-        },
-        {
-          "code": "EWTX.US",
-          "name": "EDGEWISE THERAPEUTICS INC",
-          "curr_shares": 8683.0,
-          "curr_lots": 8.68,
-          "diff_lots": 0.0,
-          "weight": 1.17,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.13
-        },
-        {
-          "code": "ILMN.US",
-          "name": "ILLUMINA, INC.",
-          "curr_shares": 1721.0,
-          "curr_lots": 1.72,
-          "diff_lots": 0.0,
-          "weight": 1.07,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.12
-        },
-        {
-          "code": "VRTX.US",
-          "name": "VERTEX PHARMACEUTICALS INC",
-          "curr_shares": 657.0,
-          "curr_lots": 0.66,
-          "diff_lots": 0.0,
-          "weight": 1.04,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.12
-        }
-      ]
-    },
-    {
       "etf_code": "00643",
       "etf_name": "群益深証中小",
       "issuer": "群益投信",
@@ -98702,6 +98142,566 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
+        }
+      ]
+    },
+    {
+      "etf_code": "00898",
+      "etf_name": "國泰基因免疫革命",
+      "issuer": "國泰投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 10.89,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "CRSP.US",
+          "name": "CRISPR THERAPEUTICS AG",
+          "curr_shares": 24045.0,
+          "curr_lots": 24.05,
+          "diff_lots": 0.0,
+          "weight": 3.26,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.35
+        },
+        {
+          "code": "PRAX.US",
+          "name": "PRAXIS PRECISION MEDICINES INC",
+          "curr_shares": 2921.0,
+          "curr_lots": 2.92,
+          "diff_lots": 0.0,
+          "weight": 3.26,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.35
+        },
+        {
+          "code": "KYMR.US",
+          "name": "KYMERA THERAPEUTICS INC",
+          "curr_shares": 6487.0,
+          "curr_lots": 6.49,
+          "diff_lots": 0.0,
+          "weight": 3.13,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.34
+        },
+        {
+          "code": "STOK.US",
+          "name": "STOKE THERAPEUTICS INC",
+          "curr_shares": 29692.0,
+          "curr_lots": 29.69,
+          "diff_lots": 0.0,
+          "weight": 3.07,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.33
+        },
+        {
+          "code": "NTRA.US",
+          "name": "NATERA INC",
+          "curr_shares": 3320.0,
+          "curr_lots": 3.32,
+          "diff_lots": 0.0,
+          "weight": 2.85,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.31
+        },
+        {
+          "code": "NRIX.US",
+          "name": "NURIX THERAPEUTICS INC",
+          "curr_shares": 57172.0,
+          "curr_lots": 57.17,
+          "diff_lots": 0.0,
+          "weight": 2.74,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.3
+        },
+        {
+          "code": "SAN.FP",
+          "name": "SANOFI SA",
+          "curr_shares": 8517.0,
+          "curr_lots": 8.52,
+          "diff_lots": 0.0,
+          "weight": 2.74,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.3
+        },
+        {
+          "code": "TLX.AU",
+          "name": "TELIX PHARMACEUTICALS LTD",
+          "curr_shares": 101718.0,
+          "curr_lots": 101.72,
+          "diff_lots": 0.0,
+          "weight": 2.66,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.29
+        },
+        {
+          "code": "6160.HK",
+          "name": "BEIGENE LTD",
+          "curr_shares": 25300.0,
+          "curr_lots": 25.3,
+          "diff_lots": 0.0,
+          "weight": 2.6,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.28
+        },
+        {
+          "code": "REGN.US",
+          "name": "REGENERON PHARMACEUTICALS",
+          "curr_shares": 817.0,
+          "curr_lots": 0.82,
+          "diff_lots": 0.0,
+          "weight": 2.57,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.28
+        },
+        {
+          "code": "TWST.US",
+          "name": "TWIST BIOSCIENCE CORP",
+          "curr_shares": 8507.0,
+          "curr_lots": 8.51,
+          "diff_lots": 0.0,
+          "weight": 2.6,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.28
+        },
+        {
+          "code": "GH.US",
+          "name": "GUARDANT HEALTH INC",
+          "curr_shares": 5133.0,
+          "curr_lots": 5.13,
+          "diff_lots": 0.0,
+          "weight": 2.44,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.27
+        },
+        {
+          "code": "TEVA.IT",
+          "name": "TEVA PHARMACEUTICAL IND LTD",
+          "curr_shares": 21351.0,
+          "curr_lots": 21.35,
+          "diff_lots": 0.0,
+          "weight": 2.49,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.27
+        },
+        {
+          "code": "TXG.US",
+          "name": "10X GENOMICS INC",
+          "curr_shares": 13912.0,
+          "curr_lots": 13.91,
+          "diff_lots": 0.0,
+          "weight": 2.47,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.27
+        },
+        {
+          "code": "ZYME.US",
+          "name": "ZYMEWORKS INC",
+          "curr_shares": 32325.0,
+          "curr_lots": 32.33,
+          "diff_lots": 0.0,
+          "weight": 2.52,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.27
+        },
+        {
+          "code": "JNJ.US",
+          "name": "Johnson & Johnson",
+          "curr_shares": 3117.0,
+          "curr_lots": 3.12,
+          "diff_lots": 0.0,
+          "weight": 2.43,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.26
+        },
+        {
+          "code": "BIIB.US",
+          "name": "BIOGEN INC",
+          "curr_shares": 2478.0,
+          "curr_lots": 2.48,
+          "diff_lots": 0.0,
+          "weight": 2.27,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.25
+        },
+        {
+          "code": "NTLA.US",
+          "name": "INTELLIA THERA CS",
+          "curr_shares": 76282.0,
+          "curr_lots": 76.28,
+          "diff_lots": 0.0,
+          "weight": 2.31,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.25
+        },
+        {
+          "code": "IBRX.US",
+          "name": "IMMUNITYBIO INC",
+          "curr_shares": 158026.0,
+          "curr_lots": 158.03,
+          "diff_lots": 0.0,
+          "weight": 2.2,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.24
+        },
+        {
+          "code": "LEGN.US",
+          "name": "LEGEND BIOTECH CORP",
+          "curr_shares": 44626.0,
+          "curr_lots": 44.63,
+          "diff_lots": 0.0,
+          "weight": 2.22,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.24
+        },
+        {
+          "code": "1548.HK",
+          "name": "GENSCRIPT BIOTECH CORP",
+          "curr_shares": 180500.0,
+          "curr_lots": 180.5,
+          "diff_lots": 0.0,
+          "weight": 2.07,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.23
+        },
+        {
+          "code": "CAI.US",
+          "name": "CARIS LIFE SCIENCES INC",
+          "curr_shares": 41326.0,
+          "curr_lots": 41.33,
+          "diff_lots": 0.0,
+          "weight": 2.11,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.23
+        },
+        {
+          "code": "BLLN.US",
+          "name": "BILLIONTOONE INC.",
+          "curr_shares": 7543.0,
+          "curr_lots": 7.54,
+          "diff_lots": 0.0,
+          "weight": 2.06,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "PFE.US",
+          "name": "Pfizer Inc",
+          "curr_shares": 23389.0,
+          "curr_lots": 23.39,
+          "diff_lots": 0.0,
+          "weight": 1.99,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "RXRX.US",
+          "name": "RXRX.OQ",
+          "curr_shares": 236782.0,
+          "curr_lots": 236.78,
+          "diff_lots": 0.0,
+          "weight": 2.04,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "VIR.US",
+          "name": "VIR BIOTECHNOLOGY INC",
+          "curr_shares": 63749.0,
+          "curr_lots": 63.75,
+          "diff_lots": 0.0,
+          "weight": 2.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "WGS.US",
+          "name": "GENEDX HOLDINGS CORP",
+          "curr_shares": 12726.0,
+          "curr_lots": 12.73,
+          "diff_lots": 0.0,
+          "weight": 2.04,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "MRK.US",
+          "name": "Merck & Co Inc",
+          "curr_shares": 4584.0,
+          "curr_lots": 4.58,
+          "diff_lots": 0.0,
+          "weight": 1.94,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.21
+        },
+        {
+          "code": "JAZZ.US",
+          "name": "JAZZ PHARMACEUTICALS PLC",
+          "curr_shares": 2440.0,
+          "curr_lots": 2.44,
+          "diff_lots": 0.0,
+          "weight": 1.83,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.2
+        },
+        {
+          "code": "13.HK",
+          "name": "HUTCHMED CHINA LTD",
+          "curr_shares": 194500.0,
+          "curr_lots": 194.5,
+          "diff_lots": 0.0,
+          "weight": 1.78,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "LLY.US",
+          "name": "ELI LILLY & CO",
+          "curr_shares": 418.0,
+          "curr_lots": 0.42,
+          "diff_lots": 0.0,
+          "weight": 1.74,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "LONN.SW",
+          "name": "LONZA GROUP AG",
+          "curr_shares": 700.0,
+          "curr_lots": 0.7,
+          "diff_lots": 0.0,
+          "weight": 1.73,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "RLAY.US",
+          "name": "RELAY THERAPEUTICS INC",
+          "curr_shares": 30896.0,
+          "curr_lots": 30.9,
+          "diff_lots": 0.0,
+          "weight": 1.77,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "MRNA.US",
+          "name": "MODERNA INC",
+          "curr_shares": 2240.0,
+          "curr_lots": 2.24,
+          "diff_lots": 0.0,
+          "weight": 1.62,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.18
+        },
+        {
+          "code": "GEHC.US",
+          "name": "GE HEALTHCARE TECHNOLOGIES INC",
+          "curr_shares": 6587.0,
+          "curr_lots": 6.59,
+          "diff_lots": 0.0,
+          "weight": 1.56,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.17
+        },
+        {
+          "code": "GILD.US",
+          "name": "Gilead Sciences Inc",
+          "curr_shares": 2954.0,
+          "curr_lots": 2.95,
+          "diff_lots": 0.0,
+          "weight": 1.52,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.17
+        },
+        {
+          "code": "QGEN.US",
+          "name": "QIAGEN NV",
+          "curr_shares": 10454.0,
+          "curr_lots": 10.45,
+          "diff_lots": 0.0,
+          "weight": 1.54,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.17
+        },
+        {
+          "code": "ERAS.US",
+          "name": "ERASCA INC",
+          "curr_shares": 25952.0,
+          "curr_lots": 25.95,
+          "diff_lots": 0.0,
+          "weight": 1.47,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.16
+        },
+        {
+          "code": "6990.HK",
+          "name": "SKB BIO ORD H",
+          "curr_shares": 7700.0,
+          "curr_lots": 7.7,
+          "diff_lots": 0.0,
+          "weight": 1.41,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "9969.HK",
+          "name": "INNOCARE PHARMA LTD",
+          "curr_shares": 327000.0,
+          "curr_lots": 327.0,
+          "diff_lots": 0.0,
+          "weight": 1.37,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "IDYA.US",
+          "name": "IDEAYA BIOSCIENCES INC",
+          "curr_shares": 16728.0,
+          "curr_lots": 16.73,
+          "diff_lots": 0.0,
+          "weight": 1.37,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "RVTY.US",
+          "name": "REVVITY INC",
+          "curr_shares": 3066.0,
+          "curr_lots": 3.07,
+          "diff_lots": 0.0,
+          "weight": 1.37,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "SRRK.US",
+          "name": "SCHOLAR ROCK HOLDING CORP",
+          "curr_shares": 9382.0,
+          "curr_lots": 9.38,
+          "diff_lots": 0.0,
+          "weight": 1.38,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "BBIO.US",
+          "name": "BRIDGEBIO PHARMA INC",
+          "curr_shares": 4737.0,
+          "curr_lots": 4.74,
+          "diff_lots": 0.0,
+          "weight": 1.28,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.14
+        },
+        {
+          "code": "IONS.US",
+          "name": "IONIS PHARMACEUTICALS INC",
+          "curr_shares": 14459.0,
+          "curr_lots": 14.46,
+          "diff_lots": 0.0,
+          "weight": 1.27,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.14
+        },
+        {
+          "code": "EWTX.US",
+          "name": "EDGEWISE THERAPEUTICS INC",
+          "curr_shares": 8683.0,
+          "curr_lots": 8.68,
+          "diff_lots": 0.0,
+          "weight": 1.18,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "SRPT.US",
+          "name": "SAREPTA THERAPEUTICS INC",
+          "curr_shares": 29317.0,
+          "curr_lots": 29.32,
+          "diff_lots": 0.0,
+          "weight": 1.23,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "ILMN.US",
+          "name": "ILLUMINA, INC.",
+          "curr_shares": 1721.0,
+          "curr_lots": 1.72,
+          "diff_lots": 0.0,
+          "weight": 1.05,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "VRTX.US",
+          "name": "VERTEX PHARMACEUTICALS INC",
+          "curr_shares": 657.0,
+          "curr_lots": 0.66,
+          "diff_lots": 0.0,
+          "weight": 1.05,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
         }
       ]
     },
@@ -105788,6 +105788,82 @@
       ]
     },
     {
+      "etf_code": "00739",
+      "etf_name": "元大MSCI中國A股國際通ETF",
+      "issuer": "元大投信",
+      "category": "passive",
+      "data_date": "2026-12-10",
+      "aum_bn": 6.17,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "600519 CH",
+          "name": "貴州茅臺",
+          "curr_shares": 3829.0,
+          "curr_lots": 3.83,
+          "diff_lots": 0.0,
+          "weight": 4.69,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.29
+        },
+        {
+          "code": "300750 CH",
+          "name": "寧德時代",
+          "curr_shares": 13301.0,
+          "curr_lots": 13.3,
+          "diff_lots": 0.0,
+          "weight": 2.16,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "600036 CH",
+          "name": "招商銀行",
+          "curr_shares": 62381.0,
+          "curr_lots": 62.38,
+          "diff_lots": 0.0,
+          "weight": 2.13,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "600900 CH",
+          "name": "長江電力",
+          "curr_shares": 74027.0,
+          "curr_lots": 74.03,
+          "diff_lots": 0.0,
+          "weight": 1.8,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "688256 CH",
+          "name": "寒武紀",
+          "curr_shares": 1937.0,
+          "curr_lots": 1.94,
+          "diff_lots": 0.0,
+          "weight": 1.58,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        }
+      ]
+    },
+    {
       "etf_code": "00782B",
       "etf_name": "國泰A級公用債",
       "issuer": "國泰投信",
@@ -107674,82 +107750,6 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 12.24
-        }
-      ]
-    },
-    {
-      "etf_code": "00739",
-      "etf_name": "元大MSCI中國A股國際通ETF",
-      "issuer": "元大投信",
-      "category": "passive",
-      "data_date": "2026-12-09",
-      "aum_bn": 6.12,
-      "summary": {
-        "net_trade_bn": 0.0,
-        "buy_bn": 0.0,
-        "sell_bn": 0.0,
-        "counts": {
-          "NEW": 0,
-          "BUY": 0,
-          "SELL": 0,
-          "EXIT": 0
-        }
-      },
-      "holdings": [
-        {
-          "code": "600519 CH",
-          "name": "貴州茅臺",
-          "curr_shares": 3829.0,
-          "curr_lots": 3.83,
-          "diff_lots": 0.0,
-          "weight": 4.71,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.29
-        },
-        {
-          "code": "300750 CH",
-          "name": "寧德時代",
-          "curr_shares": 13301.0,
-          "curr_lots": 13.3,
-          "diff_lots": 0.0,
-          "weight": 2.14,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.13
-        },
-        {
-          "code": "600036 CH",
-          "name": "招商銀行",
-          "curr_shares": 62381.0,
-          "curr_lots": 62.38,
-          "diff_lots": 0.0,
-          "weight": 2.14,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.13
-        },
-        {
-          "code": "600900 CH",
-          "name": "長江電力",
-          "curr_shares": 74027.0,
-          "curr_lots": 74.03,
-          "diff_lots": 0.0,
-          "weight": 1.82,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.11
-        },
-        {
-          "code": "688256 CH",
-          "name": "寒武紀",
-          "curr_shares": 1937.0,
-          "curr_lots": 1.94,
-          "diff_lots": 0.0,
-          "weight": 1.62,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.1
         }
       ]
     },
@@ -116477,8 +116477,8 @@
       "etf_name": "國泰新興市場",
       "issuer": "國泰投信",
       "category": "passive",
-      "data_date": "2026-12-09",
-      "aum_bn": 2.0,
+      "data_date": "2026-12-10",
+      "aum_bn": 1.99,
       "summary": {
         "net_trade_bn": 0.0,
         "buy_bn": 0.0,
@@ -116486,7 +116486,7 @@
         "counts": {
           "NEW": 0,
           "BUY": 0,
-          "SELL": 0,
+          "SELL": 1,
           "EXIT": 0
         }
       },
@@ -116497,7 +116497,7 @@
           "curr_shares": 14000.0,
           "curr_lots": 14.0,
           "diff_lots": 0.0,
-          "weight": 14.86,
+          "weight": 14.85,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.3
@@ -116508,7 +116508,7 @@
           "curr_shares": 3500.0,
           "curr_lots": 3.5,
           "diff_lots": 0.0,
-          "weight": 2.57,
+          "weight": 2.59,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
@@ -116519,7 +116519,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 1.8,
+          "weight": 1.91,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
@@ -116541,7 +116541,7 @@
           "curr_shares": 7400.0,
           "curr_lots": 7.4,
           "diff_lots": 0.0,
-          "weight": 0.8,
+          "weight": 0.79,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
@@ -116563,7 +116563,7 @@
           "curr_shares": 6484.0,
           "curr_lots": 6.48,
           "diff_lots": 0.0,
-          "weight": 1.01,
+          "weight": 0.99,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
@@ -116585,7 +116585,7 @@
           "curr_shares": 3920.0,
           "curr_lots": 3.92,
           "diff_lots": 0.0,
-          "weight": 0.93,
+          "weight": 0.9,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
@@ -116596,7 +116596,7 @@
           "curr_shares": 3200.0,
           "curr_lots": 3.2,
           "diff_lots": 0.0,
-          "weight": 0.28,
+          "weight": 0.29,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116607,7 +116607,7 @@
           "curr_shares": 9000.0,
           "curr_lots": 9.0,
           "diff_lots": 0.0,
-          "weight": 0.35,
+          "weight": 0.36,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116618,7 +116618,7 @@
           "curr_shares": 36000.0,
           "curr_lots": 36.0,
           "diff_lots": 0.0,
-          "weight": 0.49,
+          "weight": 0.5,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116629,7 +116629,7 @@
           "curr_shares": 3000.0,
           "curr_lots": 3.0,
           "diff_lots": 0.0,
-          "weight": 0.36,
+          "weight": 0.37,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116651,7 +116651,7 @@
           "curr_shares": 10000.0,
           "curr_lots": 10.0,
           "diff_lots": 0.0,
-          "weight": 0.26,
+          "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116662,7 +116662,7 @@
           "curr_shares": 2500.0,
           "curr_lots": 2.5,
           "diff_lots": 0.0,
-          "weight": 0.48,
+          "weight": 0.49,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116684,7 +116684,7 @@
           "curr_shares": 2000.0,
           "curr_lots": 2.0,
           "diff_lots": 0.0,
-          "weight": 0.34,
+          "weight": 0.35,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116695,7 +116695,7 @@
           "curr_shares": 1020.0,
           "curr_lots": 1.02,
           "diff_lots": 0.0,
-          "weight": 0.26,
+          "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116706,7 +116706,7 @@
           "curr_shares": 3000.0,
           "curr_lots": 3.0,
           "diff_lots": 0.0,
-          "weight": 0.31,
+          "weight": 0.32,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116717,7 +116717,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.52,
+          "weight": 0.53,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116750,7 +116750,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.38,
+          "weight": 0.39,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116761,7 +116761,7 @@
           "curr_shares": 700.0,
           "curr_lots": 0.7,
           "diff_lots": 0.0,
-          "weight": 0.28,
+          "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116772,7 +116772,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.36,
+          "weight": 0.35,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116794,7 +116794,7 @@
           "curr_shares": 1318.0,
           "curr_lots": 1.32,
           "diff_lots": 0.0,
-          "weight": 0.44,
+          "weight": 0.45,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116805,7 +116805,7 @@
           "curr_shares": 2000.0,
           "curr_lots": 2.0,
           "diff_lots": 0.0,
-          "weight": 0.31,
+          "weight": 0.33,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116849,7 +116849,7 @@
           "curr_shares": 20616.0,
           "curr_lots": 20.62,
           "diff_lots": 0.0,
-          "weight": 0.47,
+          "weight": 0.48,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116860,7 +116860,7 @@
           "curr_shares": 23401.0,
           "curr_lots": 23.4,
           "diff_lots": 0.0,
-          "weight": 0.42,
+          "weight": 0.43,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116882,7 +116882,7 @@
           "curr_shares": 20268.0,
           "curr_lots": 20.27,
           "diff_lots": 0.0,
-          "weight": 0.36,
+          "weight": 0.37,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116904,7 +116904,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.27,
+          "weight": 0.26,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116959,7 +116959,7 @@
           "curr_shares": 2000.0,
           "curr_lots": 2.0,
           "diff_lots": 0.0,
-          "weight": 0.53,
+          "weight": 0.54,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -116992,7 +116992,7 @@
           "curr_shares": 26000.0,
           "curr_lots": 26.0,
           "diff_lots": 0.0,
-          "weight": 0.31,
+          "weight": 0.32,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117025,7 +117025,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.64,
+          "weight": 0.67,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117036,7 +117036,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.27,
+          "weight": 0.28,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117047,7 +117047,7 @@
           "curr_shares": 1392.0,
           "curr_lots": 1.39,
           "diff_lots": 0.0,
-          "weight": 0.3,
+          "weight": 0.31,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117058,7 +117058,7 @@
           "curr_shares": 3000.0,
           "curr_lots": 3.0,
           "diff_lots": 0.0,
-          "weight": 0.3,
+          "weight": 0.31,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117091,7 +117091,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.35,
+          "weight": 0.36,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117124,7 +117124,7 @@
           "curr_shares": 25700.0,
           "curr_lots": 25.7,
           "diff_lots": 0.0,
-          "weight": 0.54,
+          "weight": 0.53,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117135,7 +117135,7 @@
           "curr_shares": 299.0,
           "curr_lots": 0.3,
           "diff_lots": 0.0,
-          "weight": 0.41,
+          "weight": 0.4,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117168,7 +117168,7 @@
           "curr_shares": 7600.0,
           "curr_lots": 7.6,
           "diff_lots": 0.0,
-          "weight": 0.34,
+          "weight": 0.33,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117201,7 +117201,7 @@
           "curr_shares": 1838.0,
           "curr_lots": 1.84,
           "diff_lots": 0.0,
-          "weight": 0.67,
+          "weight": 0.66,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117212,7 +117212,7 @@
           "curr_shares": 6269.0,
           "curr_lots": 6.27,
           "diff_lots": 0.0,
-          "weight": 0.46,
+          "weight": 0.47,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117245,7 +117245,7 @@
           "curr_shares": 1800.0,
           "curr_lots": 1.8,
           "diff_lots": 0.0,
-          "weight": 0.29,
+          "weight": 0.28,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117256,7 +117256,7 @@
           "curr_shares": 376.0,
           "curr_lots": 0.38,
           "diff_lots": 0.0,
-          "weight": 0.28,
+          "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117300,7 +117300,7 @@
           "curr_shares": 703.0,
           "curr_lots": 0.7,
           "diff_lots": 0.0,
-          "weight": 0.29,
+          "weight": 0.28,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117322,7 +117322,7 @@
           "curr_shares": 1161.0,
           "curr_lots": 1.16,
           "diff_lots": 0.0,
-          "weight": 0.3,
+          "weight": 0.29,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117333,7 +117333,7 @@
           "curr_shares": 1044.0,
           "curr_lots": 1.04,
           "diff_lots": 0.0,
-          "weight": 0.28,
+          "weight": 0.29,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117355,7 +117355,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.33,
+          "weight": 0.32,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117377,7 +117377,7 @@
           "curr_shares": 2800.0,
           "curr_lots": 2.8,
           "diff_lots": 0.0,
-          "weight": 0.58,
+          "weight": 0.56,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117407,12 +117407,12 @@
         {
           "code": "GMEXICOB.MM",
           "name": "GRUPO MEXICO SAB DE CV-SER B",
-          "curr_shares": 1718.0,
+          "curr_shares": 1717.0,
           "curr_lots": 1.72,
-          "diff_lots": 0.0,
+          "diff_lots": -0.0,
           "weight": 0.29,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
+          "action": "SELL",
+          "est_trade_bn": -0.0,
           "market_value_bn": 0.01
         },
         {
@@ -117421,7 +117421,7 @@
           "curr_shares": 1656.0,
           "curr_lots": 1.66,
           "diff_lots": 0.0,
-          "weight": 0.48,
+          "weight": 0.46,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117443,7 +117443,7 @@
           "curr_shares": 1880.0,
           "curr_lots": 1.88,
           "diff_lots": 0.0,
-          "weight": 0.41,
+          "weight": 0.4,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117454,7 +117454,7 @@
           "curr_shares": 1668.0,
           "curr_lots": 1.67,
           "diff_lots": 0.0,
-          "weight": 0.28,
+          "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117465,7 +117465,7 @@
           "curr_shares": 1585.0,
           "curr_lots": 1.58,
           "diff_lots": 0.0,
-          "weight": 0.29,
+          "weight": 0.28,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117476,7 +117476,7 @@
           "curr_shares": 2023.0,
           "curr_lots": 2.02,
           "diff_lots": 0.0,
-          "weight": 0.45,
+          "weight": 0.44,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117542,7 +117542,7 @@
           "curr_shares": 12700.0,
           "curr_lots": 12.7,
           "diff_lots": 0.0,
-          "weight": 0.5,
+          "weight": 0.51,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117553,7 +117553,7 @@
           "curr_shares": 215.0,
           "curr_lots": 0.21,
           "diff_lots": 0.0,
-          "weight": 0.52,
+          "weight": 0.53,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117586,7 +117586,7 @@
           "curr_shares": 285.0,
           "curr_lots": 0.28,
           "diff_lots": 0.0,
-          "weight": 0.42,
+          "weight": 0.41,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117597,7 +117597,7 @@
           "curr_shares": 2100.0,
           "curr_lots": 2.1,
           "diff_lots": 0.0,
-          "weight": 0.28,
+          "weight": 0.29,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117641,7 +117641,7 @@
           "curr_shares": 3521.0,
           "curr_lots": 3.52,
           "diff_lots": 0.0,
-          "weight": 0.29,
+          "weight": 0.28,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117674,18 +117674,7 @@
           "curr_shares": 1779.0,
           "curr_lots": 1.78,
           "diff_lots": 0.0,
-          "weight": 0.62,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.01
-        },
-        {
-          "code": "TATACONS.IN",
-          "name": "TATA CONSUMER PRODUCTS LTD",
-          "curr_shares": 1255.0,
-          "curr_lots": 1.25,
-          "diff_lots": 0.0,
-          "weight": 0.26,
+          "weight": 0.61,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117707,7 +117696,7 @@
           "curr_shares": 2150.0,
           "curr_lots": 2.15,
           "diff_lots": 0.0,
-          "weight": 0.37,
+          "weight": 0.36,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117735,23 +117724,12 @@
           "market_value_bn": 0.01
         },
         {
-          "code": "TRP.IN",
-          "name": "TORRENT PHARMACEUTICALS LTD",
-          "curr_shares": 284.0,
-          "curr_lots": 0.28,
-          "diff_lots": 0.0,
-          "weight": 0.26,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.01
-        },
-        {
           "code": "TTAN.IN",
           "name": "TITAN CO LTD",
           "curr_shares": 625.0,
           "curr_lots": 0.62,
           "diff_lots": 0.0,
-          "weight": 0.53,
+          "weight": 0.54,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117762,7 +117740,7 @@
           "curr_shares": 419.0,
           "curr_lots": 0.42,
           "diff_lots": 0.0,
-          "weight": 0.33,
+          "weight": 0.32,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
@@ -117784,7 +117762,7 @@
           "curr_shares": 5600.0,
           "curr_lots": 5.6,
           "diff_lots": 0.0,
-          "weight": 0.24,
+          "weight": 0.25,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -117894,7 +117872,7 @@
           "curr_shares": 4000.0,
           "curr_lots": 4.0,
           "diff_lots": 0.0,
-          "weight": 0.17,
+          "weight": 0.18,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -117916,7 +117894,7 @@
           "curr_shares": 10000.0,
           "curr_lots": 10.0,
           "diff_lots": 0.0,
-          "weight": 0.12,
+          "weight": 0.13,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -117927,7 +117905,7 @@
           "curr_shares": 796.0,
           "curr_lots": 0.8,
           "diff_lots": 0.0,
-          "weight": 0.14,
+          "weight": 0.15,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118103,7 +118081,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.21,
+          "weight": 0.22,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118147,7 +118125,7 @@
           "curr_shares": 14088.0,
           "curr_lots": 14.09,
           "diff_lots": 0.0,
-          "weight": 0.23,
+          "weight": 0.24,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118202,7 +118180,7 @@
           "curr_shares": 1000.0,
           "curr_lots": 1.0,
           "diff_lots": 0.0,
-          "weight": 0.18,
+          "weight": 0.17,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118213,7 +118191,7 @@
           "curr_shares": 3000.0,
           "curr_lots": 3.0,
           "diff_lots": 0.0,
-          "weight": 0.17,
+          "weight": 0.18,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118246,7 +118224,7 @@
           "curr_shares": 2000.0,
           "curr_lots": 2.0,
           "diff_lots": 0.0,
-          "weight": 0.2,
+          "weight": 0.21,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118290,7 +118268,7 @@
           "curr_shares": 3210.0,
           "curr_lots": 3.21,
           "diff_lots": 0.0,
-          "weight": 0.12,
+          "weight": 0.13,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118301,7 +118279,7 @@
           "curr_shares": 2500.0,
           "curr_lots": 2.5,
           "diff_lots": 0.0,
-          "weight": 0.17,
+          "weight": 0.18,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118312,7 +118290,7 @@
           "curr_shares": 1250.0,
           "curr_lots": 1.25,
           "diff_lots": 0.0,
-          "weight": 0.16,
+          "weight": 0.17,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118345,7 +118323,7 @@
           "curr_shares": 350.0,
           "curr_lots": 0.35,
           "diff_lots": 0.0,
-          "weight": 0.24,
+          "weight": 0.25,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118367,7 +118345,7 @@
           "curr_shares": 1024.0,
           "curr_lots": 1.02,
           "diff_lots": 0.0,
-          "weight": 0.18,
+          "weight": 0.17,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118411,7 +118389,7 @@
           "curr_shares": 122.0,
           "curr_lots": 0.12,
           "diff_lots": 0.0,
-          "weight": 0.23,
+          "weight": 0.22,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118444,7 +118422,7 @@
           "curr_shares": 233.0,
           "curr_lots": 0.23,
           "diff_lots": 0.0,
-          "weight": 0.21,
+          "weight": 0.2,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118477,7 +118455,7 @@
           "curr_shares": 273.0,
           "curr_lots": 0.27,
           "diff_lots": 0.0,
-          "weight": 0.18,
+          "weight": 0.17,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118576,7 +118554,7 @@
           "curr_shares": 7740.0,
           "curr_lots": 7.74,
           "diff_lots": 0.0,
-          "weight": 0.21,
+          "weight": 0.2,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -118769,6 +118747,17 @@
           "market_value_bn": 0.0
         },
         {
+          "code": "TATACONS.IN",
+          "name": "TATA CONSUMER PRODUCTS LTD",
+          "curr_shares": 1255.0,
+          "curr_lots": 1.25,
+          "diff_lots": 0.0,
+          "weight": 0.25,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
           "code": "TLKM.IJ",
           "name": "TELEKOMUNIKASI INDONESIA PER",
           "curr_shares": 85500.0,
@@ -118786,6 +118775,17 @@
           "curr_lots": 3.84,
           "diff_lots": 0.0,
           "weight": 0.18,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
+          "code": "TRP.IN",
+          "name": "TORRENT PHARMACEUTICALS LTD",
+          "curr_shares": 284.0,
+          "curr_lots": 0.28,
+          "diff_lots": 0.0,
+          "weight": 0.25,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
@@ -126759,9 +126759,9 @@
       {
         "etf_code": "00876",
         "etf_name": "元大全球5G關鍵科技ETF",
-        "lots": 196.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.15
+        "lots": 197.0,
+        "diff_lots": 1.0,
+        "market_value_bn": 4.16
       },
       {
         "etf_code": "00894",
@@ -126936,9 +126936,9 @@
       {
         "etf_code": "00876",
         "etf_name": "元大全球5G關鍵科技ETF",
-        "lots": 102.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.68
+        "lots": 103.0,
+        "diff_lots": 1.0,
+        "market_value_bn": 3.91
       },
       {
         "etf_code": "0053",
@@ -127166,7 +127166,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 477.0,
         "diff_lots": 0.0,
-        "market_value_bn": 4.96
+        "market_value_bn": 4.99
       },
       {
         "etf_code": "00896",
@@ -151587,7 +151587,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 326.51,
         "diff_lots": 0.0,
-        "market_value_bn": 14.33
+        "market_value_bn": 13.55
       },
       {
         "etf_code": "00770",
@@ -151601,7 +151601,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 41.42,
         "diff_lots": 0.0,
-        "market_value_bn": 1.82
+        "market_value_bn": 1.72
       },
       {
         "etf_code": "00737",
@@ -151647,7 +151647,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 196.27,
         "diff_lots": 0.0,
-        "market_value_bn": 18.45
+        "market_value_bn": 17.49
       },
       {
         "etf_code": "00770",
@@ -151709,7 +151709,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 132.23,
         "diff_lots": 0.0,
-        "market_value_bn": 19.13
+        "market_value_bn": 17.8
       },
       {
         "etf_code": "00770",
@@ -151723,7 +151723,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 17.25,
         "diff_lots": 0.0,
-        "market_value_bn": 2.49
+        "market_value_bn": 2.32
       },
       {
         "etf_code": "00737",
@@ -151810,7 +151810,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 53.82,
         "diff_lots": 0.0,
-        "market_value_bn": 4.66
+        "market_value_bn": 4.47
       },
       {
         "etf_code": "00770",
@@ -163099,7 +163099,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 197.1,
         "diff_lots": 0.0,
-        "market_value_bn": 22.74
+        "market_value_bn": 22.66
       },
       {
         "etf_code": "00916",
@@ -163122,7 +163122,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 342.46,
         "diff_lots": 0.0,
-        "market_value_bn": 9.2
+        "market_value_bn": 9.21
       },
       {
         "etf_code": "00737",
@@ -163132,22 +163132,13 @@
         "market_value_bn": 0.06
       }
     ],
-    "IFX.GR": [
-      {
-        "etf_code": "00893",
-        "etf_name": "國泰智能電動車",
-        "lots": 315.12,
-        "diff_lots": 0.0,
-        "market_value_bn": 5.22
-      }
-    ],
     "300750.CH": [
       {
         "etf_code": "00893",
         "etf_name": "國泰智能電動車",
         "lots": 518.2,
         "diff_lots": 0.0,
-        "market_value_bn": 5.12
+        "market_value_bn": 5.19
       },
       {
         "etf_code": "00636",
@@ -163157,13 +163148,22 @@
         "market_value_bn": 1.21
       }
     ],
+    "IFX.GR": [
+      {
+        "etf_code": "00893",
+        "etf_name": "國泰智能電動車",
+        "lots": 315.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.1
+      }
+    ],
     "BE.US": [
       {
         "etf_code": "00893",
         "etf_name": "國泰智能電動車",
         "lots": 71.52,
         "diff_lots": 0.0,
-        "market_value_bn": 4.57
+        "market_value_bn": 4.26
       }
     ],
     "009150.KS": [
@@ -163172,7 +163172,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 14.93,
         "diff_lots": 0.0,
-        "market_value_bn": 3.53
+        "market_value_bn": 3.64
       },
       {
         "etf_code": "00735",
@@ -163188,7 +163188,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 567.0,
         "diff_lots": 0.0,
-        "market_value_bn": 3.45
+        "market_value_bn": 3.51
       },
       {
         "etf_code": "00657",
@@ -163204,7 +163204,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 775.7,
         "diff_lots": 0.0,
-        "market_value_bn": 1.75
+        "market_value_bn": 1.81
       },
       {
         "etf_code": "00736",
@@ -163220,7 +163220,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 406.0,
         "diff_lots": 0.0,
-        "market_value_bn": 1.63
+        "market_value_bn": 1.65
       },
       {
         "etf_code": "00737",
@@ -163243,7 +163243,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 12.06,
         "diff_lots": 0.0,
-        "market_value_bn": 1.39
+        "market_value_bn": 1.43
       },
       {
         "etf_code": "00735",
@@ -163259,23 +163259,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 49.9,
         "diff_lots": 0.0,
-        "market_value_bn": 1.06
-      }
-    ],
-    "SWKS.US": [
-      {
-        "etf_code": "00893",
-        "etf_name": "國泰智能電動車",
-        "lots": 33.06,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.86
-      },
-      {
-        "etf_code": "00770",
-        "etf_name": "國泰北美科技",
-        "lots": 2.08,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.05
+        "market_value_bn": 1.04
       }
     ],
     "RIVN.US": [
@@ -163284,16 +163268,23 @@
         "etf_name": "國泰智能電動車",
         "lots": 233.26,
         "diff_lots": 0.0,
-        "market_value_bn": 0.83
+        "market_value_bn": 0.85
       }
     ],
-    "ALB.US": [
+    "SWKS.US": [
       {
         "etf_code": "00893",
         "etf_name": "國泰智能電動車",
-        "lots": 26.82,
+        "lots": 33.06,
         "diff_lots": 0.0,
-        "market_value_bn": 0.73
+        "market_value_bn": 0.82
+      },
+      {
+        "etf_code": "00770",
+        "etf_name": "國泰北美科技",
+        "lots": 2.08,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       }
     ],
     "373220.KS": [
@@ -163311,7 +163302,16 @@
         "etf_name": "國泰智能電動車",
         "lots": 44.03,
         "diff_lots": 0.0,
-        "market_value_bn": 0.72
+        "market_value_bn": 0.71
+      }
+    ],
+    "ALB.US": [
+      {
+        "etf_code": "00893",
+        "etf_name": "國泰智能電動車",
+        "lots": 26.82,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.7
       }
     ],
     "051910.KS": [
@@ -163323,22 +163323,13 @@
         "market_value_bn": 0.6
       }
     ],
-    "ALV.US": [
-      {
-        "etf_code": "00893",
-        "etf_name": "國泰智能電動車",
-        "lots": 14.48,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.59
-      }
-    ],
     "300014.CH": [
       {
         "etf_code": "00893",
         "etf_name": "國泰智能電動車",
         "lots": 288.41,
         "diff_lots": 0.0,
-        "market_value_bn": 0.57
+        "market_value_bn": 0.58
       }
     ],
     "603799.CH": [
@@ -163347,7 +163338,16 @@
         "etf_name": "國泰智能電動車",
         "lots": 336.96,
         "diff_lots": 0.0,
-        "market_value_bn": 0.55
+        "market_value_bn": 0.57
+      }
+    ],
+    "ALV.US": [
+      {
+        "etf_code": "00893",
+        "etf_name": "國泰智能電動車",
+        "lots": 14.48,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.57
       }
     ],
     "2015.HK": [
@@ -163372,7 +163372,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 306.0,
         "diff_lots": 0.0,
-        "market_value_bn": 0.4
+        "market_value_bn": 0.43
       },
       {
         "etf_code": "00736",
@@ -163406,7 +163406,7 @@
         "etf_name": "國泰智能電動車",
         "lots": 379.13,
         "diff_lots": 0.0,
-        "market_value_bn": 0.29
+        "market_value_bn": 0.3
       },
       {
         "etf_code": "00736",
@@ -164200,9 +164200,9 @@
       {
         "etf_code": "00876",
         "etf_name": "元大全球5G關鍵科技ETF",
-        "lots": 8.88,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.82
+        "lots": 8.94,
+        "diff_lots": 0.07,
+        "market_value_bn": 3.81
       },
       {
         "etf_code": "00660",
@@ -166203,9 +166203,9 @@
       {
         "etf_code": "00876",
         "etf_name": "元大全球5G關鍵科技ETF",
-        "lots": 42.17,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.41
+        "lots": 42.48,
+        "diff_lots": 0.31,
+        "market_value_bn": 4.53
       },
       {
         "etf_code": "00861",
@@ -166906,9 +166906,9 @@
       {
         "etf_code": "00876",
         "etf_name": "元大全球5G關鍵科技ETF",
-        "lots": 161.46,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.13
+        "lots": 162.65,
+        "diff_lots": 1.19,
+        "market_value_bn": 3.94
       },
       {
         "etf_code": "009801",
@@ -167704,7 +167704,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 91.23,
         "diff_lots": 0.0,
-        "market_value_bn": 2.11
+        "market_value_bn": 1.94
       }
     ],
     "VRSN.US": [
@@ -168046,7 +168046,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 143.12,
         "diff_lots": 0.0,
-        "market_value_bn": 2.31
+        "market_value_bn": 2.17
       }
     ],
     "FN.US": [
@@ -168238,7 +168238,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 551.51,
         "diff_lots": 0.0,
-        "market_value_bn": 2.28
+        "market_value_bn": 2.12
       }
     ],
     "BOX.US": [
@@ -168469,7 +168469,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 468.22,
         "diff_lots": 0.0,
-        "market_value_bn": 2.92
+        "market_value_bn": 2.75
       }
     ],
     "RNG.US": [
@@ -168571,7 +168571,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 470.8,
         "diff_lots": 0.0,
-        "market_value_bn": 1.74
+        "market_value_bn": 1.59
       }
     ],
     "YOU.US": [
@@ -168711,7 +168711,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 325.73,
         "diff_lots": 0.0,
-        "market_value_bn": 1.4
+        "market_value_bn": 1.25
       }
     ],
     "APPN.US": [
@@ -168865,7 +168865,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 486.88,
         "diff_lots": 0.0,
-        "market_value_bn": 1.22
+        "market_value_bn": 1.19
       }
     ],
     "CLSK.US": [
@@ -168881,7 +168881,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 509.22,
         "diff_lots": 0.0,
-        "market_value_bn": 0.9
+        "market_value_bn": 0.86
       }
     ],
     "COHU.US": [
@@ -168906,7 +168906,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 408.29,
         "diff_lots": 0.0,
-        "market_value_bn": 1.6
+        "market_value_bn": 1.5
       }
     ],
     "CTS.US": [
@@ -169154,7 +169154,7 @@
         "etf_name": "國泰數位支付服務",
         "lots": 756.6,
         "diff_lots": 0.0,
-        "market_value_bn": 1.38
+        "market_value_bn": 1.27
       }
     ],
     "MIR.US": [
@@ -173845,166 +173845,6 @@
         "market_value_bn": 0.0
       }
     ],
-    "V.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 23.79,
-        "diff_lots": 0.0,
-        "market_value_bn": 3.46
-      },
-      {
-        "etf_code": "00916",
-        "etf_name": "國泰全球品牌50",
-        "lots": 4.37,
-        "diff_lots": -0.03,
-        "market_value_bn": 0.62
-      }
-    ],
-    "XYZ.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 106.95,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.74
-      }
-    ],
-    "HOOD.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 85.53,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.1
-      }
-    ],
-    "COIN.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 54.41,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.93
-      }
-    ],
-    "9449.JP": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 202.7,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.41
-      }
-    ],
-    "GLXY.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 380.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.36
-      }
-    ],
-    "IREN.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 249.87,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.18
-      }
-    ],
-    "SBET.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 421.48,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.62
-      }
-    ],
-    "8698.JP": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 470.4,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.52
-      }
-    ],
-    "BTDR.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 393.24,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.48
-      }
-    ],
-    "HIVE.CN": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 517.5,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.24
-      }
-    ],
-    "RPAY.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 164.31,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.2
-      }
-    ],
-    "BTBT.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 692.94,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.13
-      }
-    ],
-    "ORBS.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 769.98,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.13
-      }
-    ],
-    "BKKT.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 88.53,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.06
-      }
-    ],
-    "GEMI.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 87.64,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.04
-      }
-    ],
-    "CAN.US": [
-      {
-        "etf_code": "00909",
-        "etf_name": "國泰數位支付服務",
-        "lots": 53.65,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      }
-    ],
     "COST US": [
       {
         "etf_code": "009800",
@@ -174699,6 +174539,166 @@
         "etf_code": "009823",
         "etf_name": "群益S&P500",
         "lots": 0.31,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      }
+    ],
+    "V.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 23.79,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.38
+      },
+      {
+        "etf_code": "00916",
+        "etf_name": "國泰全球品牌50",
+        "lots": 4.37,
+        "diff_lots": -0.03,
+        "market_value_bn": 0.62
+      }
+    ],
+    "XYZ.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 106.95,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.6
+      }
+    ],
+    "HOOD.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 85.53,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.96
+      }
+    ],
+    "COIN.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 54.41,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.81
+      }
+    ],
+    "9449.JP": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 202.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.43
+      }
+    ],
+    "GLXY.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 380.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.25
+      }
+    ],
+    "IREN.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 249.87,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.13
+      }
+    ],
+    "SBET.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 421.48,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.6
+      }
+    ],
+    "8698.JP": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 470.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.53
+      }
+    ],
+    "BTDR.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 393.24,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.45
+      }
+    ],
+    "HIVE.CN": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 517.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      }
+    ],
+    "RPAY.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 164.31,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "BTBT.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 692.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      }
+    ],
+    "ORBS.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 769.98,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      }
+    ],
+    "BKKT.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 88.53,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      }
+    ],
+    "GEMI.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 87.64,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      }
+    ],
+    "CAN.US": [
+      {
+        "etf_code": "00909",
+        "etf_name": "國泰數位支付服務",
+        "lots": 53.65,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
@@ -184177,482 +184177,6 @@
         "market_value_bn": 13.41
       }
     ],
-    "CRSP.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 24.05,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.37
-      }
-    ],
-    "PRAX.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 2.92,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.36
-      }
-    ],
-    "KYMR.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 6.49,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.35
-      }
-    ],
-    "STOK.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 29.69,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.34
-      }
-    ],
-    "NTRA.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 3.32,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.33
-      }
-    ],
-    "NRIX.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 57.17,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.31
-      }
-    ],
-    "TWST.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 8.51,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.31
-      }
-    ],
-    "SAN.FP": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 8.52,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.3
-      }
-    ],
-    "ZYME.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 32.33,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.3
-      }
-    ],
-    "TLX.AU": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 101.72,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.29
-      }
-    ],
-    "TXG.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 13.91,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.29
-      }
-    ],
-    "6160.HK": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 25.3,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.28
-      },
-      {
-        "etf_code": "00736",
-        "etf_name": "國泰新興市場",
-        "lots": 1.3,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "GH.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 5.13,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.28
-      }
-    ],
-    "NTLA.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 76.28,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.28
-      }
-    ],
-    "REGN.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 0.82,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.28
-      }
-    ],
-    "JNJ.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 3.12,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.27
-      },
-      {
-        "etf_code": "00737",
-        "etf_name": "國泰AI機器人",
-        "lots": 0.45,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.04
-      }
-    ],
-    "TEVA.IT": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 21.35,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.27
-      }
-    ],
-    "WGS.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 12.73,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.27
-      }
-    ],
-    "IBRX.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 158.03,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.26
-      }
-    ],
-    "BIIB.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 2.48,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.25
-      }
-    ],
-    "BLLN.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 7.54,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.25
-      }
-    ],
-    "CAI.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 41.33,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.25
-      }
-    ],
-    "LEGN.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 44.63,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.25
-      }
-    ],
-    "RXRX.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 236.78,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.24
-      },
-      {
-        "etf_code": "00737",
-        "etf_name": "國泰AI機器人",
-        "lots": 133.43,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.14
-      }
-    ],
-    "VIR.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 63.75,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.23
-      }
-    ],
-    "1548.HK": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 180.5,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.22
-      }
-    ],
-    "PFE.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 23.39,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.22
-      },
-      {
-        "etf_code": "00702",
-        "etf_name": "國泰標普低波高息",
-        "lots": 6.27,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.06
-      }
-    ],
-    "JAZZ.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 2.44,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.21
-      }
-    ],
-    "MRK.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 4.58,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.21
-      }
-    ],
-    "RLAY.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 30.9,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.2
-      }
-    ],
-    "13.HK": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 194.5,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.19
-      }
-    ],
-    "LLY.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 0.42,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.19
-      }
-    ],
-    "LONN.SW": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 0.7,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.19
-      }
-    ],
-    "MRNA.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 2.24,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.19
-      }
-    ],
-    "GEHC.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 6.59,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.18
-      }
-    ],
-    "GILD.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 2.95,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.17
-      }
-    ],
-    "QGEN.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 10.45,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.17
-      }
-    ],
-    "SRRK.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 9.38,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.16
-      }
-    ],
-    "6990.HK": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 7.7,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "9969.HK": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 327.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "ERAS.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 25.95,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "IDYA.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 16.73,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "RVTY.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 3.07,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "BBIO.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 4.74,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.14
-      }
-    ],
-    "IONS.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 14.46,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.14
-      }
-    ],
-    "SRPT.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 29.32,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.14
-      }
-    ],
-    "EWTX.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 8.68,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.13
-      }
-    ],
-    "ILMN.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 1.72,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.12
-      },
-      {
-        "etf_code": "00737",
-        "etf_name": "國泰AI機器人",
-        "lots": 2.12,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "VRTX.US": [
-      {
-        "etf_code": "00898",
-        "etf_name": "國泰基因免疫革命",
-        "lots": 0.66,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.12
-      }
-    ],
     "002371 CH": [
       {
         "etf_code": "00643",
@@ -185524,6 +185048,482 @@
         "lots": 20.2,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      }
+    ],
+    "CRSP.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 24.05,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.35
+      }
+    ],
+    "PRAX.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 2.92,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.35
+      }
+    ],
+    "KYMR.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 6.49,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.34
+      }
+    ],
+    "STOK.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 29.69,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.33
+      }
+    ],
+    "NTRA.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 3.32,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.31
+      }
+    ],
+    "NRIX.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 57.17,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.3
+      }
+    ],
+    "SAN.FP": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 8.52,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.3
+      }
+    ],
+    "TLX.AU": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 101.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.29
+      }
+    ],
+    "6160.HK": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 25.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.28
+      },
+      {
+        "etf_code": "00736",
+        "etf_name": "國泰新興市場",
+        "lots": 1.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "REGN.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 0.82,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.28
+      }
+    ],
+    "TWST.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 8.51,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.28
+      }
+    ],
+    "GH.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 5.13,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.27
+      }
+    ],
+    "TEVA.IT": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 21.35,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.27
+      }
+    ],
+    "TXG.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 13.91,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.27
+      }
+    ],
+    "ZYME.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 32.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.27
+      }
+    ],
+    "JNJ.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 3.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.26
+      },
+      {
+        "etf_code": "00737",
+        "etf_name": "國泰AI機器人",
+        "lots": 0.45,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      }
+    ],
+    "BIIB.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 2.48,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.25
+      }
+    ],
+    "NTLA.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 76.28,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.25
+      }
+    ],
+    "IBRX.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 158.03,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.24
+      }
+    ],
+    "LEGN.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 44.63,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.24
+      }
+    ],
+    "1548.HK": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 180.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.23
+      }
+    ],
+    "CAI.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 41.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.23
+      }
+    ],
+    "BLLN.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 7.54,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      }
+    ],
+    "PFE.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 23.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      },
+      {
+        "etf_code": "00702",
+        "etf_name": "國泰標普低波高息",
+        "lots": 6.27,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      }
+    ],
+    "RXRX.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 236.78,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      },
+      {
+        "etf_code": "00737",
+        "etf_name": "國泰AI機器人",
+        "lots": 133.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      }
+    ],
+    "VIR.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 63.75,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      }
+    ],
+    "WGS.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 12.73,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      }
+    ],
+    "MRK.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 4.58,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.21
+      }
+    ],
+    "JAZZ.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 2.44,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.2
+      }
+    ],
+    "13.HK": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 194.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "LLY.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 0.42,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "LONN.SW": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 0.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "RLAY.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 30.9,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "MRNA.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 2.24,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.18
+      }
+    ],
+    "GEHC.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 6.59,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.17
+      }
+    ],
+    "GILD.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 2.95,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.17
+      }
+    ],
+    "QGEN.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 10.45,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.17
+      }
+    ],
+    "ERAS.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 25.95,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.16
+      }
+    ],
+    "6990.HK": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 7.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "9969.HK": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 327.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "IDYA.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 16.73,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "RVTY.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 3.07,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "SRRK.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 9.38,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "BBIO.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 4.74,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      }
+    ],
+    "IONS.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 14.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      }
+    ],
+    "EWTX.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 8.68,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "SRPT.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 29.32,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "ILMN.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 1.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
+      },
+      {
+        "etf_code": "00737",
+        "etf_name": "國泰AI機器人",
+        "lots": 2.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "VRTX.US": [
+      {
+        "etf_code": "00898",
+        "etf_name": "國泰基因免疫革命",
+        "lots": 0.66,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
       }
     ],
     "007660 KS": [
@@ -189007,6 +189007,24 @@
         "market_value_bn": 0.0
       }
     ],
+    "300750 CH": [
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 13.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "688256 CH": [
+      {
+        "etf_code": "00739",
+        "etf_name": "元大MSCI中國A股國際通ETF",
+        "lots": 1.94,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
+      }
+    ],
     "BBG01FP4KL82": [
       {
         "etf_code": "00782B",
@@ -190454,24 +190472,6 @@
         "lots": 0.1,
         "diff_lots": 0.0,
         "market_value_bn": 12.24
-      }
-    ],
-    "300750 CH": [
-      {
-        "etf_code": "00739",
-        "etf_name": "元大MSCI中國A股國際通ETF",
-        "lots": 13.3,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.13
-      }
-    ],
-    "688256 CH": [
-      {
-        "etf_code": "00739",
-        "etf_name": "元大MSCI中國A股國際通ETF",
-        "lots": 1.94,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.1
       }
     ],
     "AA UN": [
@@ -196435,7 +196435,7 @@
         "etf_code": "00736",
         "etf_name": "國泰新興市場",
         "lots": 1.72,
-        "diff_lots": 0.0,
+        "diff_lots": -0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -196655,15 +196655,6 @@
         "market_value_bn": 0.01
       }
     ],
-    "TATACONS.IN": [
-      {
-        "etf_code": "00736",
-        "etf_name": "國泰新興市場",
-        "lots": 1.25,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
     "TCS.IN": [
       {
         "etf_code": "00736",
@@ -196696,15 +196687,6 @@
         "etf_code": "00736",
         "etf_name": "國泰新興市場",
         "lots": 0.51,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "TRP.IN": [
-      {
-        "etf_code": "00736",
-        "etf_name": "國泰新興市場",
-        "lots": 0.28,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
@@ -197267,6 +197249,15 @@
         "market_value_bn": 0.0
       }
     ],
+    "TATACONS.IN": [
+      {
+        "etf_code": "00736",
+        "etf_name": "國泰新興市場",
+        "lots": 1.25,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
     "TLKM.IJ": [
       {
         "etf_code": "00736",
@@ -197281,6 +197272,15 @@
         "etf_code": "00736",
         "etf_name": "國泰新興市場",
         "lots": 3.84,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "TRP.IN": [
+      {
+        "etf_code": "00736",
+        "etf_name": "國泰新興市場",
+        "lots": 0.28,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
       }
