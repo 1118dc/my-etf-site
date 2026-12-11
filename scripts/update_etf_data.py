@@ -18,6 +18,7 @@ import ctbc
 import yuanta
 import cathay
 import fubon
+import fhtrust
 
 PROVIDERS = [
     ezmoney,
@@ -26,6 +27,7 @@ PROVIDERS = [
     yuanta,
     cathay,
     fubon,
+    fhtrust,
 ]
 
 
