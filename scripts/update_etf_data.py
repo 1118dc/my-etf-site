@@ -17,6 +17,7 @@ import capital
 import ctbc
 import yuanta
 import cathay
+import fubon
 
 PROVIDERS = [
     ezmoney,
@@ -24,7 +25,9 @@ PROVIDERS = [
     ctbc,
     yuanta,
     cathay,
+    fubon,
 ]
+
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
