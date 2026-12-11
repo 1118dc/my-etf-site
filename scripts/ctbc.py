@@ -4,14 +4,29 @@ from typing import Any
 
 import requests
 
+PAGE_URL = "https://www.ctbcinvestments.com.tw/Etf/Buyback"
 LIST_URL = "https://www.ctbcinvestments.com.tw/API/etf/ETFCNOList"
 BUYBACK_URL = "https://www.ctbcinvestments.com.tw/API/etf/Buyback"
 TOKEN = "www.ctbcinvestments.com"
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-    "Referer": "https://www.ctbcinvestments.com.tw/Etf/Buyback",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+    "Origin": "https://www.ctbcinvestments.com.tw",
+    "Referer": PAGE_URL,
 }
 TW_TZ = timezone(timedelta(hours=8))
+
+
+def create_session() -> requests.Session:
+    """模擬瀏覽器先開一次中信官網領取 Cookie，避免觸發 403/405 防火牆。"""
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    s.get(PAGE_URL, timeout=20)
+    return s
 
 
 def parse_float(value: Any, default: float = 0.0) -> float:
@@ -33,13 +48,12 @@ def normalize_date(raw: Any) -> str:
     return text[:10].replace("/", "-")
 
 
-def discover_etfs() -> list[dict[str, str]]:
+def discover_etfs(session: requests.Session) -> list[dict[str, str]]:
     """自動取得中信投信全部 ETF 清單（未來出新商品會自動納入）。"""
-    resp = requests.post(
+    resp = session.post(
         LIST_URL,
         params={"token": TOKEN},
         json={},
-        headers=HEADERS,
         timeout=20,
     )
     resp.raise_for_status()
@@ -58,22 +72,32 @@ def discover_etfs() -> list[dict[str, str]]:
     return unique_rows
 
 
-def fetch_single_etf(fid: str) -> dict[str, Any] | None:
+def fetch_single_etf(
+    session: requests.Session,
+    fid: str,
+    preferred_date: str | None = None,
+) -> tuple[dict[str, Any] | None, str | None]:
     """抓取單檔中信 ETF 最新公告日的淨資產規模與股票／債券明細。"""
     today_tw = datetime.now(TW_TZ).date()
-    # 依序嘗試明天（傍晚已公告次日申購清單）、今天，以及往回最多 5 天（假日／連假）
-    candidate_dates = [
+    base_dates = [
         (today_tw + timedelta(days=offset)).strftime("%Y-%m-%d")
         for offset in (1, 0, -1, -2, -3, -4, -5)
     ]
+    candidate_dates = (
+        [preferred_date] + [d for d in base_dates if d != preferred_date]
+        if preferred_date
+        else base_dates
+    )
 
     payload: dict[str, Any] | None = None
-    for query_date in candidate_dates:
-        resp = requests.post(
+    matched_date: str | None = None
+    for idx, query_date in enumerate(candidate_dates):
+        if idx > 0:
+            time.sleep(0.5)
+        resp = session.post(
             BUYBACK_URL,
             params={"token": TOKEN},
             json={"FID": fid, "StartDate": query_date, "token": TOKEN},
-            headers=HEADERS,
             timeout=20,
         )
         resp.raise_for_status()
@@ -81,10 +105,11 @@ def fetch_single_etf(fid: str) -> dict[str, Any] | None:
         data = body.get("Data")
         if body.get("ResultCode") == 0 and isinstance(data, dict) and data.get("Data"):
             payload = data
+            matched_date = query_date
             break
 
     if not payload:
-        return None
+        return None, preferred_date
 
     summary = (payload.get("Data") or [{}])[0]
     data_date = normalize_date(
@@ -92,7 +117,7 @@ def fetch_single_etf(fid: str) -> dict[str, Any] | None:
     )
     nav = parse_float(summary.get("基金淨資產價值"))
     if not data_date or nav <= 0:
-        return None
+        return None, matched_date
 
     aum_bn = round(nav / 1e8, 2)
     details = payload.get("Detail") or []
@@ -120,23 +145,23 @@ def fetch_single_etf(fid: str) -> dict[str, Any] | None:
                     "weight": round(weight, 2),
                 }
 
-    # 1. 優先讀取股票／ETF 持股
     collect_sections({"STOCK", "ETF", "FUND", "ADR", "DR"})
-
-    # 2. 若為債券型 ETF（無股票明細），改讀債券明細
     if not holdings:
         collect_sections({"BOND"})
 
     if not holdings:
-        return None
+        return None, matched_date
 
-    return {"data_date": data_date, "aum_bn": aum_bn, "holdings": holdings}
+    return {"data_date": data_date, "aum_bn": aum_bn, "holdings": holdings}, matched_date
 
 
 def fetch_all_etfs() -> list[dict[str, Any]]:
     """對外統一出口：回傳中信投信所有 ETF 的標準化清單。"""
+    session = create_session()
     results: list[dict[str, Any]] = []
-    for item in discover_etfs():
+    preferred_date: str | None = None
+
+    for item in discover_etfs(session):
         fid = str(item.get("FID") or "").strip()
         etf_code = str(item.get("ETF_ID") or "").strip()
         etf_name = str(item.get("FID_SNAME") or etf_code).strip()
@@ -144,24 +169,41 @@ def fetch_all_etfs() -> list[dict[str, Any]]:
             continue
 
         try:
-            data = fetch_single_etf(fid)
+            data, preferred_date = fetch_single_etf(session, fid, preferred_date)
             time.sleep(1.0)
-            if not data:
+        except requests.HTTPError as exc:
+            # 萬一中途 Cookie 失效遇到 403/405，重領一次 Cookie 再重試
+            if exc.response is not None and exc.response.status_code in {403, 405}:
+                time.sleep(3.0)
+                try:
+                    session = create_session()
+                    data, preferred_date = fetch_single_etf(session, fid, preferred_date)
+                    time.sleep(1.0)
+                except Exception as retry_exc:
+                    print(f"[中信投信] {etf_code} 重試仍異常，略過：{retry_exc}")
+                    continue
+            else:
+                print(f"[中信投信] {etf_code} 抓取異常，略過：{exc}")
                 continue
-            category = (
-                "active"
-                if (etf_code.endswith(("A", "D")) or "主動" in etf_name)
-                else "passive"
-            )
-            results.append({
-                "etf_code": etf_code,
-                "etf_name": etf_name,
-                "issuer": "中信投信",
-                "category": category,
-                "data_date": data["data_date"],
-                "aum_bn": data["aum_bn"],
-                "holdings": data["holdings"],
-            })
         except Exception as exc:
             print(f"[中信投信] {etf_code} 抓取異常，略過：{exc}")
+            time.sleep(2.0)
+            continue
+
+        if not data:
+            continue
+        category = (
+            "active"
+            if (etf_code.endswith(("A", "D")) or "主動" in etf_name)
+            else "passive"
+        )
+        results.append({
+            "etf_code": etf_code,
+            "etf_name": etf_name,
+            "issuer": "中信投信",
+            "category": category,
+            "data_date": data["data_date"],
+            "aum_bn": data["aum_bn"],
+            "holdings": data["holdings"],
+        })
     return results

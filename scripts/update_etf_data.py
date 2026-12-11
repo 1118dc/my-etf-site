@@ -16,12 +16,14 @@ import ezmoney
 import capital
 import ctbc
 import yuanta
+import cathay
 
 PROVIDERS = [
     ezmoney,
     capital,
     ctbc,
     yuanta,
+    cathay,
 ]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
