@@ -27,6 +27,7 @@ import megafunds
 import uobam
 import fsitc
 import ftft
+import esunam
 
 PROVIDERS = [
     ezmoney,
@@ -44,9 +45,9 @@ PROVIDERS = [
     uobam,
     fsitc,
     ftft,
+    esunam,
 ]
 
-PROVIDERS = [ftft,]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
@@ -196,15 +197,26 @@ def build_etf_record(
     }
 
 
-def main() -> None:
+def main(only_issuers: list[str] | None = None) -> None:
     prev_payload = json.loads(LATEST_PATH.read_text(encoding="utf-8")) if LATEST_PATH.exists() else {}
     prev_etf_map = {e["etf_code"]: e for e in prev_payload.get("etfs", [])}
 
     prices = fetch_market_prices_strict()
 
-    # 依序收集各家投信的最新資料
+    # 若指定 only_issuers，僅跑指定投信（支援模組名如 "esunam" 或中文名如 "玉山投信"），其餘沿用舊檔
+    target_providers = PROVIDERS
+    if only_issuers:
+        wanted = set(only_issuers)
+        target_providers = [
+            p for p in PROVIDERS
+            if p.__name__ in wanted or getattr(p, "ISSUER_NAME", "") in wanted
+        ]
+        if not target_providers:
+            print(f"[警告] 找不到符合 {only_issuers} 的投信模組，請檢查名稱")
+            return
+
     fetched_map: dict[str, dict[str, Any]] = {}
-    for provider in PROVIDERS:
+    for provider in target_providers:
         try:
             for item in provider.fetch_all_etfs():
                 fetched_map[item["etf_code"]] = item
@@ -262,11 +274,10 @@ def main() -> None:
         "etfs": updated_etfs,
         "stock_to_etf": stock_to_etf,
     }
+    if "issuer_health" in prev_payload:
+        payload["issuer_health"] = prev_payload["issuer_health"]
 
-    history_dir = OUTPUT_DIR / "history"
-    history_dir.mkdir(parents=True, exist_ok=True)
     text = json.dumps(payload, ensure_ascii=False, indent=2)
-
     LATEST_PATH.write_text(text, encoding="utf-8")
     (history_dir / f"{latest_date}.json").write_text(text, encoding="utf-8")
     print(f"[DONE] 已輸出 {len(updated_etfs)} 檔 ETF 真實資料！")
