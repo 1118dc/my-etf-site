@@ -19,6 +19,7 @@ import yuanta
 import cathay
 import fubon
 import fhtrust
+import kgifund
 
 PROVIDERS = [
     ezmoney,
@@ -28,6 +29,7 @@ PROVIDERS = [
     cathay,
     fubon,
     fhtrust,
+    kgifund,
 ]
 
 
