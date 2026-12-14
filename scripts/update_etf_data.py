@@ -23,6 +23,8 @@ import kgifund
 import nomura
 import tsit
 import sinopac
+import megafunds
+import uobam
 
 PROVIDERS = [
     ezmoney,
@@ -36,6 +38,8 @@ PROVIDERS = [
     nomura,
     tsit,
     sinopac,
+    megafunds,
+    uobam,
 ]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
