@@ -233,10 +233,15 @@ def main() -> None:
                     "market_value_bn": h["market_value_bn"],
                 })
 
+    history_dir = OUTPUT_DIR / "history"
+    history_dir.mkdir(parents=True, exist_ok=True)
     latest_date = max((e["data_date"] for e in updated_etfs), default=datetime.now().strftime("%Y-%m-%d"))
+    available_dates = sorted({p.stem for p in history_dir.glob("*.json")} | {latest_date}, reverse=True)
+
     payload = {
         "trade_date": latest_date,
         "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "available_dates": available_dates,
         "etfs": updated_etfs,
         "stock_to_etf": stock_to_etf,
     }
