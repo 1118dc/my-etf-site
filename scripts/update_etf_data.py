@@ -21,6 +21,8 @@ import fubon
 import fhtrust
 import kgifund
 import nomura
+import tsit
+import sinopac
 
 PROVIDERS = [
     ezmoney,
@@ -32,8 +34,9 @@ PROVIDERS = [
     fhtrust,
     kgifund,
     nomura,
+    tsit,
+    sinopac,
 ]
-
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
