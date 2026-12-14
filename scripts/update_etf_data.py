@@ -26,6 +26,7 @@ import sinopac
 import megafunds
 import uobam
 import fsitc
+import ftft
 
 PROVIDERS = [
     ezmoney,
@@ -42,7 +43,10 @@ PROVIDERS = [
     megafunds,
     uobam,
     fsitc,
+    ftft,
 ]
+
+PROVIDERS = [ftft,]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
