@@ -25,6 +25,7 @@ import tsit
 import sinopac
 import megafunds
 import uobam
+import fsitc
 
 PROVIDERS = [
     ezmoney,
@@ -40,6 +41,7 @@ PROVIDERS = [
     sinopac,
     megafunds,
     uobam,
+    fsitc,
 ]
 
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
