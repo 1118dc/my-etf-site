@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-14",
-  "updated_at": "2026-12-14 14:28:51",
+  "updated_at": "2026-12-14 14:40:40",
   "available_dates": [
     "2026-12-14",
     "2026-12-12",
@@ -216253,6 +216253,588 @@
       ]
     },
     {
+      "etf_code": "009808",
+      "etf_name": "華南永昌優選50",
+      "issuer": "華南永昌投信",
+      "category": "passive",
+      "data_date": "2026-12-11",
+      "aum_bn": 9.2704,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "2330",
+          "name": "台積電",
+          "curr_shares": 189000.0,
+          "curr_lots": 189.0,
+          "diff_lots": 0.0,
+          "weight": 40.9789,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 3.8
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "curr_shares": 17000.0,
+          "curr_lots": 17.0,
+          "diff_lots": 0.0,
+          "weight": 6.3908,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.59
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "curr_shares": 144000.0,
+          "curr_lots": 144.0,
+          "diff_lots": 0.0,
+          "weight": 3.1999,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.3
+        },
+        {
+          "code": "TX_202612",
+          "name": "臺股指數期貨 (202612)",
+          "curr_shares": 4.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 3.15,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.29
+        },
+        {
+          "code": "2881",
+          "name": "富邦金",
+          "curr_shares": 205575.0,
+          "curr_lots": 205.57,
+          "diff_lots": 0.0,
+          "weight": 2.6278,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.24
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "curr_shares": 24000.0,
+          "curr_lots": 24.0,
+          "diff_lots": 0.0,
+          "weight": 2.4724,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.23
+        },
+        {
+          "code": "2303",
+          "name": "聯電",
+          "curr_shares": 240000.0,
+          "curr_lots": 240.0,
+          "diff_lots": 0.0,
+          "weight": 2.1591,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.2
+        },
+        {
+          "code": "2891",
+          "name": "中信金",
+          "curr_shares": 355000.0,
+          "curr_lots": 355.0,
+          "diff_lots": 0.0,
+          "weight": 2.1828,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.2
+        },
+        {
+          "code": "2882",
+          "name": "國泰金",
+          "curr_shares": 204000.0,
+          "curr_lots": 204.0,
+          "diff_lots": 0.0,
+          "weight": 2.0487,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "3711",
+          "name": "日月光投控",
+          "curr_shares": 39000.0,
+          "curr_lots": 39.0,
+          "diff_lots": 0.0,
+          "weight": 2.0614,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "2412",
+          "name": "中華電",
+          "curr_shares": 106000.0,
+          "curr_lots": 106.0,
+          "diff_lots": 0.0,
+          "weight": 1.9267,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.18
+        },
+        {
+          "code": "2885",
+          "name": "元大金",
+          "curr_shares": 278004.0,
+          "curr_lots": 278.0,
+          "diff_lots": 0.0,
+          "weight": 1.7813,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.17
+        },
+        {
+          "code": "2887",
+          "name": "台新新光金",
+          "curr_shares": 518000.0,
+          "curr_lots": 518.0,
+          "diff_lots": 0.0,
+          "weight": 1.7238,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.16
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "curr_shares": 57000.0,
+          "curr_lots": 57.0,
+          "diff_lots": 0.0,
+          "weight": 1.6079,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "2383",
+          "name": "台光電",
+          "curr_shares": 4000.0,
+          "curr_lots": 4.0,
+          "diff_lots": 0.0,
+          "weight": 1.549,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.14
+        },
+        {
+          "code": "2327",
+          "name": "國巨*",
+          "curr_shares": 40000.0,
+          "curr_lots": 40.0,
+          "diff_lots": 0.0,
+          "weight": 1.4282,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "2884",
+          "name": "玉山金",
+          "curr_shares": 338000.0,
+          "curr_lots": 338.0,
+          "diff_lots": 0.0,
+          "weight": 1.4256,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "2345",
+          "name": "智邦",
+          "curr_shares": 8000.0,
+          "curr_lots": 8.0,
+          "diff_lots": 0.0,
+          "weight": 1.3247,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        },
+        {
+          "code": "2357",
+          "name": "華碩",
+          "curr_shares": 15000.0,
+          "curr_lots": 15.0,
+          "diff_lots": 0.0,
+          "weight": 1.2135,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "2603",
+          "name": "長榮",
+          "curr_shares": 45000.0,
+          "curr_lots": 45.0,
+          "diff_lots": 0.0,
+          "weight": 1.2208,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "2890",
+          "name": "永豐金",
+          "curr_shares": 308000.0,
+          "curr_lots": 308.0,
+          "diff_lots": 0.0,
+          "weight": 1.2011,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "curr_shares": 65000.0,
+          "curr_lots": 65.0,
+          "diff_lots": 0.0,
+          "weight": 1.0447,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        },
+        {
+          "code": "6446",
+          "name": "藥華藥",
+          "curr_shares": 8000.0,
+          "curr_lots": 8.0,
+          "diff_lots": 0.0,
+          "weight": 1.1089,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        },
+        {
+          "code": "2880",
+          "name": "華南金",
+          "curr_shares": 230000.0,
+          "curr_lots": 230.0,
+          "diff_lots": 0.0,
+          "weight": 1.0061,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.09
+        },
+        {
+          "code": "1216",
+          "name": "統一",
+          "curr_shares": 104000.0,
+          "curr_lots": 104.0,
+          "diff_lots": 0.0,
+          "weight": 0.8795,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.08
+        },
+        {
+          "code": "3008",
+          "name": "大立光",
+          "curr_shares": 2000.0,
+          "curr_lots": 2.0,
+          "diff_lots": 0.0,
+          "weight": 0.8403,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.08
+        },
+        {
+          "code": "6669",
+          "name": "緯穎",
+          "curr_shares": 5965.0,
+          "curr_lots": 5.96,
+          "diff_lots": 0.0,
+          "weight": 0.9008,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.08
+        },
+        {
+          "code": "2379",
+          "name": "瑞昱",
+          "curr_shares": 10000.0,
+          "curr_lots": 10.0,
+          "diff_lots": 0.0,
+          "weight": 0.6936,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "3034",
+          "name": "聯詠",
+          "curr_shares": 13000.0,
+          "curr_lots": 13.0,
+          "diff_lots": 0.0,
+          "weight": 0.6023,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "3045",
+          "name": "台灣大",
+          "curr_shares": 49000.0,
+          "curr_lots": 49.0,
+          "diff_lots": 0.0,
+          "weight": 0.6766,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "4904",
+          "name": "遠傳",
+          "curr_shares": 55000.0,
+          "curr_lots": 55.0,
+          "diff_lots": 0.0,
+          "weight": 0.623,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "2313",
+          "name": "華通",
+          "curr_shares": 23000.0,
+          "curr_lots": 23.0,
+          "diff_lots": 0.0,
+          "weight": 0.5049,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "2368",
+          "name": "金像電",
+          "curr_shares": 7000.0,
+          "curr_lots": 7.0,
+          "diff_lots": 0.0,
+          "weight": 0.4893,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "2618",
+          "name": "長榮航",
+          "curr_shares": 107000.0,
+          "curr_lots": 107.0,
+          "diff_lots": 0.0,
+          "weight": 0.4929,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "3044",
+          "name": "健鼎",
+          "curr_shares": 11000.0,
+          "curr_lots": 11.0,
+          "diff_lots": 0.0,
+          "weight": 0.5719,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "4958",
+          "name": "臻鼎-KY",
+          "curr_shares": 16000.0,
+          "curr_lots": 16.0,
+          "diff_lots": 0.0,
+          "weight": 0.535,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "1101",
+          "name": "台泥",
+          "curr_shares": 158000.0,
+          "curr_lots": 158.0,
+          "diff_lots": 0.0,
+          "weight": 0.4005,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "2409",
+          "name": "友達",
+          "curr_shares": 168000.0,
+          "curr_lots": 168.0,
+          "diff_lots": 0.0,
+          "weight": 0.4105,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "4938",
+          "name": "和碩",
+          "curr_shares": 47000.0,
+          "curr_lots": 47.0,
+          "diff_lots": 0.0,
+          "weight": 0.4061,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "1590",
+          "name": "亞德客-KY",
+          "curr_shares": 3000.0,
+          "curr_lots": 3.0,
+          "diff_lots": 0.0,
+          "weight": 0.301,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "1802",
+          "name": "台玻",
+          "curr_shares": 47000.0,
+          "curr_lots": 47.0,
+          "diff_lots": 0.0,
+          "weight": 0.3037,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "2356",
+          "name": "英業達",
+          "curr_shares": 72000.0,
+          "curr_lots": 72.0,
+          "diff_lots": 0.0,
+          "weight": 0.3103,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "2376",
+          "name": "技嘉",
+          "curr_shares": 12000.0,
+          "curr_lots": 12.0,
+          "diff_lots": 0.0,
+          "weight": 0.2925,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "2912",
+          "name": "統一超",
+          "curr_shares": 13000.0,
+          "curr_lots": 13.0,
+          "diff_lots": 0.0,
+          "weight": 0.2854,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "5871",
+          "name": "中租-KY",
+          "curr_shares": 36000.0,
+          "curr_lots": 36.0,
+          "diff_lots": 0.0,
+          "weight": 0.3592,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "6239",
+          "name": "力成",
+          "curr_shares": 16000.0,
+          "curr_lots": 16.0,
+          "diff_lots": 0.0,
+          "weight": 0.3271,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "1102",
+          "name": "亞泥",
+          "curr_shares": 66000.0,
+          "curr_lots": 66.0,
+          "diff_lots": 0.0,
+          "weight": 0.2253,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "1504",
+          "name": "東元",
+          "curr_shares": 39000.0,
+          "curr_lots": 39.0,
+          "diff_lots": 0.0,
+          "weight": 0.236,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "1519",
+          "name": "華城",
+          "curr_shares": 4500.0,
+          "curr_lots": 4.5,
+          "diff_lots": 0.0,
+          "weight": 0.2345,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "3533",
+          "name": "嘉澤",
+          "curr_shares": 1000.0,
+          "curr_lots": 1.0,
+          "diff_lots": 0.0,
+          "weight": 0.1521,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "7750",
+          "name": "新代",
+          "curr_shares": 1000.0,
+          "curr_lots": 1.0,
+          "diff_lots": 0.0,
+          "weight": 0.1343,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        }
+      ]
+    },
+    {
       "etf_code": "00931B",
       "etf_name": "統一美債20年",
       "issuer": "統一投信",
@@ -220761,6 +221343,544 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
+        }
+      ]
+    },
+    {
+      "etf_code": "009818",
+      "etf_name": "華南永昌NASDAQxT",
+      "issuer": "華南永昌投信",
+      "category": "passive",
+      "data_date": "2026-12-11",
+      "aum_bn": 7.4504,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "AAPL US",
+          "name": "APPLE INC",
+          "curr_shares": 11339.0,
+          "curr_lots": 11.34,
+          "diff_lots": 0.0,
+          "weight": 17.1519,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.28
+        },
+        {
+          "code": "MSFT US",
+          "name": "MICROSOFT CORP",
+          "curr_shares": 6869.0,
+          "curr_lots": 6.87,
+          "diff_lots": 0.0,
+          "weight": 13.4389,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.0
+        },
+        {
+          "code": "NVDA US",
+          "name": "NVIDIA CORP",
+          "curr_shares": 16273.0,
+          "curr_lots": 16.27,
+          "diff_lots": 0.0,
+          "weight": 9.053,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.67
+        },
+        {
+          "code": "META US",
+          "name": "Meta平台公司",
+          "curr_shares": 2663.0,
+          "curr_lots": 2.66,
+          "diff_lots": 0.0,
+          "weight": 7.661,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.57
+        },
+        {
+          "code": "GOOGL US",
+          "name": "ALPHABET INC-CL A",
+          "curr_shares": 5428.0,
+          "curr_lots": 5.43,
+          "diff_lots": 0.0,
+          "weight": 6.5406,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.49
+        },
+        {
+          "code": "AVGO US",
+          "name": "BROADCOM LTD",
+          "curr_shares": 4401.0,
+          "curr_lots": 4.4,
+          "diff_lots": 0.0,
+          "weight": 6.2912,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.47
+        },
+        {
+          "code": "GOOG US",
+          "name": "ALPHABET INC-CL C",
+          "curr_shares": 5112.0,
+          "curr_lots": 5.11,
+          "diff_lots": 0.0,
+          "weight": 6.0774,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.45
+        },
+        {
+          "code": "MU US",
+          "name": "MICRON TECHNOLOGY INC",
+          "curr_shares": 1364.0,
+          "curr_lots": 1.36,
+          "diff_lots": 0.0,
+          "weight": 4.2892,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.32
+        },
+        {
+          "code": "AMD US",
+          "name": "ADVANCED MICRO DEVICES",
+          "curr_shares": 1971.0,
+          "curr_lots": 1.97,
+          "diff_lots": 0.0,
+          "weight": 3.558,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.27
+        },
+        {
+          "code": "PLTR US",
+          "name": "帕蘭提爾科技公司",
+          "curr_shares": 2779.0,
+          "curr_lots": 2.78,
+          "diff_lots": 0.0,
+          "weight": 2.2269,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.17
+        },
+        {
+          "code": "PANW US",
+          "name": "Palo Alto Networks Inc",
+          "curr_shares": 984.0,
+          "curr_lots": 0.98,
+          "diff_lots": 0.0,
+          "weight": 1.9143,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.14
+        },
+        {
+          "code": "INTC US",
+          "name": "INTEL CORP",
+          "curr_shares": 6347.0,
+          "curr_lots": 6.35,
+          "diff_lots": 0.0,
+          "weight": 1.4982,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "CRWD US",
+          "name": "Crowdstrike控股公司",
+          "curr_shares": 1236.0,
+          "curr_lots": 1.24,
+          "diff_lots": 0.0,
+          "weight": 1.2845,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        },
+        {
+          "code": "TXN US",
+          "name": "TEXAS INSTRUMENTS INC",
+          "curr_shares": 1103.0,
+          "curr_lots": 1.1,
+          "diff_lots": 0.0,
+          "weight": 1.3184,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        },
+        {
+          "code": "AMAT US",
+          "name": "APPLIED MATERIALS INC",
+          "curr_shares": 958.0,
+          "curr_lots": 0.96,
+          "diff_lots": 0.0,
+          "weight": 1.2601,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.09
+        },
+        {
+          "code": "LRCX US",
+          "name": "LAM RESEARCH CORP",
+          "curr_shares": 1511.0,
+          "curr_lots": 1.51,
+          "diff_lots": 0.0,
+          "weight": 1.1907,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.09
+        },
+        {
+          "code": "KLAC US",
+          "name": "KLA-TENCOR CORP",
+          "curr_shares": 1578.0,
+          "curr_lots": 1.58,
+          "diff_lots": 0.0,
+          "weight": 0.9525,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
+          "code": "SHOP US",
+          "name": "Shopify公司",
+          "curr_shares": 1459.0,
+          "curr_lots": 1.46,
+          "diff_lots": 0.0,
+          "weight": 0.945,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
+          "code": "ADI US",
+          "name": "ANALOG DEVICES INC",
+          "curr_shares": 585.0,
+          "curr_lots": 0.58,
+          "diff_lots": 0.0,
+          "weight": 0.8498,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "QCOM US",
+          "name": "QUALCOMM INC",
+          "curr_shares": 1268.0,
+          "curr_lots": 1.27,
+          "diff_lots": 0.0,
+          "weight": 0.8537,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "APP US",
+          "name": "AppLovin公司",
+          "curr_shares": 367.0,
+          "curr_lots": 0.37,
+          "diff_lots": 0.0,
+          "weight": 0.7128,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "ASML US",
+          "name": "ASML HOLDING NV-NY REG SHS",
+          "curr_shares": 113.0,
+          "curr_lots": 0.11,
+          "diff_lots": 0.0,
+          "weight": 0.6243,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "FTNT US",
+          "name": "FORTINET INC",
+          "curr_shares": 886.0,
+          "curr_lots": 0.89,
+          "diff_lots": 0.0,
+          "weight": 0.6728,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "MRVL US",
+          "name": "MARVELL TECHNOLOGY GROUP LTD",
+          "curr_shares": 1059.0,
+          "curr_lots": 1.06,
+          "diff_lots": 0.0,
+          "weight": 0.6811,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "STX US",
+          "name": "希捷科技控股公開有限公司",
+          "curr_shares": 273.0,
+          "curr_lots": 0.27,
+          "diff_lots": 0.0,
+          "weight": 0.6103,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "SNDK US",
+          "name": "晟碟公司（德拉瓦州）",
+          "curr_shares": 1414.0,
+          "curr_lots": 1.41,
+          "diff_lots": 0.0,
+          "weight": 0.5352,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "WDC US",
+          "name": "WESTERN DIGITAL CORP",
+          "curr_shares": 435.0,
+          "curr_lots": 0.43,
+          "diff_lots": 0.0,
+          "weight": 0.5719,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "ADBE US",
+          "name": "ADOBE INC",
+          "curr_shares": 480.0,
+          "curr_lots": 0.48,
+          "diff_lots": 0.0,
+          "weight": 0.4339,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "ARM US",
+          "name": "安謀控股公開有限公司",
+          "curr_shares": 526.0,
+          "curr_lots": 0.53,
+          "diff_lots": 0.0,
+          "weight": 0.3545,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "CDNS US",
+          "name": "CADENCE DESIGN SYS INC",
+          "curr_shares": 332.0,
+          "curr_lots": 0.33,
+          "diff_lots": 0.0,
+          "weight": 0.4373,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "DASH US",
+          "name": "DOORDASH INC - A",
+          "curr_shares": 494.0,
+          "curr_lots": 0.49,
+          "diff_lots": 0.0,
+          "weight": 0.3641,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "INTU US",
+          "name": "INTUIT INC",
+          "curr_shares": 330.0,
+          "curr_lots": 0.33,
+          "diff_lots": 0.0,
+          "weight": 0.4084,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "MPWR US",
+          "name": "芯源系統有限公司",
+          "curr_shares": 59.0,
+          "curr_lots": 0.06,
+          "diff_lots": 0.0,
+          "weight": 0.3371,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "NXPI US",
+          "name": "NXP SEMICONDUCTORS NV",
+          "curr_shares": 304.0,
+          "curr_lots": 0.3,
+          "diff_lots": 0.0,
+          "weight": 0.3384,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "SNPS US",
+          "name": "SYNOPSYS INC",
+          "curr_shares": 231.0,
+          "curr_lots": 0.23,
+          "diff_lots": 0.0,
+          "weight": 0.4527,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "ADSK US",
+          "name": "AUTODESK INC",
+          "curr_shares": 252.0,
+          "curr_lots": 0.25,
+          "diff_lots": 0.0,
+          "weight": 0.2578,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "DDOG US",
+          "name": "數據狗公司",
+          "curr_shares": 404.0,
+          "curr_lots": 0.4,
+          "diff_lots": 0.0,
+          "weight": 0.3122,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "PDD US",
+          "name": "PINDUODUO INC-ADR",
+          "curr_shares": 806.0,
+          "curr_lots": 0.81,
+          "diff_lots": 0.0,
+          "weight": 0.3123,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "ROP US",
+          "name": "Roper科技公司",
+          "curr_shares": 119.0,
+          "curr_lots": 0.12,
+          "diff_lots": 0.0,
+          "weight": 0.2491,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "TRI US",
+          "name": "湯森路透",
+          "curr_shares": 455.0,
+          "curr_lots": 0.46,
+          "diff_lots": 0.0,
+          "weight": 0.2145,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "ALAB US",
+          "name": "Astera實驗室公司",
+          "curr_shares": 209.0,
+          "curr_lots": 0.21,
+          "diff_lots": 0.0,
+          "weight": 0.1662,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "CRWV US",
+          "name": "CoreWeave公司",
+          "curr_shares": 554.0,
+          "curr_lots": 0.55,
+          "diff_lots": 0.0,
+          "weight": 0.1078,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "MCHP US",
+          "name": "MICROCHIP TECHNOLOGY INC",
+          "curr_shares": 655.0,
+          "curr_lots": 0.66,
+          "diff_lots": 0.0,
+          "weight": 0.166,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "MSTR US",
+          "name": "策略公司",
+          "curr_shares": 440.0,
+          "curr_lots": 0.44,
+          "diff_lots": 0.0,
+          "weight": 0.1254,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "NBIS US",
+          "name": "尼比厄斯集團公眾有限公司",
+          "curr_shares": 287.0,
+          "curr_lots": 0.29,
+          "diff_lots": 0.0,
+          "weight": 0.1147,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "TER US",
+          "name": "泰瑞達公司",
+          "curr_shares": 188.0,
+          "curr_lots": 0.19,
+          "diff_lots": 0.0,
+          "weight": 0.1761,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
+        },
+        {
+          "code": "WDAY US",
+          "name": "WORKDAY INC-CLASS A",
+          "curr_shares": 236.0,
+          "curr_lots": 0.24,
+          "diff_lots": 0.0,
+          "weight": 0.1739,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.01
         }
       ]
     },
@@ -239335,6 +240455,357 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.0
+        }
+      ]
+    },
+    {
+      "etf_code": "009822",
+      "etf_name": "華南永昌未來金融",
+      "issuer": "華南永昌投信",
+      "category": "passive",
+      "data_date": "2026-12-11",
+      "aum_bn": 5.0763,
+      "summary": {
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
+        "counts": {
+          "NEW": 0,
+          "BUY": 0,
+          "SELL": 0,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "MA UN",
+          "name": "萬事達卡",
+          "curr_shares": 1958.0,
+          "curr_lots": 1.96,
+          "diff_lots": 0.0,
+          "weight": 8.4454,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.43
+        },
+        {
+          "code": "V UN",
+          "name": "威士卡",
+          "curr_shares": 3034.0,
+          "curr_lots": 3.03,
+          "diff_lots": 0.0,
+          "weight": 8.4931,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.43
+        },
+        {
+          "code": "HOOD UW",
+          "name": "羅賓漢市場公司",
+          "curr_shares": 18213.0,
+          "curr_lots": 18.21,
+          "diff_lots": 0.0,
+          "weight": 8.1951,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.42
+        },
+        {
+          "code": "MELI UW",
+          "name": "美卡多公司",
+          "curr_shares": 885.0,
+          "curr_lots": 0.89,
+          "diff_lots": 0.0,
+          "weight": 8.1715,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.41
+        },
+        {
+          "code": "PYPL UW",
+          "name": "Paypal控股有限公司",
+          "curr_shares": 21762.0,
+          "curr_lots": 21.76,
+          "diff_lots": 0.0,
+          "weight": 7.7204,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.39
+        },
+        {
+          "code": "HUT CT",
+          "name": "Hut 8 Corp",
+          "curr_shares": 11023.0,
+          "curr_lots": 11.02,
+          "diff_lots": 0.0,
+          "weight": 4.2478,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.22
+        },
+        {
+          "code": "NU UN",
+          "name": "NU控股有限公司(開曼群島)",
+          "curr_shares": 52144.0,
+          "curr_lots": 52.14,
+          "diff_lots": 0.0,
+          "weight": 4.1467,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.21
+        },
+        {
+          "code": "RIOT UR",
+          "name": "Riot平台公司",
+          "curr_shares": 34534.0,
+          "curr_lots": 34.53,
+          "diff_lots": 0.0,
+          "weight": 3.9993,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.2
+        },
+        {
+          "code": "COIN UW",
+          "name": "比特幣基地全球公司",
+          "curr_shares": 5699.0,
+          "curr_lots": 5.7,
+          "diff_lots": 0.0,
+          "weight": 3.7275,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "SYF UN",
+          "name": "同步金融",
+          "curr_shares": 8978.0,
+          "curr_lots": 8.98,
+          "diff_lots": 0.0,
+          "weight": 3.6965,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "XYZ UN",
+          "name": "布洛克公司",
+          "curr_shares": 7972.0,
+          "curr_lots": 7.97,
+          "diff_lots": 0.0,
+          "weight": 3.8204,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.19
+        },
+        {
+          "code": "CRCL UN",
+          "name": "Circle網路集團公司",
+          "curr_shares": 11815.0,
+          "curr_lots": 11.81,
+          "diff_lots": 0.0,
+          "weight": 3.5247,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.18
+        },
+        {
+          "code": "FISV UW",
+          "name": "Fiserv公司",
+          "curr_shares": 10415.0,
+          "curr_lots": 10.41,
+          "diff_lots": 0.0,
+          "weight": 3.3035,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.17
+        },
+        {
+          "code": "WULF UR",
+          "name": "特拉沃夫公司",
+          "curr_shares": 45179.0,
+          "curr_lots": 45.18,
+          "diff_lots": 0.0,
+          "weight": 2.9964,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.15
+        },
+        {
+          "code": "CORZ UW",
+          "name": "核心科學公司",
+          "curr_shares": 35723.0,
+          "curr_lots": 35.72,
+          "diff_lots": 0.0,
+          "weight": 2.576,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.13
+        },
+        {
+          "code": "064400 KP",
+          "name": "樂金CNS有限公司",
+          "curr_shares": 5126.0,
+          "curr_lots": 5.13,
+          "diff_lots": 0.0,
+          "weight": 2.3858,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        },
+        {
+          "code": "APLD UW",
+          "name": "應用數位公司",
+          "curr_shares": 30527.0,
+          "curr_lots": 30.53,
+          "diff_lots": 0.0,
+          "weight": 2.3105,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        },
+        {
+          "code": "FIGR UW",
+          "name": "Figure技術解決方案公司",
+          "curr_shares": 15465.0,
+          "curr_lots": 15.46,
+          "diff_lots": 0.0,
+          "weight": 2.3842,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.12
+        },
+        {
+          "code": "CIFR UW",
+          "name": "密碼數位公司",
+          "curr_shares": 45678.0,
+          "curr_lots": 45.68,
+          "diff_lots": 0.0,
+          "weight": 2.192,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.11
+        },
+        {
+          "code": "GPGI UN",
+          "name": "GPGI公司",
+          "curr_shares": 20140.0,
+          "curr_lots": 20.14,
+          "diff_lots": 0.0,
+          "weight": 2.0586,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.1
+        },
+        {
+          "code": "CUBI UN",
+          "name": "Customers Bancorp Inc",
+          "curr_shares": 3522.0,
+          "curr_lots": 3.52,
+          "diff_lots": 0.0,
+          "weight": 1.6338,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.08
+        },
+        {
+          "code": "GLXY UW",
+          "name": "Galaxy Digital Inc",
+          "curr_shares": 21129.0,
+          "curr_lots": 21.13,
+          "diff_lots": 0.0,
+          "weight": 1.3698,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
+          "code": "MARA UR",
+          "name": "瑪拉控股公司",
+          "curr_shares": 43155.0,
+          "curr_lots": 43.16,
+          "diff_lots": 0.0,
+          "weight": 1.4255,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
+          "code": "MQ UW",
+          "name": "馬爾凱塔公司",
+          "curr_shares": 10425.0,
+          "curr_lots": 10.43,
+          "diff_lots": 0.0,
+          "weight": 1.1103,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "CLSK UR",
+          "name": "CleanSpark公司",
+          "curr_shares": 28099.0,
+          "curr_lots": 28.1,
+          "diff_lots": 0.0,
+          "weight": 0.9373,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.05
+        },
+        {
+          "code": "ETOR UW",
+          "name": "Etoro Group Ltd",
+          "curr_shares": 6863.0,
+          "curr_lots": 6.86,
+          "diff_lots": 0.0,
+          "weight": 0.8006,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.04
+        },
+        {
+          "code": "377300 KP",
+          "name": "卡卡奧支付公司",
+          "curr_shares": 3172.0,
+          "curr_lots": 3.17,
+          "diff_lots": 0.0,
+          "weight": 0.5563,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "BLSH UN",
+          "name": "Bullish公司",
+          "curr_shares": 4107.0,
+          "curr_lots": 4.11,
+          "diff_lots": 0.0,
+          "weight": 0.5469,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.03
+        },
+        {
+          "code": "8698 JT",
+          "name": "蒙內克斯集團公司",
+          "curr_shares": 19500.0,
+          "curr_lots": 19.5,
+          "diff_lots": 0.0,
+          "weight": 0.4315,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
+        },
+        {
+          "code": "BTDR UR",
+          "name": "比特小鹿科技集團",
+          "curr_shares": 20143.0,
+          "curr_lots": 20.14,
+          "diff_lots": 0.0,
+          "weight": 0.4479,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.02
         }
       ]
     },
@@ -280942,6 +282413,13 @@
         "market_value_bn": 0.55
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 189.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 3.8
+      },
+      {
         "etf_code": "00420A",
         "etf_name": "主動野村亞洲科技",
         "lots": 24.0,
@@ -281399,6 +282877,13 @@
         "market_value_bn": 7.86
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 17.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.59
+      },
+      {
         "etf_code": "00420A",
         "etf_name": "主動野村亞洲科技",
         "lots": 6.0,
@@ -281693,6 +283178,13 @@
         "lots": 222.59,
         "diff_lots": 0.0,
         "market_value_bn": 0.46
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 144.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.3
       },
       {
         "etf_code": "009809",
@@ -282031,6 +283523,13 @@
         "lots": 40.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.38
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 24.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.23
       },
       {
         "etf_code": "00737",
@@ -282411,6 +283910,13 @@
         "lots": 1500.0,
         "diff_lots": 0.0,
         "market_value_bn": 8.04
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 39.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
       },
       {
         "etf_code": "00420A",
@@ -282802,6 +284308,13 @@
         "market_value_bn": 0.23
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 230.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.09
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 40.79,
@@ -282949,6 +284462,13 @@
         "lots": 1403.88,
         "diff_lots": 0.0,
         "market_value_bn": 0.51
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 308.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
       },
       {
         "etf_code": "0057",
@@ -283196,6 +284716,13 @@
         "lots": 18.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.14
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 15.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
       },
       {
         "etf_code": "009809",
@@ -283671,6 +285198,13 @@
         "market_value_bn": 0.13
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 57.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 14.73,
@@ -283883,6 +285417,13 @@
         "market_value_bn": 0.13
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 355.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.2
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 74.67,
@@ -284072,6 +285613,13 @@
         "lots": 204.51,
         "diff_lots": 0.0,
         "market_value_bn": 0.35
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 106.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.18
       },
       {
         "etf_code": "009809",
@@ -284370,6 +285918,13 @@
         "market_value_bn": 0.14
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 240.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.2
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 345.46,
@@ -284561,6 +286116,13 @@
         "market_value_bn": 0.32
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 49.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 81.68,
@@ -284729,6 +286291,13 @@
         "lots": 20.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 104.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.08
       },
       {
         "etf_code": "0057",
@@ -285092,6 +286661,13 @@
         "market_value_bn": 0.11
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 55.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 81.35,
@@ -285281,6 +286857,13 @@
         "lots": 1018.91,
         "diff_lots": 0.0,
         "market_value_bn": 0.61
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 278.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.17
       },
       {
         "etf_code": "009809",
@@ -285602,6 +287185,13 @@
         "market_value_bn": 1.31
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 518.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.16
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 444.07,
@@ -285870,6 +287460,13 @@
         "market_value_bn": 0.57
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 10.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 10.43,
@@ -286073,6 +287670,13 @@
         "lots": 1667.0,
         "diff_lots": 0.0,
         "market_value_bn": 1.55
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 204.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
       },
       {
         "etf_code": "0057",
@@ -286429,6 +288033,13 @@
         "market_value_bn": 0.49
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 16.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
+      },
+      {
         "etf_code": "00420A",
         "etf_name": "主動野村亞洲科技",
         "lots": 21.0,
@@ -286725,6 +288336,13 @@
         "market_value_bn": 0.06
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 65.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 14.55,
@@ -286921,6 +288539,13 @@
         "lots": 1197.0,
         "diff_lots": 0.0,
         "market_value_bn": 1.42
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 205.57,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.24
       },
       {
         "etf_code": "0057",
@@ -287182,6 +288807,13 @@
         "lots": 42.0,
         "diff_lots": -0.6,
         "market_value_bn": 0.19
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 13.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
       },
       {
         "etf_code": "009809",
@@ -287454,6 +289086,13 @@
         "market_value_bn": 0.44
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 107.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 12.05,
@@ -287668,6 +289307,13 @@
         "market_value_bn": 0.35
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 13.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 2.43,
@@ -287824,6 +289470,13 @@
         "market_value_bn": 0.85
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 12.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 2.39,
@@ -287936,6 +289589,13 @@
         "lots": 1724.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.69
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 72.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       },
       {
         "etf_code": "0057",
@@ -288113,6 +289773,13 @@
         "lots": 73.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.18
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 45.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
       },
       {
         "etf_code": "009809",
@@ -288355,6 +290022,13 @@
         "lots": 295.58,
         "diff_lots": 0.0,
         "market_value_bn": 0.24
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 47.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
       },
       {
         "etf_code": "0057",
@@ -288604,6 +290278,13 @@
         "lots": 331.82,
         "diff_lots": 0.0,
         "market_value_bn": 0.31
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 36.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       },
       {
         "etf_code": "009809",
@@ -290494,6 +292175,13 @@
         "market_value_bn": 4.37
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 4.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      },
+      {
         "etf_code": "00420A",
         "etf_name": "主動野村亞洲科技",
         "lots": 7.0,
@@ -291072,6 +292760,13 @@
         "market_value_bn": 0.37
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 8.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 2.81,
@@ -291559,6 +293254,13 @@
         "market_value_bn": 0.15
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 338.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 129.25,
@@ -291741,6 +293443,13 @@
         "lots": 1.36,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 40.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
       },
       {
         "etf_code": "0057",
@@ -292363,6 +294072,13 @@
         "market_value_bn": 0.07
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 5.96,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.08
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 1.38,
@@ -292820,6 +294536,13 @@
         "lots": 46.2,
         "diff_lots": 0.0,
         "market_value_bn": 0.59
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 8.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
       },
       {
         "etf_code": "009809",
@@ -293554,6 +295277,13 @@
         "lots": 10.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.39
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 2.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.08
       },
       {
         "etf_code": "009809",
@@ -294749,6 +296479,13 @@
         "lots": 44.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.29
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 7.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       },
       {
         "etf_code": "0057",
@@ -296886,6 +298623,13 @@
         "market_value_bn": 0.45
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 1.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
         "etf_code": "009809",
         "etf_name": "富邦台灣淨零轉型ESG 50",
         "lots": 0.61,
@@ -297318,6 +299062,13 @@
         "market_value_bn": 0.0
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 23.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
+      },
+      {
         "etf_code": "006204",
         "etf_name": "永豐臺灣加權",
         "lots": 2.78,
@@ -297555,6 +299306,13 @@
         "market_value_bn": 0.49
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 3.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
         "etf_code": "0057",
         "etf_name": "富邦台灣摩根",
         "lots": 0.62,
@@ -297736,6 +299494,13 @@
         "market_value_bn": 0.06
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 47.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
         "etf_code": "006204",
         "etf_name": "永豐臺灣加權",
         "lots": 6.64,
@@ -297780,6 +299545,13 @@
         "lots": 0.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.23
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 0.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.29
       }
     ],
     "TX_202701": [
@@ -298375,6 +300147,13 @@
         "lots": 52.63,
         "diff_lots": 0.0,
         "market_value_bn": 0.25
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 4.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
       },
       {
         "etf_code": "0057",
@@ -300671,6 +302450,13 @@
         "market_value_bn": 0.26
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 11.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
+      },
+      {
         "etf_code": "006204",
         "etf_name": "永豐臺灣加權",
         "lots": 1.2,
@@ -301540,6 +303326,13 @@
         "market_value_bn": 0.1
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 168.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      },
+      {
         "etf_code": "006204",
         "etf_name": "永豐臺灣加權",
         "lots": 16.64,
@@ -301631,6 +303424,13 @@
         "lots": 27.91,
         "diff_lots": 0.0,
         "market_value_bn": 0.05
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 16.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       },
       {
         "etf_code": "009809",
@@ -305177,6 +306977,13 @@
         "market_value_bn": 0.47
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 11.34,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.28
+      },
+      {
         "etf_code": "00986A",
         "etf_name": "主動台新龍頭成長",
         "lots": 1.25,
@@ -305324,6 +307131,13 @@
         "lots": 3.81,
         "diff_lots": 0.0,
         "market_value_bn": 0.55
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 6.87,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.0
       },
       {
         "etf_code": "00986A",
@@ -305487,6 +307301,13 @@
         "lots": 8.6,
         "diff_lots": 0.0,
         "market_value_bn": 0.36
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 16.27,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.67
       },
       {
         "etf_code": "00986A",
@@ -305759,6 +307580,13 @@
         "market_value_bn": 0.84
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.36,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.32
+      },
+      {
         "etf_code": "00986A",
         "etf_name": "主動台新龍頭成長",
         "lots": 0.8,
@@ -305878,6 +307706,13 @@
         "lots": 3.88,
         "diff_lots": 0.0,
         "market_value_bn": 0.88
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 2.66,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.57
       },
       {
         "etf_code": "00986A",
@@ -306034,6 +307869,13 @@
         "lots": 4.29,
         "diff_lots": 0.0,
         "market_value_bn": 0.6
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.97,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.27
       },
       {
         "etf_code": "00986A",
@@ -306357,6 +308199,13 @@
         "market_value_bn": 0.0
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 4.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.47
+      },
+      {
         "etf_code": "00986A",
         "etf_name": "主動台新龍頭成長",
         "lots": 1.8,
@@ -306557,6 +308406,13 @@
         "market_value_bn": 0.54
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 5.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.49
+      },
+      {
         "etf_code": "00986A",
         "etf_name": "主動台新龍頭成長",
         "lots": 3.0,
@@ -306648,6 +308504,13 @@
         "lots": 3.07,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 5.11,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.45
       },
       {
         "etf_code": "009810",
@@ -306915,6 +308778,13 @@
         "market_value_bn": 0.01
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 2.78,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.17
+      },
+      {
         "etf_code": "00986A",
         "etf_name": "主動台新龍頭成長",
         "lots": 2.0,
@@ -307043,6 +308913,13 @@
         "market_value_bn": 0.61
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.98,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      },
+      {
         "etf_code": "00886",
         "etf_name": "永豐美國科技",
         "lots": 0.88,
@@ -307148,6 +309025,13 @@
         "lots": 3.39,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 6.35,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
       },
       {
         "etf_code": "009810",
@@ -307401,6 +309285,13 @@
         "market_value_bn": 0.07
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
+      },
+      {
         "etf_code": "009810",
         "etf_name": "玉山全球藍籌100",
         "lots": 0.24,
@@ -307492,6 +309383,13 @@
         "lots": 0.65,
         "diff_lots": 0.0,
         "market_value_bn": 0.07
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.96,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.09
       },
       {
         "etf_code": "009811",
@@ -307599,6 +309497,13 @@
         "lots": 1.51,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.24,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
       },
       {
         "etf_code": "00986A",
@@ -307759,6 +309664,13 @@
         "market_value_bn": 0.06
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.51,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.09
+      },
+      {
         "etf_code": "009811",
         "etf_name": "統一美國50",
         "lots": 2.67,
@@ -307852,6 +309764,13 @@
         "lots": 8.25,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.07
       }
     ],
     "KLAC US": [
@@ -307938,6 +309857,13 @@
         "lots": 4.19,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.58,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.07
       },
       {
         "etf_code": "009811",
@@ -308093,6 +310019,13 @@
         "market_value_bn": 0.04
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.58,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      },
+      {
         "etf_code": "00886",
         "etf_name": "永豐美國科技",
         "lots": 0.33,
@@ -308156,6 +310089,13 @@
         "lots": 0.8,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.27,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
       },
       {
         "etf_code": "009810",
@@ -308286,6 +310226,13 @@
         "lots": 40.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.18
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.37,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       }
     ],
     "VRTX US": [
@@ -308430,6 +310377,13 @@
         "lots": 0.65,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.06,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       }
     ],
     "FTNT US": [
@@ -308502,6 +310456,13 @@
         "lots": 1.98,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.89,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       },
       {
         "etf_code": "00886",
@@ -308583,6 +310544,13 @@
         "lots": 0.52,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.11,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       }
     ],
     "SBUX US": [
@@ -308743,6 +310711,13 @@
         "lots": 0.18,
         "diff_lots": 0.0,
         "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.27,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
       }
     ],
     "WDC US": [
@@ -308801,6 +310776,13 @@
         "lots": 0.29,
         "diff_lots": 0.0,
         "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
       },
       {
         "etf_code": "00886",
@@ -308975,6 +310957,13 @@
         "lots": 0.95,
         "diff_lots": 0.0,
         "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 1.41,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
       },
       {
         "etf_code": "00886",
@@ -309274,6 +311263,13 @@
         "lots": 0.14,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.23,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       }
     ],
     "ADBE US": [
@@ -309332,6 +311328,13 @@
         "lots": 5.22,
         "diff_lots": 0.0,
         "market_value_bn": 0.36
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.48,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       },
       {
         "etf_code": "00886",
@@ -309411,6 +311414,13 @@
         "lots": 0.2,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       }
     ],
     "MDLZ US": [
@@ -309610,6 +311620,13 @@
         "market_value_bn": 0.02
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.33,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
         "etf_code": "00886",
         "etf_name": "永豐美國科技",
         "lots": 0.12,
@@ -309805,6 +311822,13 @@
         "lots": 0.31,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.49,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       }
     ],
     "ARM US": [
@@ -309842,6 +311866,13 @@
         "lots": 0.07,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.53,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       }
     ],
     "MPWR US": [
@@ -309886,6 +311917,13 @@
         "lots": 0.04,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.06,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       },
       {
         "etf_code": "00411A",
@@ -309988,6 +312026,13 @@
         "lots": 0.21,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.3,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
       }
     ],
     "PDD US": [
@@ -310004,6 +312049,13 @@
         "lots": 3.69,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.81,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
       }
     ],
     "ROST US": [
@@ -310217,6 +312269,13 @@
         "lots": 0.43,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
       }
     ],
     "LITE US": [
@@ -310395,6 +312454,13 @@
         "market_value_bn": 0.01
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.25,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      },
+      {
         "etf_code": "00886",
         "etf_name": "永豐美國科技",
         "lots": 0.14,
@@ -310555,6 +312621,13 @@
         "lots": 0.08,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.12,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
       }
     ],
     "BKR US": [
@@ -310756,6 +312829,13 @@
         "lots": 2.08,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
       }
     ],
     "PAYX US": [
@@ -310888,6 +312968,13 @@
         "lots": 0.07,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.19,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
       }
     ],
     "ODFL US": [
@@ -310992,6 +313079,13 @@
         "lots": 0.12,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.21,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
       }
     ],
     "MCHP US": [
@@ -311038,6 +313132,13 @@
         "market_value_bn": 0.01
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.66,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
         "etf_code": "00886",
         "etf_name": "永豐美國科技",
         "lots": 0.36,
@@ -311078,6 +313179,13 @@
         "etf_code": "009814",
         "etf_name": "富邦標普500",
         "lots": 0.16,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.24,
         "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
@@ -311246,6 +313354,13 @@
         "market_value_bn": 0.0
       },
       {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.44,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
         "etf_code": "00886",
         "etf_name": "永豐美國科技",
         "lots": 0.17,
@@ -311281,6 +313396,13 @@
         "lots": 1.44,
         "diff_lots": 0.0,
         "market_value_bn": 0.04
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.29,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
       }
     ],
     "CRWV US": [
@@ -311311,6 +313433,13 @@
         "lots": 2.26,
         "diff_lots": 0.0,
         "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009818",
+        "etf_name": "華南永昌NASDAQxT",
+        "lots": 0.55,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
       }
     ],
     "US03522AAJ97": [
@@ -351388,6 +353517,13 @@
         "market_value_bn": 0.35
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 39.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      },
+      {
         "etf_code": "006204",
         "etf_name": "永豐臺灣加權",
         "lots": 5.38,
@@ -351465,6 +353601,13 @@
         "lots": 1122.88,
         "diff_lots": 0.0,
         "market_value_bn": 0.36
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 66.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
       },
       {
         "etf_code": "006204",
@@ -362555,6 +364698,13 @@
         "market_value_bn": 0.09
       },
       {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 1.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
         "etf_code": "006204",
         "etf_name": "永豐臺灣加權",
         "lots": 0.16,
@@ -362627,6 +364777,13 @@
         "lots": 1209.0,
         "diff_lots": 0.0,
         "market_value_bn": 0.28
+      },
+      {
+        "etf_code": "009808",
+        "etf_name": "華南永昌優選50",
+        "lots": 158.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
       },
       {
         "etf_code": "006204",
@@ -445740,6 +447897,290 @@
         "market_value_bn": 0.0
       }
     ],
+    "MA UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 1.96,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.43
+      },
+      {
+        "etf_code": "009806",
+        "etf_name": "台新標普500",
+        "lots": 0.07,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      }
+    ],
+    "V UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 3.03,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.43
+      },
+      {
+        "etf_code": "009806",
+        "etf_name": "台新標普500",
+        "lots": 0.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      }
+    ],
+    "HOOD UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 18.21,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.42
+      }
+    ],
+    "MELI UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 0.89,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.41
+      }
+    ],
+    "PYPL UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 21.76,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.39
+      }
+    ],
+    "HUT CT": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 11.02,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      }
+    ],
+    "NU UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 52.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.21
+      }
+    ],
+    "RIOT UR": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 34.53,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.2
+      }
+    ],
+    "COIN UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 5.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "SYF UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 8.98,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "XYZ UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 7.97,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.19
+      }
+    ],
+    "CRCL UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 11.81,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.18
+      }
+    ],
+    "FISV UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 10.41,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.17
+      }
+    ],
+    "WULF UR": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 45.18,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "CORZ UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 35.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.13
+      }
+    ],
+    "064400 KP": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 5.13,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      }
+    ],
+    "APLD UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 30.53,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      }
+    ],
+    "FIGR UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 15.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.12
+      }
+    ],
+    "CIFR UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 45.68,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.11
+      }
+    ],
+    "GPGI UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 20.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
+      }
+    ],
+    "CUBI UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 3.52,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.08
+      }
+    ],
+    "GLXY UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 21.13,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.07
+      }
+    ],
+    "MARA UR": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 43.16,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.07
+      }
+    ],
+    "MQ UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 10.43,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.06
+      }
+    ],
+    "CLSK UR": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 28.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
+      }
+    ],
+    "ETOR UW": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 6.86,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      }
+    ],
+    "377300 KP": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 3.17,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      }
+    ],
+    "BLSH UN": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 4.11,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      }
+    ],
+    "8698 JT": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 19.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      }
+    ],
+    "BTDR UR": [
+      {
+        "etf_code": "009822",
+        "etf_name": "華南永昌未來金融",
+        "lots": 20.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      }
+    ],
     "US88033GDQ01": [
       {
         "etf_code": "00741B",
@@ -457413,24 +459854,6 @@
         "etf_code": "009806",
         "etf_name": "台新標普500",
         "lots": 0.22,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      }
-    ],
-    "MA UN": [
-      {
-        "etf_code": "009806",
-        "etf_name": "台新標普500",
-        "lots": 0.07,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      }
-    ],
-    "V UN": [
-      {
-        "etf_code": "009806",
-        "etf_name": "台新標普500",
-        "lots": 0.14,
         "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
