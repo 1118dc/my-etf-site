@@ -32,6 +32,10 @@ import allianz
 import hnfunds
 import abfunds
 import jpmorgan
+import blackrock
+import usitc
+import jkoam
+import schroders
 
 PROVIDERS = [
     ezmoney,
@@ -54,9 +58,13 @@ PROVIDERS = [
     hnfunds,
     abfunds,
     jpmorgan,
+    blackrock,
+    usitc,
+    jkoam,
+    schroders,
 ]
 
-#PROVIDERS = [jpmorgan,]
+#PROVIDERS = [schroders,]
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
