@@ -111,7 +111,7 @@ def _fetch_one_etf(
     if not holdings:
         return None
 
-    category = "active" if ("主動" in etf_name or etf_code.endswith("A")) else "passive"
+    category = "active" if ("主動" in etf_name or etf_code.endswith(("A", "D"))) else "passive"
     return {
         "etf_code": etf_code,
         "etf_name": etf_name,
@@ -125,7 +125,7 @@ def _fetch_one_etf(
 
 def fetch_all_etfs() -> list[dict[str, Any]]:
     session = requests.Session()
-    resp = session.post(LIST_URL, json={}, headers=HEADERS, timeout=20)
+    resp = session.post(LIST_URL, json={"PageIndex": 1, "PageSize": 100}, headers=HEADERS, timeout=20)
     resp.raise_for_status()
     entries = resp.json().get("Entries") or []
     print(f"[{ISSUER_NAME}] 自動掃描到 {len(entries)} 檔 ETF")

@@ -64,26 +64,34 @@ def _is_cash_row(code: str, name: str, sector: str) -> bool:
     return False
 
 
-def _discover_product_urls(session: requests.Session) -> list[tuple[str, str]]:
-    """從 /tw/ishares 抓出所有帶 slug 的產品頁 (product_id, full_url)。"""
-    resp = session.get(HUB_URL, timeout=30)
-    resp.raise_for_status()
+PRODUCTS_LIST_URL = f"{BASE_URL}/tw/products/products-list"
 
-    matches = re.findall(
-        r'(?:https?://www\.blackrock\.com)?(/tw/products/(\d+)/([^"\'\s<>?#]+))',
-        resp.text,
-    )
+
+def _discover_product_urls(session: requests.Session) -> list[tuple[str, str]]:
+    """從 /tw/ishares 與 /tw/products/products-list 自動抓出全部台灣 ETF 產品頁。"""
     by_id: dict[str, str] = {}
-    for path, pid, slug in matches:
-        slug_clean = slug.strip("/")
-        if not slug_clean:
+
+    for list_url, require_etf_slug in ((HUB_URL, False), (PRODUCTS_LIST_URL, True)):
+        try:
+            resp = session.get(list_url, timeout=30)
+            resp.raise_for_status()
+        except Exception:
             continue
-        # 同一個 product_id 保留第一個帶 slug 的完整路徑
-        if pid not in by_id:
-            by_id[pid] = f"{BASE_URL}{path}"
+
+        matches = re.findall(
+            r'(?:https?://www\.blackrock\.com)?(/tw/products/(\d+)/([^"\'\s<>?#]+))',
+            resp.text,
+        )
+        for path, pid, slug in matches:
+            slug_clean = slug.strip("/")
+            if not slug_clean:
+                continue
+            if require_etf_slug and "etf" not in slug_clean.lower():
+                continue
+            if pid not in by_id:
+                by_id[pid] = f"{BASE_URL}{path}"
 
     return list(by_id.items())
-
 
 def _fetch_single_etf(
     session: requests.Session, pid: str, prod_url: str

@@ -21,7 +21,7 @@ def discover_etfs() -> list[dict[str, str]]:
 
 
 def fetch_single_etf(fund_no: str) -> dict[str, Any] | None:
-    """抓取單檔群益 ETF 的官方資料日、淨資產規模與股票／債券明細。"""
+    """抓取單檔群益 ETF 的官方資料日、淨資產規模與股票／債券／期貨明細。"""
     resp = requests.post(
         BUYBACK_URL,
         headers=HEADERS,
@@ -45,12 +45,12 @@ def fetch_single_etf(fund_no: str) -> dict[str, Any] | None:
         code = str(s.get("stocNo") or "").strip()
         shares = float(s.get("share") or 0.0)
         weight = float(s.get("weight") or s.get("weightRound") or 0.0)
-        if not code or shares <= 0:
+        if not code or (shares == 0 and weight == 0):
             continue
         holdings[code] = {
             "name": str(s.get("stocName") or code).strip(),
             "shares": shares,
-            "amount": nav * (weight / 100.0),  # 以官方淨資產 × 權重換算台幣市值
+            "amount": nav * (weight / 100.0),
             "weight": round(weight, 2),
         }
 
@@ -60,7 +60,7 @@ def fetch_single_etf(fund_no: str) -> dict[str, Any] | None:
             code = str(b.get("bondNo") or b.get("stocNo") or b.get("isin") or b.get("code") or "").strip()
             shares = float(b.get("share") or b.get("parValue") or b.get("amount") or 0.0)
             weight = float(b.get("weight") or b.get("weightRound") or 0.0)
-            if not code or (shares <= 0 and weight <= 0):
+            if not code or (shares == 0 and weight == 0):
                 continue
             holdings[code] = {
                 "name": str(b.get("bondName") or b.get("stocName") or b.get("name") or code).strip(),
@@ -68,6 +68,20 @@ def fetch_single_etf(fund_no: str) -> dict[str, Any] | None:
                 "amount": nav * (weight / 100.0),
                 "weight": round(weight, 2),
             }
+
+    # 3. 讀取期貨明細（futures，如 00685L 正2 / 00686R 反1）
+    for f in payload.get("futures") or []:
+        code = str(f.get("txEname") or f.get("txDesc") or "").strip()
+        lot = float(f.get("lot") or f.get("lotRound") or 0.0)
+        weight = float(f.get("weight") or f.get("weightRound") or 0.0)
+        if not code or (lot == 0 and weight == 0):
+            continue
+        holdings[code] = {
+            "name": str(f.get("txDesc") or code).strip(),
+            "shares": lot,
+            "amount": nav * (weight / 100.0),
+            "weight": round(weight, 2),
+        }
 
     if not holdings:
         return None

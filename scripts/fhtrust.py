@@ -21,8 +21,8 @@ XLSX_NS = {"s": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
 def parse_float(value: Any, default: float = 0.0) -> float:
     if value is None:
         return default
-    text = str(value).replace(",", "").replace("%", "").strip()
-    if not text or text in {"--", "---", "N/A", "-"}:
+    text = re.sub(r"[^0-9.\-]", "", str(value))
+    if not text or text in {"-", "."}:
         return default
     try:
         return float(text)
@@ -92,7 +92,7 @@ def discover_etfs(session: requests.Session) -> list[dict[str, str]]:
 
 
 def fetch_single_etf(session: requests.Session, fund_id: str) -> dict[str, Any] | None:
-    """從復華 ETF 內頁取得最新 Excel 下載連結並解析完整持股。"""
+    """從復華 ETF 內頁取得最新 Excel 下載連結並解析完整持股（支援股票／債券／期貨）。"""
     r_page = session.get(DETAIL_URL_TMPL.format(fund_id=fund_id), timeout=20)
     r_page.raise_for_status()
 
@@ -115,6 +115,7 @@ def fetch_single_etf(session: requests.Session, fund_id: str) -> dict[str, Any] 
     bond_holdings: dict[str, dict[str, Any]] = {}
     future_holdings: dict[str, dict[str, Any]] = {}
     mode: str | None = None
+    col_map: dict[str, int] = {}
 
     for i, row in enumerate(rows):
         first = row[0].strip() if row else ""
@@ -133,31 +134,47 @@ def fetch_single_etf(session: requests.Session, fund_id: str) -> dict[str, Any] 
                 nav = parse_float(rows[i + 1][0])
             continue
 
-        # 偵測表格表頭（股票 / 債券 / 期貨）
-        if "代號" in first and "權重" in joined:
-            if "期貨" in first:
+        # 動態偵測表頭（同時支援「代號」與「證券代碼」，以及 5 欄股票 / 7 欄債券）
+        if ("代號" in first or "代碼" in first) and ("權重" in joined or "比例" in joined):
+            if "期貨" in first or "期貨" in joined:
                 mode = "future"
-            elif "債券" in first:
+            elif "債券" in joined or "面額" in joined:
                 mode = "bond"
             else:
                 mode = "stock"
+
+            def _find_idx(kws: tuple[str, ...], fallback: int) -> int:
+                for idx, cell in enumerate(row):
+                    if any(k in cell for k in kws):
+                        return idx
+                return fallback
+
+            col_map = {
+                "code": 0,
+                "name": _find_idx(("名稱",), 1),
+                "qty": _find_idx(("股數", "口數", "面額", "張數", "數量"), 2),
+                "amt": _find_idx(("市值", "金額"), 3),
+                "wt": _find_idx(("權重", "比例", "比重"), len(row) - 1),
+            }
             continue
 
-        # 遇到其他段落標題就停止該區塊
-        if len(row) < 5 or any(k in first for k in ("合計", "小計", "項目", "其他", "現金", "保證金")):
-            if any(k in first for k in ("項目", "其他", "現金", "保證金")):
-                mode = None
+        if any(k in first for k in ("項目", "其他", "現金", "保證金")):
+            mode = None
             continue
 
-        if mode is None:
+        if mode is None or any(k in first for k in ("合計", "小計", "總計")):
             continue
 
-        code = first
-        name = row[1].strip() or code
-        shares = parse_float(row[2])
-        amount = parse_float(row[3])
-        weight = parse_float(row[4])
-        if not code or (shares == 0 and weight <= 0):
+        need_len = max(col_map.values()) + 1
+        if len(row) < need_len:
+            continue
+
+        code = row[col_map["code"]].strip()
+        name = row[col_map["name"]].strip() or code
+        shares = parse_float(row[col_map["qty"]])
+        amount = parse_float(row[col_map["amt"]])
+        weight = parse_float(row[col_map["wt"]])
+        if not code or (shares == 0 and weight == 0):
             continue
 
         target = (
@@ -169,7 +186,7 @@ def fetch_single_etf(session: requests.Session, fund_id: str) -> dict[str, Any] 
             "name": name,
             "shares": shares,
             "amount": amount,
-            "weight": round(weight, 2),
+            "weight": round(weight, 4),
         }
 
     holdings = stock_holdings or bond_holdings or future_holdings
