@@ -50,7 +50,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
     .header h1 {
       margin: 0;
@@ -76,6 +76,46 @@
       color: var(--primary);
       font-size: 0.92rem;
     }
+    .date-picker-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      padding: 3px 12px;
+    }
+    .date-picker-wrap label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .date-picker-wrap select {
+      border: none;
+      background: transparent;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--primary);
+      outline: none;
+      cursor: pointer;
+    }
+
+    /* History Mode Banner */
+    #historyBanner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px 18px;
+      margin-bottom: 16px;
+      border-radius: 12px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: #92400e;
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
 
     /* Panel */
     .panel {
@@ -87,31 +127,11 @@
       margin-bottom: 18px;
     }
 
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 10px;
-    }
-    .section-title {
-      font-size: 1.15rem;
-      font-weight: 800;
-      margin: 0;
-    }
-    .section-sub {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin: 0 0 12px;
-    }
+    .section-title { font-size: 1.15rem; font-weight: 800; margin: 0; }
+    .section-sub { font-size: 0.92rem; color: var(--muted); margin: 0 0 12px; }
 
     /* Reverse Lookup */
-    .search-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
+    .search-row { display: flex; flex-wrap: wrap; gap: 10px; }
     .search-row input {
       flex: 1;
       min-width: 240px;
@@ -135,6 +155,7 @@
       cursor: pointer;
       transition: all 0.15s;
     }
+    .btn-sm { padding: 6px 14px; font-size: 0.9rem; }
     .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: #1d4ed8; }
     .btn-ghost { background: #fff; color: var(--muted); border-color: #cbd5e1; }
@@ -206,12 +227,7 @@
       border-bottom: 1px solid var(--sell-border);
     }
     .rev-pane-body { max-height: 400px; overflow-y: auto; }
-    .rev-etf-link {
-      color: var(--text);
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-    }
+    .rev-etf-link { color: var(--text); font-weight: 700; text-decoration: none; cursor: pointer; }
     .rev-etf-link:hover { color: var(--primary); text-decoration: underline; }
     .rev-sub-meta { font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
 
@@ -229,7 +245,7 @@
     .tag-reduce { background: #dcfce7; color: #15803d; }
     .tag-exit { background: #e2e8f0; color: #334155; }
 
-    /* NAV & Premium/Discount Strip Inside Card */
+    /* NAV & Premium/Discount Strip */
     .nav-strip {
       display: flex;
       flex-wrap: wrap;
@@ -242,12 +258,7 @@
       border-radius: 10px;
       font-size: 0.94rem;
     }
-    .nav-nums {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      color: var(--text);
-    }
+    .nav-nums { display: flex; flex-wrap: wrap; gap: 12px; color: var(--text); }
     .nav-nums span { color: var(--muted); }
     .nav-nums strong { color: var(--text); }
     .pd-badge {
@@ -265,19 +276,8 @@
     .pd-disc { background: var(--sell-bg); color: var(--sell); border: 1px solid var(--sell-border); }
 
     /* Filters */
-    .filter-row {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 12px;
-    }
-    .filter-label {
-      flex: 0 0 auto;
-      padding-top: 6px;
-      font-weight: 700;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+    .filter-row { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
+    .filter-label { flex: 0 0 auto; padding-top: 6px; font-weight: 700; color: var(--muted); font-size: 0.95rem; }
     .chip-group { display: flex; flex-wrap: wrap; gap: 8px; flex: 1; }
     .chip-btn {
       padding: 6px 14px;
@@ -302,12 +302,7 @@
       padding-top: 12px;
       border-top: 1px solid var(--border);
     }
-    .toolbar-left {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
+    .toolbar-left { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .toolbar input, .toolbar select {
       padding: 9px 14px;
       font-size: 0.96rem;
@@ -321,12 +316,7 @@
     .count-text { font-size: 0.96rem; color: var(--muted); font-weight: 600; }
 
     /* ETF Grid - 2 Columns Desktop */
-    .etf-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-
+    .etf-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
     .etf-card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -338,17 +328,9 @@
       gap: 11px;
       transition: box-shadow 0.15s, border-color 0.15s;
     }
-    .etf-card.highlight {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
-    }
+    .etf-card.highlight { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22); }
 
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
     .etf-title { font-size: 1.25rem; font-weight: 800; color: #0f172a; margin: 0; }
     .date-badge {
       flex: 0 0 auto;
@@ -399,11 +381,7 @@
     .s-badge.has-sell { background: var(--sell-bg); color: var(--sell); border-color: var(--sell-border); }
 
     /* Split Buy / Sell Columns Inside Each Card */
-    .split-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-    }
+    .split-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
     .split-box {
       border: 1px solid var(--border);
       border-radius: 10px;
@@ -420,27 +398,14 @@
       justify-content: space-between;
       align-items: center;
     }
-    .split-box.buy .split-head {
-      background: var(--buy-bg);
-      color: var(--buy);
-      border-bottom: 1px solid var(--buy-border);
-    }
-    .split-box.sell .split-head {
-      background: var(--sell-bg);
-      color: var(--sell);
-      border-bottom: 1px solid var(--sell-border);
-    }
+    .split-box.buy .split-head { background: var(--buy-bg); color: var(--buy); border-bottom: 1px solid var(--buy-border); }
+    .split-box.sell .split-head { background: var(--sell-bg); color: var(--sell); border-bottom: 1px solid var(--sell-border); }
     .split-body { max-height: 290px; overflow-y: auto; }
     .empty-pane { padding: 18px 12px; text-align: center; color: #94a3b8; font-size: 0.92rem; }
 
     /* Tables */
     table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
-    th, td {
-      padding: 8px 10px;
-      border-bottom: 1px solid #f1f5f9;
-      text-align: left;
-      vertical-align: middle;
-    }
+    th, td { padding: 8px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: middle; }
     th {
       background: #f8fafc;
       color: var(--muted);
@@ -450,23 +415,13 @@
       top: 0;
       z-index: 1;
     }
-    td.num, th.num {
-      text-align: right;
-      white-space: nowrap;
-      font-variant-numeric: tabular-nums;
-    }
+    td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
     .stock-code { font-size: 0.85rem; color: var(--muted); margin-left: 4px; }
 
     /* Collapsible */
     details { border-top: 1px solid var(--border); padding-top: 8px; }
     details.panel-details { border-top: none; padding-top: 0; }
-    summary {
-      cursor: pointer;
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 0.95rem;
-      user-select: none;
-    }
+    summary { cursor: pointer; color: var(--primary); font-weight: 700; font-size: 0.95rem; user-select: none; }
     .full-table-wrap {
       margin-top: 10px;
       max-height: 360px;
@@ -489,17 +444,27 @@
     <div class="header">
       <h1>台股全市場 ETF 持股與每日買賣超追蹤</h1>
       <div class="meta-bar">
-        <span>最新資料日：</span>
-        <span class="pill" id="latestDate">讀取中...</span>
+        <div class="date-picker-wrap">
+          <label for="dateSelect">資料日期：</label>
+          <select id="dateSelect">
+            <option value="latest">讀取中...</option>
+          </select>
+        </div>
         <span class="pill" id="totalCount">共 0 檔 ETF</span>
         <span id="updatedAt"></span>
       </div>
     </div>
 
+    <!-- 檢視歷史資料提示條 -->
+    <div id="historyBanner">
+      <span id="historyBannerText">目前正在檢視歷史資料</span>
+      <button class="btn btn-primary btn-sm" id="btnBackLatest">回到最新資料</button>
+    </div>
+
     <!-- 股票反查 ETF -->
     <div class="panel">
       <div class="section-title" style="margin-bottom:4px;">股票反查 ETF（輸入多檔看交集，顯示各 ETF 加減碼張數）</div>
-      <div class="section-sub">輸入 1 檔代號或名稱（如 2330、台積電、NVDA），或用空白隔開多檔查詢同時持有的 ETF。</div>
+      <div class="section-sub">輸入 1 檔代號或名稱（如 2330、台積電、NVDA），或用空白隔開多檔查詢同時持有的 ETF；切換上方日期可對照不同日籌碼變化。</div>
       <div class="search-row">
         <input id="stockQuery" type="text" placeholder="例如：2330 或 台積電 或 2330 2383" />
         <button class="btn btn-primary" id="btnSearchStock">查詢</button>
@@ -554,6 +519,9 @@
   </div>
 
   <script>
+    // 只顯示從 2026-12-16 起（全市場 371 檔＋淨值齊全）的歷史快照
+    const MIN_HISTORY_DATE = '2026-12-16';
+
     const TYPE_DEFS = [
       { key: 'all', label: '全部 ETF' },
       { key: 'active', label: '主動式' },
@@ -566,12 +534,14 @@
       { key: 'futures', label: '商品期貨' },
     ];
 
+    const dataCache = {};
     let allEtfs = [];
+    let currentSelectedDate = 'latest';
     let activeType = 'all';
     let activeIssuer = 'all';
     let quickKeyword = '';
     let sortMode = 'aum';
-    let navRegionScope = 'all'; // all | domestic | overseas
+    let navRegionScope = 'all';
 
     function esc(str) {
       return String(str ?? '')
@@ -584,10 +554,7 @@
     function fmtNum(n, digits = 2) {
       const v = Number(n || 0);
       if (!Number.isFinite(v)) return '0';
-      return v.toLocaleString('zh-TW', {
-        minimumFractionDigits: 0,
-        maximumFractionDigits: digits,
-      });
+      return v.toLocaleString('zh-TW', { minimumFractionDigits: 0, maximumFractionDigits: digits });
     }
 
     function fmtPrice(n) {
@@ -637,12 +604,8 @@
       if (s === '減碼' || s === 'reduce' || s === 'decrease' || s === 'sell' || s === 'down') return '減碼';
       if (s === '出清' || s === 'exit' || s === 'remove' || s === 'removed' || s === 'clear' || s === 'deleted') return '出清';
 
-      if (diffLots > 0.0001) {
-        return (lots > 0 && Math.abs(lots - diffLots) < 0.001) ? '新進' : '加碼';
-      }
-      if (diffLots < -0.0001) {
-        return (weight === 0 || lots <= 0) ? '出清' : '減碼';
-      }
+      if (diffLots > 0.0001) return (lots > 0 && Math.abs(lots - diffLots) < 0.001) ? '新進' : '加碼';
+      if (diffLots < -0.0001) return (weight === 0 || lots <= 0) ? '出清' : '減碼';
       return '維持';
     }
 
@@ -668,12 +631,8 @@
 
     function normalizeHoldings(etf) {
       const raw = etf.holdings || etf.constituents || [];
-      if (Array.isArray(raw)) {
-        return raw.map(h => normalizeOneHolding(h, h.code || h.stock_code || ''));
-      }
-      if (raw && typeof raw === 'object') {
-        return Object.entries(raw).map(([k, h]) => normalizeOneHolding(h, k));
-      }
+      if (Array.isArray(raw)) return raw.map(h => normalizeOneHolding(h, h.code || h.stock_code || ''));
+      if (raw && typeof raw === 'object') return Object.entries(raw).map(([k, h]) => normalizeOneHolding(h, k));
       return [];
     }
 
@@ -700,15 +659,11 @@
 
       let isDomestic = false;
       if (!isBond && !isFutures) {
-        if (etf.nav && etf.nav.market_region === '國內') {
-          isDomestic = true;
-        } else if (etf.nav && etf.nav.market_region && etf.nav.market_region !== '國內') {
-          isDomestic = false;
-        } else if (overseasRe.test(name) && !/台灣|臺灣|台股/.test(name)) {
-          isDomestic = false;
-        } else if (twRe.test(name)) {
-          isDomestic = true;
-        } else {
+        if (etf.nav && etf.nav.market_region === '國內') isDomestic = true;
+        else if (etf.nav && etf.nav.market_region && etf.nav.market_region !== '國內') isDomestic = false;
+        else if (overseasRe.test(name) && !/台灣|臺灣|台股/.test(name)) isDomestic = false;
+        else if (twRe.test(name)) isDomestic = true;
+        else {
           const hs = etf._holdings || [];
           const twCount = hs.filter(h => /^\d{4}$/.test(h.code)).length;
           isDomestic = hs.length > 0 && (twCount / hs.length) >= 0.5;
@@ -1022,14 +977,14 @@
                   <span>新進 / 加碼</span>
                   <span>${buys.length} 檔</span>
                 </div>
-                <div class="split-body">${renderSplitTable(buys, '今日無加碼標的')}</div>
+                <div class="split-body">${renderSplitTable(buys, '當日無加碼標的')}</div>
               </div>
               <div class="split-box sell">
                 <div class="split-head">
                   <span>減碼 / 出清</span>
                   <span>${sells.length} 檔</span>
                 </div>
-                <div class="split-body">${renderSplitTable(sells, '今日無減碼標的')}</div>
+                <div class="split-body">${renderSplitTable(sells, '當日無減碼標的')}</div>
               </div>
             </div>
 
@@ -1219,7 +1174,7 @@
               <span>新進 / 加碼的 ETF</span>
               <span>${buyList.length} 檔</span>
             </div>
-            <div class="rev-pane-body">${buildRevRows(buyList, '今日沒有 ETF 加碼此標的')}</div>
+            <div class="rev-pane-body">${buildRevRows(buyList, '當日沒有 ETF 加碼此標的')}</div>
           </div>
 
           <div class="rev-pane sell">
@@ -1227,7 +1182,7 @@
               <span>減碼 / 出清的 ETF</span>
               <span>${sellList.length} 檔</span>
             </div>
-            <div class="rev-pane-body">${buildRevRows(sellList, '今日沒有 ETF 減碼此標的')}</div>
+            <div class="rev-pane-body">${buildRevRows(sellList, '當日沒有 ETF 減碼此標的')}</div>
           </div>
         </div>
 
@@ -1268,42 +1223,96 @@
       }
     }
 
-    async function init() {
-      try {
-        const resp = await fetch(`./data/latest.json?t=${Date.now()}`);
-        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-        const data = await resp.json();
+    /* ========= 載入指定日期資料（最新或歷史快照） ========= */
+    function applyDataset(data, selectedKey) {
+      const rawEtfs = Array.isArray(data.etfs) ? data.etfs : Object.values(data.etfs || {});
+      allEtfs = rawEtfs.map(e => {
+        const hs = normalizeHoldings(e);
+        const netBn = e.summary?.net_trade_bn ?? e.net_trade_bn ?? e.net_buy_bn ??
+          hs.reduce((s, h) => s + h.estTradeBn, 0);
+        const item = {
+          ...e,
+          _holdings: hs,
+          _netTradeBn: Number(netBn || 0),
+        };
+        item._tags = classifyEtf(item);
+        return item;
+      });
 
-        const rawEtfs = Array.isArray(data.etfs) ? data.etfs : Object.values(data.etfs || {});
-        allEtfs = rawEtfs.map(e => {
-          const hs = normalizeHoldings(e);
-          const netBn = e.summary?.net_trade_bn ?? e.net_trade_bn ?? e.net_buy_bn ??
-            hs.reduce((s, h) => s + h.estTradeBn, 0);
-          const item = {
-            ...e,
-            _holdings: hs,
-            _netTradeBn: Number(netBn || 0),
-          };
-          item._tags = classifyEtf(item);
-          return item;
-        });
+      document.getElementById('totalCount').textContent = `共 ${allEtfs.length} 檔 ETF`;
+      document.getElementById('updatedAt').textContent = data.updated_at ? `（更新於 ${data.updated_at}）` : '';
 
-        const latestDate = data.trade_date || data.latest_date || data.data_date ||
-          (allEtfs.map(e => e.data_date).filter(Boolean).sort().pop() || '-');
-        document.getElementById('latestDate').textContent = latestDate;
-        document.getElementById('totalCount').textContent = `共 ${allEtfs.length} 檔 ETF`;
-        if (data.updated_at) {
-          document.getElementById('updatedAt').textContent = `（更新於 ${data.updated_at}）`;
-        }
+      const banner = document.getElementById('historyBanner');
+      if (selectedKey === 'latest') {
+        banner.style.display = 'none';
+      } else {
+        banner.style.display = 'flex';
+        document.getElementById('historyBannerText').textContent =
+          `目前正在檢視歷史快照：${selectedKey}（共 ${allEtfs.length} 檔 ETF）`;
+      }
 
-        renderNavRanking();
-        renderFilters();
-        renderGrid();
-      } catch (err) {
-        document.getElementById('etfGrid').innerHTML =
-          `<div class="panel">資料載入失敗：${esc(err.message)}</div>`;
+      renderNavRanking();
+      renderFilters();
+      renderGrid();
+
+      // 若反查框已有輸入內容，切換日期時自動重新計算該日籌碼
+      if (document.getElementById('stockQuery').value.trim()) {
+        runReverseSearch();
       }
     }
+
+    async function loadDate(dateKey) {
+      currentSelectedDate = dateKey;
+      const grid = document.getElementById('etfGrid');
+
+      if (dataCache[dateKey]) {
+        applyDataset(dataCache[dateKey], dateKey);
+        return;
+      }
+
+      grid.innerHTML = `<div class="panel">正在載入 ${dateKey === 'latest' ? '最新' : esc(dateKey)} 資料...</div>`;
+      const url = dateKey === 'latest'
+        ? `./data/latest.json?t=${Date.now()}`
+        : `./data/history/${encodeURIComponent(dateKey)}.json?t=${Date.now()}`;
+
+      try {
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        dataCache[dateKey] = data;
+
+        if (dateKey === 'latest') {
+          populateDateDropdown(data);
+        }
+        applyDataset(data, dateKey);
+      } catch (err) {
+        grid.innerHTML = `<div class="panel">資料載入失敗（${esc(dateKey)}）：${esc(err.message)}</div>`;
+      }
+    }
+
+    function populateDateDropdown(latestData) {
+      const sel = document.getElementById('dateSelect');
+      const latestTradeDate = latestData.trade_date || latestData.latest_date || latestData.data_date || '-';
+      const validDates = (latestData.available_dates || [])
+        .filter(d => typeof d === 'string' && d >= MIN_HISTORY_DATE)
+        .sort()
+        .reverse();
+
+      const options = [
+        `<option value="latest">最新資料 (${esc(latestTradeDate)})</option>`,
+        ...validDates.map(d => `<option value="${esc(d)}">${esc(d)}</option>`),
+      ];
+      sel.innerHTML = options.join('');
+      sel.value = 'latest';
+    }
+
+    document.getElementById('dateSelect').addEventListener('change', e => {
+      loadDate(e.target.value);
+    });
+    document.getElementById('btnBackLatest').addEventListener('click', () => {
+      document.getElementById('dateSelect').value = 'latest';
+      loadDate('latest');
+    });
 
     document.getElementById('btnSearchStock').addEventListener('click', runReverseSearch);
     document.getElementById('stockQuery').addEventListener('keydown', e => {
@@ -1323,7 +1332,7 @@
       renderGrid();
     });
 
-    init();
+    loadDate('latest');
   </script>
 </body>
 </html>
