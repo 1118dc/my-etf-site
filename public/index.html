@@ -16,6 +16,9 @@
       --buy: #dc2626;
       --buy-bg: #fef2f2;
       --buy-border: #fecaca;
+      --warn: #d97706;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
       --sell: #16a34a;
       --sell-bg: #f0fdf4;
       --sell-border: #bbf7d0;
@@ -84,17 +87,26 @@
       margin-bottom: 18px;
     }
 
-    /* Reverse Lookup */
-    .reverse-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      margin: 0 0 4px;
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
     }
-    .reverse-sub {
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 0;
+    }
+    .section-sub {
       font-size: 0.92rem;
       color: var(--muted);
       margin: 0 0 12px;
     }
+
+    /* Reverse Lookup */
     .search-row {
       display: flex;
       flex-wrap: wrap;
@@ -123,23 +135,13 @@
       cursor: pointer;
       transition: all 0.15s;
     }
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
+    .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: #1d4ed8; }
-    .btn-ghost {
-      background: #fff;
-      color: var(--muted);
-      border-color: #cbd5e1;
-    }
+    .btn-ghost { background: #fff; color: var(--muted); border-color: #cbd5e1; }
     .btn-ghost:hover { background: #f8fafc; color: var(--text); }
 
-    /* Reverse Result Box */
-    #reverseResult {
-      margin-top: 16px;
-      display: none;
-    }
+    /* Reverse Result & Premium/Discount Split */
+    #reverseResult { margin-top: 16px; display: none; }
     .rev-summary {
       display: flex;
       flex-wrap: wrap;
@@ -152,10 +154,7 @@
       border-radius: 12px;
       margin-bottom: 14px;
     }
-    .rev-summary-title {
-      font-size: 1.15rem;
-      font-weight: 800;
-    }
+    .rev-summary-title { font-size: 1.15rem; font-weight: 800; }
     .rev-summary-stats {
       display: flex;
       flex-wrap: wrap;
@@ -206,25 +205,16 @@
       color: var(--sell);
       border-bottom: 1px solid var(--sell-border);
     }
-    .rev-pane-body {
-      max-height: 420px;
-      overflow-y: auto;
-    }
+    .rev-pane-body { max-height: 400px; overflow-y: auto; }
     .rev-etf-link {
       color: var(--text);
       font-weight: 700;
       text-decoration: none;
       cursor: pointer;
     }
-    .rev-etf-link:hover {
-      color: var(--primary);
-      text-decoration: underline;
-    }
-    .rev-sub-meta {
-      font-size: 0.84rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
+    .rev-etf-link:hover { color: var(--primary); text-decoration: underline; }
+    .rev-sub-meta { font-size: 0.84rem; color: var(--muted); margin-top: 2px; }
+
     .tag-mini {
       display: inline-block;
       font-size: 0.78rem;
@@ -238,6 +228,41 @@
     .tag-add { background: #ffedd5; color: #c2410c; }
     .tag-reduce { background: #dcfce7; color: #15803d; }
     .tag-exit { background: #e2e8f0; color: #334155; }
+
+    /* NAV & Premium/Discount Strip Inside Card */
+    .nav-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 13px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.94rem;
+    }
+    .nav-nums {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: var(--text);
+    }
+    .nav-nums span { color: var(--muted); }
+    .nav-nums strong { color: var(--text); }
+    .pd-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      white-space: nowrap;
+    }
+    .pd-alert { background: var(--buy); color: #fff; }
+    .pd-warn { background: var(--warn-bg); color: var(--warn); border: 1px solid var(--warn-border); }
+    .pd-normal { background: #f1f5f9; color: #475569; }
+    .pd-disc { background: var(--sell-bg); color: var(--sell); border: 1px solid var(--sell-border); }
 
     /* Filters */
     .filter-row {
@@ -253,12 +278,7 @@
       color: var(--muted);
       font-size: 0.95rem;
     }
-    .chip-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      flex: 1;
-    }
+    .chip-group { display: flex; flex-wrap: wrap; gap: 8px; flex: 1; }
     .chip-btn {
       padding: 6px 14px;
       border-radius: 999px;
@@ -271,11 +291,7 @@
       transition: all 0.15s;
     }
     .chip-btn:hover { border-color: var(--primary); color: var(--primary); }
-    .chip-btn.active {
-      background: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
-    }
+    .chip-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
 
     .toolbar {
       display: flex;
@@ -286,21 +302,23 @@
       padding-top: 12px;
       border-top: 1px solid var(--border);
     }
-    .toolbar input {
-      width: 340px;
-      max-width: 100%;
+    .toolbar-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .toolbar input, .toolbar select {
       padding: 9px 14px;
       font-size: 0.96rem;
       border: 1px solid #cbd5e1;
       border-radius: 10px;
+      background: #fff;
       outline: none;
     }
-    .toolbar input:focus { border-color: var(--primary); }
-    .count-text {
-      font-size: 0.96rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
+    .toolbar input { width: 320px; max-width: 100%; }
+    .toolbar input:focus, .toolbar select:focus { border-color: var(--primary); }
+    .count-text { font-size: 0.96rem; color: var(--muted); font-weight: 600; }
 
     /* ETF Grid - 2 Columns Desktop */
     .etf-grid {
@@ -317,12 +335,12 @@
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
       transition: box-shadow 0.15s, border-color 0.15s;
     }
     .etf-card.highlight {
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
     }
 
     .card-top {
@@ -331,12 +349,7 @@
       align-items: flex-start;
       gap: 10px;
     }
-    .etf-title {
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: #0f172a;
-      margin: 0;
-    }
+    .etf-title { font-size: 1.25rem; font-weight: 800; color: #0f172a; margin: 0; }
     .date-badge {
       flex: 0 0 auto;
       padding: 3px 10px;
@@ -347,17 +360,8 @@
       font-weight: 700;
     }
 
-    .type-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-    .type-chip {
-      font-size: 0.82rem;
-      font-weight: 700;
-      padding: 2px 9px;
-      border-radius: 6px;
-    }
+    .type-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .type-chip { font-size: 0.82rem; font-weight: 700; padding: 2px 9px; border-radius: 6px; }
     .tc-active { background: #fef3c7; color: #b45309; }
     .tc-passive { background: #f1f5f9; color: #475569; }
     .tc-tw { background: #dbeafe; color: #1d4ed8; }
@@ -376,20 +380,12 @@
       font-size: 0.96rem;
       color: var(--muted);
     }
-    .net-line {
-      font-size: 1.05rem;
-      font-weight: 800;
-      color: var(--text);
-    }
+    .net-line { font-size: 1.05rem; font-weight: 800; color: var(--text); }
     .val-buy { color: var(--buy); font-weight: 700; }
     .val-sell { color: var(--sell); font-weight: 700; }
     .val-zero { color: #94a3b8; }
 
-    .summary-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .summary-badges { display: flex; flex-wrap: wrap; gap: 8px; }
     .s-badge {
       font-size: 0.88rem;
       font-weight: 700;
@@ -434,23 +430,11 @@
       color: var(--sell);
       border-bottom: 1px solid var(--sell-border);
     }
-    .split-body {
-      max-height: 290px;
-      overflow-y: auto;
-    }
-    .empty-pane {
-      padding: 18px 12px;
-      text-align: center;
-      color: #94a3b8;
-      font-size: 0.92rem;
-    }
+    .split-body { max-height: 290px; overflow-y: auto; }
+    .empty-pane { padding: 18px 12px; text-align: center; color: #94a3b8; font-size: 0.92rem; }
 
     /* Tables */
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.95rem;
-    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
     th, td {
       padding: 8px 10px;
       border-bottom: 1px solid #f1f5f9;
@@ -471,17 +455,11 @@
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
     }
-    .stock-code {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-left: 4px;
-    }
+    .stock-code { font-size: 0.85rem; color: var(--muted); margin-left: 4px; }
 
-    /* Collapsible Full Holdings */
-    details {
-      border-top: 1px solid var(--border);
-      padding-top: 8px;
-    }
+    /* Collapsible */
+    details { border-top: 1px solid var(--border); padding-top: 8px; }
+    details.panel-details { border-top: none; padding-top: 0; }
     summary {
       cursor: pointer;
       color: var(--primary);
@@ -497,16 +475,11 @@
       border-radius: 10px;
     }
 
-    /* Responsive */
     @media (max-width: 1024px) {
-      .etf-grid, .rev-split {
-        grid-template-columns: 1fr;
-      }
+      .etf-grid, .rev-split { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
-      .split-grid {
-        grid-template-columns: 1fr;
-      }
+      .split-grid { grid-template-columns: 1fr; }
       .container { width: 95%; }
     }
   </style>
@@ -525,14 +498,28 @@
 
     <!-- 股票反查 ETF -->
     <div class="panel">
-      <div class="reverse-title">股票反查 ETF（輸入多檔看交集，顯示各 ETF 加減碼張數）</div>
-      <div class="reverse-sub">輸入 1 檔代號或名稱（如 2330、台積電、NVDA），或用空白隔開多檔查詢同時持有的 ETF。</div>
+      <div class="section-title" style="margin-bottom:4px;">股票反查 ETF（輸入多檔看交集，顯示各 ETF 加減碼張數）</div>
+      <div class="section-sub">輸入 1 檔代號或名稱（如 2330、台積電、NVDA），或用空白隔開多檔查詢同時持有的 ETF。</div>
       <div class="search-row">
         <input id="stockQuery" type="text" placeholder="例如：2330 或 台積電 或 2330 2383" />
         <button class="btn btn-primary" id="btnSearchStock">查詢</button>
         <button class="btn btn-ghost" id="btnClearStock" style="display:none;">清除結果</button>
       </div>
       <div id="reverseResult"></div>
+    </div>
+
+    <!-- 全市場折溢價異常排行 -->
+    <div class="panel" id="navRankPanel" style="display:none;">
+      <details class="panel-details" open>
+        <summary style="font-size:1.08rem; color:var(--text);">
+          全市場 ETF 折溢價排行（點擊收合／展開）
+          <span id="navRankMeta" style="font-size:0.88rem; color:var(--muted); font-weight:500; margin-left:8px;"></span>
+        </summary>
+        <div style="margin-top:12px;">
+          <div class="chip-group" id="navRegionFilter" style="margin-bottom:12px;"></div>
+          <div class="rev-split" style="margin-bottom:0;" id="navRankGrid"></div>
+        </div>
+      </details>
     </div>
 
     <!-- 篩選列 -->
@@ -546,7 +533,16 @@
         <div class="chip-group" id="issuerFilters"></div>
       </div>
       <div class="toolbar">
-        <input id="etfQuickFilter" type="text" placeholder="快速篩選 ETF 代號或名稱（如 0050、高股息、美債）" />
+        <div class="toolbar-left">
+          <input id="etfQuickFilter" type="text" placeholder="快速篩選 ETF 代號或名稱（如 0050、高股息、美債）" />
+          <select id="sortSelect" aria-label="排序方式">
+            <option value="aum">排序：資產規模（大 → 小）</option>
+            <option value="prem_desc">排序：溢價幅度（高 → 低）</option>
+            <option value="disc_asc">排序：折價幅度（深 → 淺）</option>
+            <option value="buy_desc">排序：持股淨買超（大 → 小）</option>
+            <option value="sell_asc">排序：持股淨賣超（大 → 小）</option>
+          </select>
+        </div>
         <div class="count-text" id="showingCount">顯示 0 / 0 檔 ETF</div>
       </div>
     </div>
@@ -574,6 +570,8 @@
     let activeType = 'all';
     let activeIssuer = 'all';
     let quickKeyword = '';
+    let sortMode = 'aum';
+    let navRegionScope = 'all'; // all | domestic | overseas
 
     function esc(str) {
       return String(str ?? '')
@@ -590,6 +588,11 @@
         minimumFractionDigits: 0,
         maximumFractionDigits: digits,
       });
+    }
+
+    function fmtPrice(n) {
+      if (n === null || n === undefined || !Number.isFinite(Number(n))) return '-';
+      return Number(n).toFixed(2);
     }
 
     function fmtSignedLots(n) {
@@ -614,6 +617,19 @@
       return 'val-zero';
     }
 
+    function pdBadgeHtml(pct) {
+      if (pct === null || pct === undefined || !Number.isFinite(Number(pct))) {
+        return '<span class="pd-badge pd-normal">折溢價 -</span>';
+      }
+      const v = Number(pct);
+      const sign = v > 0 ? '+' : '';
+      const txt = `${sign}${v.toFixed(2)}%`;
+      if (v >= 3.0) return `<span class="pd-badge pd-alert">溢價 ${txt} ⚠</span>`;
+      if (v >= 1.0) return `<span class="pd-badge pd-warn">溢價 ${txt}</span>`;
+      if (v <= -1.0) return `<span class="pd-badge pd-disc">折價 ${txt}</span>`;
+      return `<span class="pd-badge pd-normal">${v >= 0 ? '溢價' : '折價'} ${txt}</span>`;
+    }
+
     function normalizeStatus(rawStatus, diffLots, lots, weight) {
       const s = String(rawStatus || '').trim().toLowerCase();
       if (s === '新進' || s === 'new') return '新進';
@@ -634,10 +650,10 @@
       const code = String(h.code || h.stock_code || fallbackCode || '').trim();
       const name = String(h.name || h.stock_name || code).trim();
       const weight = Number(h.weight ?? 0);
-      const shares = Number(h.shares ?? 0);
-      const lots = h.lots !== undefined && h.lots !== null
-        ? Number(h.lots)
-        : Math.round(shares / 1000);
+      const shares = Number(h.curr_shares ?? h.shares ?? 0);
+      const lots = h.curr_lots !== undefined && h.curr_lots !== null
+        ? Number(h.curr_lots)
+        : (h.lots !== undefined && h.lots !== null ? Number(h.lots) : Math.round(shares / 1000));
       const diffLots = h.diff_lots !== undefined && h.diff_lots !== null
         ? Number(h.diff_lots)
         : (h.change_lots !== undefined && h.change_lots !== null
@@ -646,31 +662,19 @@
                 ? Math.round(Number(h.diff_shares) / 1000)
                 : 0));
       const estTradeBn = Number(h.est_trade_bn ?? h.est_value_bn ?? h.trade_bn ?? 0);
-      const status = normalizeStatus(h.status || h.action, diffLots, lots, weight);
+      const status = normalizeStatus(h.action || h.status, diffLots, lots, weight);
       return { code, name, weight, shares, lots, diffLots, estTradeBn, status };
     }
 
     function normalizeHoldings(etf) {
       const raw = etf.holdings || etf.constituents || [];
-      let list = [];
       if (Array.isArray(raw)) {
-        list = raw.map(h => normalizeOneHolding(h, h.code || h.stock_code || ''));
-      } else if (raw && typeof raw === 'object') {
-        list = Object.entries(raw).map(([k, h]) => normalizeOneHolding(h, k));
+        return raw.map(h => normalizeOneHolding(h, h.code || h.stock_code || ''));
       }
-
-      const extraExited = etf.exited || etf.removed || [];
-      if (Array.isArray(extraExited) && extraExited.length) {
-        const seen = new Set(list.map(x => x.code));
-        for (const h of extraExited) {
-          const item = normalizeOneHolding({ ...h, status: h.status || '出清' }, h.code || h.stock_code || '');
-          if (item.code && !seen.has(item.code)) {
-            list.push(item);
-            seen.add(item.code);
-          }
-        }
+      if (raw && typeof raw === 'object') {
+        return Object.entries(raw).map(([k, h]) => normalizeOneHolding(h, k));
       }
-      return list;
+      return [];
     }
 
     function classifyEtf(etf) {
@@ -684,19 +688,23 @@
       const isLev = code.endsWith('L') || /正2|槓桿|2倍/.test(name);
       const isInv = code.endsWith('R') || /反1|反向/.test(name);
       const isFutures = code.endsWith('U') || /黃金|原油|布蘭特|期貨|白銀|黃豆|銅|美元指數/.test(name);
-      const isBond = code.endsWith('B') || code.endsWith('D') || /債|美債|公債|公司債|金融債|投等債|非投等|收益優化/.test(name);
+      const isBond = code.endsWith('B') || code.endsWith('D') || /債|美債|公債|公司債|金融債|投等債|非投等|收益優化|Bond/i.test(name);
 
       if (isLev) tags.add('leveraged');
       if (isInv) tags.add('inverse');
       if (isFutures) tags.add('futures');
       if (isBond) tags.add('bond');
 
-      const overseasRe = /美國|美股|標普|S&P|那斯達克|NASDAQ|費半|道瓊|日經|日本|東證|歐洲|印度|中國|陸股|滬深|恒生|香港|越南|全球|世界|海外|國際|太空|電動車|美債|美元|新興|科技巨頭|七巨頭|半導體龍頭/;
+      const overseasRe = /美國|美股|標普|S&P|那斯達克|NASDAQ|費半|道瓊|日經|日本|東證|歐洲|印度|中國|陸股|滬深|恒生|香港|越南|全球|世界|海外|國際|太空|電動車|美債|美元|新興|科技巨頭|七巨頭|半導體龍頭|USD|Corporate/i;
       const twRe = /台灣|臺灣|台股|加權|櫃買|中小|高股息|高息|藍籌|龍頭|ESG|半導體|科技高息|台灣50|臺灣50|台灣新星|升級50|台股增長|台灣收益/;
 
       let isDomestic = false;
       if (!isBond && !isFutures) {
-        if (overseasRe.test(name) && !/台灣|臺灣|台股/.test(name)) {
+        if (etf.nav && etf.nav.market_region === '國內') {
+          isDomestic = true;
+        } else if (etf.nav && etf.nav.market_region && etf.nav.market_region !== '國內') {
+          isDomestic = false;
+        } else if (overseasRe.test(name) && !/台灣|臺灣|台股/.test(name)) {
           isDomestic = false;
         } else if (twRe.test(name)) {
           isDomestic = true;
@@ -740,6 +748,103 @@
       return Math.abs(b.diffLots) - Math.abs(a.diffLots);
     }
 
+    /* ========= 全市場折溢價排行 ========= */
+    function renderNavRanking() {
+      const withNav = allEtfs.filter(e => e.nav && e.nav.premium_discount_pct !== null && e.nav.premium_discount_pct !== undefined);
+      const panel = document.getElementById('navRankPanel');
+      if (!withNav.length) {
+        panel.style.display = 'none';
+        return;
+      }
+      panel.style.display = 'block';
+
+      const sampleNav = withNav[0].nav;
+      document.getElementById('navRankMeta').textContent =
+        `證交所 MIS 報價時間：${sampleNav.nav_date || ''} ${sampleNav.nav_time || ''}`;
+
+      const scopes = [
+        { key: 'all', label: `全部市場 (${withNav.length})` },
+        { key: 'domestic', label: `國內標的 (${withNav.filter(e => e.nav.market_region === '國內').length})` },
+        { key: 'overseas', label: `海外標的（亞洲/歐美/全球）(${withNav.filter(e => e.nav.market_region && e.nav.market_region !== '國內').length})` },
+      ];
+
+      const filterEl = document.getElementById('navRegionFilter');
+      filterEl.innerHTML = scopes.map(s =>
+        `<button class="chip-btn ${navRegionScope === s.key ? 'active' : ''}" data-scope="${s.key}">${s.label}</button>`
+      ).join('');
+      filterEl.querySelectorAll('button').forEach(btn => {
+        btn.addEventListener('click', () => {
+          navRegionScope = btn.dataset.scope;
+          renderNavRanking();
+        });
+      });
+
+      const scoped = withNav.filter(e => {
+        if (navRegionScope === 'domestic') return e.nav.market_region === '國內';
+        if (navRegionScope === 'overseas') return e.nav.market_region && e.nav.market_region !== '國內';
+        return true;
+      });
+
+      const topPrem = [...scoped]
+        .filter(e => e.nav.premium_discount_pct > 0)
+        .sort((a, b) => b.nav.premium_discount_pct - a.nav.premium_discount_pct)
+        .slice(0, 10);
+
+      const topDisc = [...scoped]
+        .filter(e => e.nav.premium_discount_pct < 0)
+        .sort((a, b) => a.nav.premium_discount_pct - b.nav.premium_discount_pct)
+        .slice(0, 10);
+
+      function buildRankTable(list, emptyText) {
+        if (!list.length) return `<div class="empty-pane">${emptyText}</div>`;
+        const rows = list.map(e => `
+          <tr>
+            <td>
+              <a class="rev-etf-link" href="#etf-card-${esc(e.etf_code)}" onclick="jumpToEtf('${esc(e.etf_code)}'); return false;">
+                ${esc(e.etf_code)} ${esc(e.etf_name)}
+              </a>
+              <div class="rev-sub-meta">${esc(e.issuer)}${e.nav.market_region ? ' ｜ ' + esc(e.nav.market_region) : ''}</div>
+            </td>
+            <td class="num">${fmtPrice(e.nav.market_price)}</td>
+            <td class="num">${fmtPrice(e.nav.est_nav)}</td>
+            <td class="num">${pdBadgeHtml(e.nav.premium_discount_pct)}</td>
+          </tr>
+        `).join('');
+
+        return `
+          <table>
+            <thead>
+              <tr>
+                <th>ETF（點擊跳至卡片）</th>
+                <th class="num">市價</th>
+                <th class="num">預估淨值</th>
+                <th class="num">折溢價</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        `;
+      }
+
+      document.getElementById('navRankGrid').innerHTML = `
+        <div class="rev-pane buy">
+          <div class="rev-pane-head">
+            <span>溢價最高 Top 10（留意追高風險）</span>
+            <span>${topPrem.length} 檔</span>
+          </div>
+          <div class="rev-pane-body">${buildRankTable(topPrem, '目前無溢價標的')}</div>
+        </div>
+        <div class="rev-pane sell">
+          <div class="rev-pane-head">
+            <span>折價最深 Top 10（觀察折價收斂）</span>
+            <span>${topDisc.length} 檔</span>
+          </div>
+          <div class="rev-pane-body">${buildRankTable(topDisc, '目前無折價標的')}</div>
+        </div>
+      `;
+    }
+
+    /* ========= 篩選與 ETF 卡片 ========= */
     function renderFilters() {
       const typeEl = document.getElementById('typeFilters');
       typeEl.innerHTML = TYPE_DEFS.map(t => {
@@ -789,9 +894,7 @@
     }
 
     function renderSplitTable(items, emptyText) {
-      if (!items.length) {
-        return `<div class="empty-pane">${emptyText}</div>`;
-      }
+      if (!items.length) return `<div class="empty-pane">${emptyText}</div>`;
       const rows = items.map(h => `
         <tr>
           <td>
@@ -817,9 +920,24 @@
       `;
     }
 
+    function renderNavStrip(etf) {
+      const n = etf.nav;
+      if (!n) return '';
+      return `
+        <div class="nav-strip">
+          <div class="nav-nums">
+            <div><span>市價</span> <strong>${fmtPrice(n.market_price)}</strong></div>
+            <div><span>預估淨值</span> <strong>${fmtPrice(n.est_nav)}</strong></div>
+            <div><span>前日淨值</span> <strong>${fmtPrice(n.prev_nav)}</strong></div>
+          </div>
+          <div>${pdBadgeHtml(n.premium_discount_pct)}</div>
+        </div>
+      `;
+    }
+
     function renderGrid() {
       const kw = quickKeyword.trim().toLowerCase();
-      const filtered = allEtfs.filter(e => {
+      let filtered = allEtfs.filter(e => {
         if (activeType !== 'all' && !e._tags.has(activeType)) return false;
         if (activeIssuer !== 'all' && e.issuer !== activeIssuer) return false;
         if (kw) {
@@ -827,6 +945,22 @@
           if (!hay.includes(kw)) return false;
         }
         return true;
+      });
+
+      filtered = [...filtered].sort((a, b) => {
+        if (sortMode === 'prem_desc') {
+          const pa = a.nav?.premium_discount_pct ?? -999;
+          const pb = b.nav?.premium_discount_pct ?? -999;
+          return pb - pa;
+        }
+        if (sortMode === 'disc_asc') {
+          const pa = a.nav?.premium_discount_pct ?? 999;
+          const pb = b.nav?.premium_discount_pct ?? 999;
+          return pa - pb;
+        }
+        if (sortMode === 'buy_desc') return b._netTradeBn - a._netTradeBn;
+        if (sortMode === 'sell_asc') return a._netTradeBn - b._netTradeBn;
+        return Number(b.aum_bn || 0) - Number(a.aum_bn || 0);
       });
 
       document.getElementById('showingCount').textContent = `顯示 ${filtered.length} / ${allEtfs.length} 檔 ETF`;
@@ -868,6 +1002,8 @@
 
             <div class="type-chips">${renderTypeChips(e._tags)}</div>
 
+            ${renderNavStrip(e)}
+
             <div class="card-meta">
               <span>${esc(e.issuer)} ｜ 資產規模：約 <strong>${fmtNum(e.aum_bn, 2)}</strong> 億</span>
               <span class="net-line">持股淨買賣：<span class="${valClass(netBn)}">${fmtSignedBn(netBn)}</span></span>
@@ -886,18 +1022,14 @@
                   <span>新進 / 加碼</span>
                   <span>${buys.length} 檔</span>
                 </div>
-                <div class="split-body">
-                  ${renderSplitTable(buys, '今日無加碼標的')}
-                </div>
+                <div class="split-body">${renderSplitTable(buys, '今日無加碼標的')}</div>
               </div>
               <div class="split-box sell">
                 <div class="split-head">
                   <span>減碼 / 出清</span>
                   <span>${sells.length} 檔</span>
                 </div>
-                <div class="split-body">
-                  ${renderSplitTable(sells, '今日無減碼標的')}
-                </div>
+                <div class="split-body">${renderSplitTable(sells, '今日無減碼標的')}</div>
               </div>
             </div>
 
@@ -953,10 +1085,7 @@
         let ok = true;
         for (let i = 0; i < tokens.length; i++) {
           const found = etf._holdings.find(h => matchHolding(h, tokens[i]));
-          if (!found) {
-            ok = false;
-            break;
-          }
+          if (!found) { ok = false; break; }
           matchedItems.push(found);
           if (!resolvedLabels[i].code) {
             resolvedLabels[i].code = found.code;
@@ -964,17 +1093,13 @@
           }
         }
         if (ok) {
-          const totalDiffLots = matchedItems.reduce((s, h) => s + h.diffLots, 0);
-          const totalEstBn = matchedItems.reduce((s, h) => s + h.estTradeBn, 0);
-          const totalWeight = matchedItems.reduce((s, h) => s + h.weight, 0);
-          const totalLots = matchedItems.reduce((s, h) => s + h.lots, 0);
           matches.push({
             etf,
             items: matchedItems,
-            totalDiffLots,
-            totalEstBn,
-            totalWeight,
-            totalLots,
+            totalDiffLots: matchedItems.reduce((s, h) => s + h.diffLots, 0),
+            totalEstBn: matchedItems.reduce((s, h) => s + h.estTradeBn, 0),
+            totalWeight: matchedItems.reduce((s, h) => s + h.weight, 0),
+            totalLots: matchedItems.reduce((s, h) => s + h.lots, 0),
           });
         }
       }
@@ -1094,9 +1219,7 @@
               <span>新進 / 加碼的 ETF</span>
               <span>${buyList.length} 檔</span>
             </div>
-            <div class="rev-pane-body">
-              ${buildRevRows(buyList, '今日沒有 ETF 加碼此標的')}
-            </div>
+            <div class="rev-pane-body">${buildRevRows(buyList, '今日沒有 ETF 加碼此標的')}</div>
           </div>
 
           <div class="rev-pane sell">
@@ -1104,9 +1227,7 @@
               <span>減碼 / 出清的 ETF</span>
               <span>${sellList.length} 檔</span>
             </div>
-            <div class="rev-pane-body">
-              ${buildRevRows(sellList, '今日沒有 ETF 減碼此標的')}
-            </div>
+            <div class="rev-pane-body">${buildRevRows(sellList, '今日沒有 ETF 減碼此標的')}</div>
           </div>
         </div>
 
@@ -1156,7 +1277,7 @@
         const rawEtfs = Array.isArray(data.etfs) ? data.etfs : Object.values(data.etfs || {});
         allEtfs = rawEtfs.map(e => {
           const hs = normalizeHoldings(e);
-          const netBn = e.net_trade_bn ?? e.net_buy_bn ?? e.summary?.net_trade_bn ??
+          const netBn = e.summary?.net_trade_bn ?? e.net_trade_bn ?? e.net_buy_bn ??
             hs.reduce((s, h) => s + h.estTradeBn, 0);
           const item = {
             ...e,
@@ -1165,9 +1286,9 @@
           };
           item._tags = classifyEtf(item);
           return item;
-        }).sort((a, b) => Number(b.aum_bn || 0) - Number(a.aum_bn || 0));
+        });
 
-        const latestDate = data.latest_date || data.data_date || data.date ||
+        const latestDate = data.trade_date || data.latest_date || data.data_date ||
           (allEtfs.map(e => e.data_date).filter(Boolean).sort().pop() || '-');
         document.getElementById('latestDate').textContent = latestDate;
         document.getElementById('totalCount').textContent = `共 ${allEtfs.length} 檔 ETF`;
@@ -1175,6 +1296,7 @@
           document.getElementById('updatedAt').textContent = `（更新於 ${data.updated_at}）`;
         }
 
+        renderNavRanking();
         renderFilters();
         renderGrid();
       } catch (err) {
@@ -1194,6 +1316,10 @@
     });
     document.getElementById('etfQuickFilter').addEventListener('input', e => {
       quickKeyword = e.target.value;
+      renderGrid();
+    });
+    document.getElementById('sortSelect').addEventListener('change', e => {
+      sortMode = e.target.value;
       renderGrid();
     });
 

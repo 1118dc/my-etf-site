@@ -36,6 +36,8 @@ import blackrock
 import usitc
 import jkoam
 import schroders
+import amundi
+import twse_nav
 
 PROVIDERS = [
     ezmoney,
@@ -62,6 +64,7 @@ PROVIDERS = [
     usitc,
     jkoam,
     schroders,
+    amundi,
 ]
 
 
@@ -125,6 +128,16 @@ def fetch_market_prices_strict() -> dict[str, dict[str, Any]]:
 
     print(f"[OK] 已取得 {len(prices)} 檔台股上市櫃盤後價量")
     return prices
+
+
+def fetch_nav_safe() -> dict[str, dict[str, Any]]:
+    try:
+        nav_map = twse_nav.fetch_all_etf_nav()
+        print(f"[OK] 已取得 {len(nav_map)} 檔 ETF 證交所淨值與折溢價")
+        return nav_map
+    except Exception as exc:
+        print(f"[警告] 證交所 MIS 淨值抓取失敗，沿用舊檔淨值：{exc}")
+        return {}
 
 
 def build_etf_record(
@@ -218,8 +231,9 @@ def main(only_issuers: list[str] | None = None) -> None:
     prev_etf_map = {e["etf_code"]: e for e in prev_payload.get("etfs", [])}
 
     prices = fetch_market_prices_strict()
+    nav_map = fetch_nav_safe()
 
-    # 若指定 only_issuers，僅跑指定投信（支援模組名如 "esunam" 或中文名如 "玉山投信"），其餘沿用舊檔
+    # 若指定 only_issuers，僅跑指定投信（支援模組名如 "amundi" 或中文名如 "東方匯理投信"），其餘沿用舊檔
     target_providers = PROVIDERS
     if only_issuers:
         wanted = set(only_issuers)
@@ -248,21 +262,30 @@ def main(only_issuers: list[str] | None = None) -> None:
         fetched = fetched_map.get(etf_code)
 
         if not fetched:
-            if prev_rec:
-                updated_etfs.append(prev_rec)
-            continue
-
-        if prev_rec and fetched["data_date"] <= prev_rec.get("data_date", ""):
+            if not prev_rec:
+                continue
+            rec = dict(prev_rec)
+        elif prev_rec and fetched["data_date"] <= prev_rec.get("data_date", ""):
             print(f"[維持現狀] {etf_code} 資料日仍為 {fetched['data_date']}")
-            updated_etfs.append(prev_rec)
+            rec = dict(prev_rec)
         else:
             rec = build_etf_record(fetched, prev_rec, prices)
-            updated_etfs.append(rec)
             any_changed = True
             print(f"[已更新] {etf_code} {fetched['etf_name']} -> {fetched['data_date']}（規模 {fetched['aum_bn']} 億）")
 
+        # 合併證交所 MIS 淨值與折溢價資訊
+        new_nav = nav_map.get(etf_code)
+        if new_nav:
+            if rec.get("nav") != new_nav:
+                any_changed = True
+            rec["nav"] = new_nav
+        elif prev_rec and "nav" in prev_rec:
+            rec["nav"] = prev_rec["nav"]
+
+        updated_etfs.append(rec)
+
     if not any_changed:
-        print("[跳過] 所有 ETF 皆無新資料，不覆蓋檔案")
+        print("[跳過] 所有 ETF 持股與淨值皆無新資料，不覆蓋檔案")
         return
 
     updated_etfs.sort(key=lambda x: x["aum_bn"], reverse=True)
@@ -296,7 +319,7 @@ def main(only_issuers: list[str] | None = None) -> None:
     text = json.dumps(payload, ensure_ascii=False, indent=2)
     LATEST_PATH.write_text(text, encoding="utf-8")
     (history_dir / f"{latest_date}.json").write_text(text, encoding="utf-8")
-    print(f"[DONE] 已輸出 {len(updated_etfs)} 檔 ETF 真實資料！")
+    print(f"[DONE] 已輸出 {len(updated_etfs)} 檔 ETF 真實資料（含淨值與折溢價）！")
 
 
 if __name__ == "__main__":
