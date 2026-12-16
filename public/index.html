@@ -37,7 +37,7 @@
       width: 96%;
       max-width: 1720px;
       margin: 0 auto;
-      padding: 20px 0 80px;
+      padding: 20px 0 60px;
     }
 
     /* Header */
@@ -497,70 +497,6 @@
       border-radius: 10px;
     }
 
-    /* Health Floating Button & Modal */
-    .health-fab {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 50;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      background: #fff;
-      border: 1px solid var(--border);
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14);
-      font-size: 0.92rem;
-      font-weight: 700;
-      cursor: pointer;
-      color: var(--text);
-    }
-    .dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      display: inline-block;
-    }
-    .dot.ok { background: #16a34a; }
-    .dot.warn { background: #f59e0b; }
-    .dot.error { background: #dc2626; }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.45);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      z-index: 100;
-      padding: 16px;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-card {
-      background: #fff;
-      border-radius: 16px;
-      width: 720px;
-      max-width: 100%;
-      max-height: 82vh;
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.25);
-    }
-    .modal-head {
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .modal-head h3 { margin: 0; font-size: 1.15rem; }
-    .modal-body {
-      padding: 14px 20px 20px;
-      overflow-y: auto;
-    }
-
     /* Responsive */
     @media (max-width: 1024px) {
       .etf-grid, .rev-split {
@@ -621,22 +557,6 @@
     </div>
   </div>
 
-  <!-- 投信健康監控浮動鈕 -->
-  <button class="health-fab" id="healthFab" style="display:none;">
-    <span class="dot ok" id="healthDot"></span>
-    <span id="healthText">投信狀態檢查中</span>
-  </button>
-
-  <div class="modal-backdrop" id="healthModal">
-    <div class="modal-card">
-      <div class="modal-head">
-        <h3>各家投信資料更新狀態</h3>
-        <button class="btn btn-ghost" id="closeHealthModal" style="padding:6px 14px;">關閉</button>
-      </div>
-      <div class="modal-body" id="healthModalBody"></div>
-    </div>
-  </div>
-
   <script>
     const TYPE_DEFS = [
       { key: 'all', label: '全部 ETF' },
@@ -651,7 +571,6 @@
     ];
 
     let allEtfs = [];
-    let issuerHealth = [];
     let activeType = 'all';
     let activeIssuer = 'all';
     let quickKeyword = '';
@@ -695,29 +614,20 @@
       return 'val-zero';
     }
 
-    function normalizeHoldings(etf) {
-      const raw = etf.holdings || etf.constituents || [];
-      let list = [];
-      if (Array.isArray(raw)) {
-        list = raw.map(h => normalizeOneHolding(h, h.code || h.stock_code || ''));
-      } else if (raw && typeof raw === 'object') {
-        list = Object.entries(raw).map(([k, h]) => normalizeOneHolding(h, k));
-      }
+    function normalizeStatus(rawStatus, diffLots, lots, weight) {
+      const s = String(rawStatus || '').trim().toLowerCase();
+      if (s === '新進' || s === 'new') return '新進';
+      if (s === '加碼' || s === 'add' || s === 'increase' || s === 'buy' || s === 'up') return '加碼';
+      if (s === '減碼' || s === 'reduce' || s === 'decrease' || s === 'sell' || s === 'down') return '減碼';
+      if (s === '出清' || s === 'exit' || s === 'remove' || s === 'removed' || s === 'clear' || s === 'deleted') return '出清';
 
-      // 若有獨立的 exited / removed 陣列也一併納入（避免漏掉今日出清）
-      const extraExited = etf.exited || etf.removed || [];
-      if (Array.isArray(extraExited) && extraExited.length) {
-        const seen = new Set(list.map(x => x.code));
-        for (const h of extraExited) {
-          const item = normalizeOneHolding(h, h.code || h.stock_code || '');
-          if (!item.status) item.status = '出清';
-          if (item.code && !seen.has(item.code)) {
-            list.push(item);
-            seen.add(item.code);
-          }
-        }
+      if (diffLots > 0.0001) {
+        return (lots > 0 && Math.abs(lots - diffLots) < 0.001) ? '新進' : '加碼';
       }
-      return list;
+      if (diffLots < -0.0001) {
+        return (weight === 0 || lots <= 0) ? '出清' : '減碼';
+      }
+      return '維持';
     }
 
     function normalizeOneHolding(h, fallbackCode) {
@@ -736,15 +646,31 @@
                 ? Math.round(Number(h.diff_shares) / 1000)
                 : 0));
       const estTradeBn = Number(h.est_trade_bn ?? h.est_value_bn ?? h.trade_bn ?? 0);
-      let status = String(h.status || h.action || '').trim();
-      if (!status) {
-        if (diffLots > 0 && weight > 0 && lots === diffLots) status = '新進';
-        else if (diffLots > 0) status = '加碼';
-        else if (diffLots < 0 && (weight === 0 || lots === 0)) status = '出清';
-        else if (diffLots < 0) status = '減碼';
-        else status = '維持';
-      }
+      const status = normalizeStatus(h.status || h.action, diffLots, lots, weight);
       return { code, name, weight, shares, lots, diffLots, estTradeBn, status };
+    }
+
+    function normalizeHoldings(etf) {
+      const raw = etf.holdings || etf.constituents || [];
+      let list = [];
+      if (Array.isArray(raw)) {
+        list = raw.map(h => normalizeOneHolding(h, h.code || h.stock_code || ''));
+      } else if (raw && typeof raw === 'object') {
+        list = Object.entries(raw).map(([k, h]) => normalizeOneHolding(h, k));
+      }
+
+      const extraExited = etf.exited || etf.removed || [];
+      if (Array.isArray(extraExited) && extraExited.length) {
+        const seen = new Set(list.map(x => x.code));
+        for (const h of extraExited) {
+          const item = normalizeOneHolding({ ...h, status: h.status || '出清' }, h.code || h.stock_code || '');
+          if (item.code && !seen.has(item.code)) {
+            list.push(item);
+            seen.add(item.code);
+          }
+        }
+      }
+      return list;
     }
 
     function classifyEtf(etf) {
@@ -775,18 +701,14 @@
         } else if (twRe.test(name)) {
           isDomestic = true;
         } else {
-          // 依成分股代號是否多為台股 4 碼數字輔助判斷
           const hs = etf._holdings || [];
           const twCount = hs.filter(h => /^\d{4}$/.test(h.code)).length;
           isDomestic = hs.length > 0 && (twCount / hs.length) >= 0.5;
         }
       }
 
-      if (isDomestic) {
-        tags.add('tw_equity');
-      } else {
-        tags.add('global');
-      }
+      if (isDomestic) tags.add('tw_equity');
+      else tags.add('global');
 
       return tags;
     }
@@ -819,7 +741,6 @@
     }
 
     function renderFilters() {
-      // 類型按鈕
       const typeEl = document.getElementById('typeFilters');
       typeEl.innerHTML = TYPE_DEFS.map(t => {
         const cnt = t.key === 'all'
@@ -838,7 +759,6 @@
         });
       });
 
-      // 投信按鈕（依目前類型動態計算）
       const typeMatched = activeType === 'all'
         ? allEtfs
         : allEtfs.filter(e => e._tags.has(activeType));
@@ -919,8 +839,8 @@
 
       grid.innerHTML = filtered.map(e => {
         const hs = e._holdings;
-        const buys = hs.filter(h => h.diffLots > 0 || h.status === '新進').sort(sortByImpact);
-        const sells = hs.filter(h => h.diffLots < 0 || h.status === '出清').sort(sortByImpact);
+        const buys = hs.filter(h => h.diffLots > 0.0001 || h.status === '新進').sort(sortByImpact);
+        const sells = hs.filter(h => h.diffLots < -0.0001 || h.status === '出清').sort(sortByImpact);
 
         const newCnt = hs.filter(h => h.status === '新進').length;
         const addCnt = hs.filter(h => h.status === '加碼').length;
@@ -1002,7 +922,7 @@
       }).join('');
     }
 
-    /* ========= 股票反查 ETF（左右兩欄加減碼張數版） ========= */
+    /* ========= 股票反查 ETF ========= */
     function matchHolding(h, token) {
       const q = token.toUpperCase();
       const code = h.code.toUpperCase();
@@ -1066,11 +986,11 @@
       }
 
       const buyList = matches
-        .filter(m => m.totalDiffLots > 0 || (!isMulti && m.items[0].status === '新進'))
+        .filter(m => m.totalDiffLots > 0.0001 || (!isMulti && m.items[0].status === '新進'))
         .sort((a, b) => Math.abs(b.totalEstBn) - Math.abs(a.totalEstBn) || Math.abs(b.totalDiffLots) - Math.abs(a.totalDiffLots));
 
       const sellList = matches
-        .filter(m => m.totalDiffLots < 0 || (!isMulti && m.items[0].status === '出清'))
+        .filter(m => m.totalDiffLots < -0.0001 || (!isMulti && m.items[0].status === '出清'))
         .sort((a, b) => Math.abs(b.totalEstBn) - Math.abs(a.totalEstBn) || Math.abs(b.totalDiffLots) - Math.abs(a.totalDiffLots));
 
       const unchangedList = matches
@@ -1227,61 +1147,6 @@
       }
     }
 
-    /* ========= 投信健康狀態 ========= */
-    function renderHealth() {
-      if (!issuerHealth.length) return;
-      const fab = document.getElementById('healthFab');
-      const dot = document.getElementById('healthDot');
-      const text = document.getElementById('healthText');
-      fab.style.display = 'inline-flex';
-
-      const errCnt = issuerHealth.filter(x => x.status === 'error').length;
-      const warnCnt = issuerHealth.filter(x => x.status === 'warn').length;
-
-      if (errCnt > 0) {
-        dot.className = 'dot error';
-        text.textContent = `${errCnt} 家投信異常`;
-      } else if (warnCnt > 0) {
-        dot.className = 'dot warn';
-        text.textContent = `${warnCnt} 家投信延遲`;
-      } else {
-        dot.className = 'dot ok';
-        text.textContent = `${issuerHealth.length} 家投信全部正常`;
-      }
-
-      const rows = issuerHealth.map(x => {
-        const badge = x.status === 'error'
-          ? '<span class="val-buy">異常</span>'
-          : x.status === 'warn'
-          ? '<span style="color:#d97706;font-weight:700;">延遲</span>'
-          : '<span class="val-sell">正常</span>';
-        return `
-          <tr>
-            <td><strong>${esc(x.issuer)}</strong></td>
-            <td class="num">${x.etf_count ?? '-'} 檔</td>
-            <td class="num">${esc(x.latest_date || '-')}</td>
-            <td class="num">${x.lag_workdays ?? 0} 工作日</td>
-            <td class="num">${badge}</td>
-          </tr>
-        `;
-      }).join('');
-
-      document.getElementById('healthModalBody').innerHTML = `
-        <table>
-          <thead>
-            <tr>
-              <th>投信</th>
-              <th class="num">檔數</th>
-              <th class="num">最新資料日</th>
-              <th class="num">落後</th>
-              <th class="num">狀態</th>
-            </tr>
-          </thead>
-          <tbody>${rows}</tbody>
-        </table>
-      `;
-    }
-
     async function init() {
       try {
         const resp = await fetch(`./data/latest.json?t=${Date.now()}`);
@@ -1310,15 +1175,8 @@
           document.getElementById('updatedAt').textContent = `（更新於 ${data.updated_at}）`;
         }
 
-        if (Array.isArray(data.issuer_health)) {
-          issuerHealth = data.issuer_health;
-        } else if (data.issuer_health && typeof data.issuer_health === 'object') {
-          issuerHealth = Object.entries(data.issuer_health).map(([issuer, v]) => ({ issuer, ...v }));
-        }
-
         renderFilters();
         renderGrid();
-        renderHealth();
       } catch (err) {
         document.getElementById('etfGrid').innerHTML =
           `<div class="panel">資料載入失敗：${esc(err.message)}</div>`;
@@ -1337,13 +1195,6 @@
     document.getElementById('etfQuickFilter').addEventListener('input', e => {
       quickKeyword = e.target.value;
       renderGrid();
-    });
-
-    const modal = document.getElementById('healthModal');
-    document.getElementById('healthFab').addEventListener('click', () => modal.classList.add('open'));
-    document.getElementById('closeHealthModal').addEventListener('click', () => modal.classList.remove('open'));
-    modal.addEventListener('click', e => {
-      if (e.target === modal) modal.classList.remove('open');
     });
 
     init();
