@@ -743,12 +743,12 @@
       const topPrem = [...scoped]
         .filter(e => e.nav.premium_discount_pct > 0)
         .sort((a, b) => b.nav.premium_discount_pct - a.nav.premium_discount_pct)
-        .slice(0, 10);
+        .slice(0, 50);
 
       const topDisc = [...scoped]
         .filter(e => e.nav.premium_discount_pct < 0)
         .sort((a, b) => a.nav.premium_discount_pct - b.nav.premium_discount_pct)
-        .slice(0, 10);
+        .slice(0, 50);
 
       function buildRankTable(list, emptyText) {
         if (!list.length) return `<div class="empty-pane">${emptyText}</div>`;
@@ -784,14 +784,14 @@
       document.getElementById('navRankGrid').innerHTML = `
         <div class="rev-pane buy">
           <div class="rev-pane-head">
-            <span>溢價最高 Top 10（留意追高風險）</span>
+            <span>溢價最高 Top 50（留意追高風險）</span>
             <span>${topPrem.length} 檔</span>
           </div>
           <div class="rev-pane-body">${buildRankTable(topPrem, '目前無溢價標的')}</div>
         </div>
         <div class="rev-pane sell">
           <div class="rev-pane-head">
-            <span>折價最深 Top 10（觀察折價收斂）</span>
+            <span>折價最深 Top 50（觀察折價收斂）</span>
             <span>${topDisc.length} 檔</span>
           </div>
           <div class="rev-pane-body">${buildRankTable(topDisc, '目前無折價標的')}</div>
