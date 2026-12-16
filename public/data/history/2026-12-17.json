@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-17",
-  "updated_at": "2026-12-17 01:34:10",
+  "updated_at": "2026-12-17 06:08:02",
   "available_dates": [
     "2026-12-17",
     "2026-12-16",
@@ -2354,8 +2354,8 @@
       "etf_name": "群益ESG投等債20+",
       "issuer": "群益投信",
       "category": "passive",
-      "data_date": "2026-12-14",
-      "aum_bn": 2322.88,
+      "data_date": "2026-12-15",
+      "aum_bn": 2319.43,
       "summary": {
         "net_trade_bn": 0.0,
         "buy_bn": 0.0,
@@ -2374,10 +2374,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 2.82,
+          "weight": 2.83,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 65.54
+          "market_value_bn": 65.7
         },
         {
           "code": "US682680BN20",
@@ -2385,10 +2385,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 2.3,
+          "weight": 2.31,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 53.46
+          "market_value_bn": 53.48
         },
         {
           "code": "US83368TBY38",
@@ -2399,7 +2399,7 @@
           "weight": 2.05,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 47.54
+          "market_value_bn": 47.56
         },
         {
           "code": "US29250NBZ78",
@@ -2421,7 +2421,7 @@
           "weight": 1.87,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 43.45
+          "market_value_bn": 43.47
         },
         {
           "code": "US83368TBT43",
@@ -2429,7 +2429,7 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.71,
+          "weight": 1.72,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 39.8
@@ -2440,10 +2440,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.64,
+          "weight": 1.65,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 38.16
+          "market_value_bn": 38.21
         },
         {
           "code": "USN30707AU21",
@@ -2454,7 +2454,7 @@
           "weight": 1.59,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 36.94
+          "market_value_bn": 36.91
         },
         {
           "code": "US68389XCK90",
@@ -2462,10 +2462,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.57,
+          "weight": 1.59,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 36.47
+          "market_value_bn": 36.87
         },
         {
           "code": "US871829BN62",
@@ -2473,10 +2473,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.56,
+          "weight": 1.57,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 36.29
+          "market_value_bn": 36.39
         },
         {
           "code": "US04686JAL52",
@@ -2484,10 +2484,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.49,
+          "weight": 1.5,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 34.7
+          "market_value_bn": 34.88
         },
         {
           "code": "US161175BN35",
@@ -2495,10 +2495,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.43,
+          "weight": 1.44,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 33.21
+          "market_value_bn": 33.48
         },
         {
           "code": "US682680DD20",
@@ -2509,7 +2509,7 @@
           "weight": 1.43,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 33.18
+          "market_value_bn": 33.13
         },
         {
           "code": "US458140CK47",
@@ -2520,7 +2520,7 @@
           "weight": 1.43,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 33.13
+          "market_value_bn": 33.07
         },
         {
           "code": "USF29416AD06",
@@ -2531,7 +2531,7 @@
           "weight": 1.38,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 31.95
+          "market_value_bn": 31.93
         },
         {
           "code": "US126650EF39",
@@ -2542,7 +2542,7 @@
           "weight": 1.32,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 30.58
+          "market_value_bn": 30.66
         },
         {
           "code": "US92857WCB46",
@@ -2553,7 +2553,7 @@
           "weight": 1.3,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 30.11
+          "market_value_bn": 30.17
         },
         {
           "code": "US161175CL69",
@@ -2564,7 +2564,7 @@
           "weight": 1.29,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 29.95
+          "market_value_bn": 30.01
         },
         {
           "code": "US548661EN31",
@@ -2578,26 +2578,15 @@
           "market_value_bn": 29.21
         },
         {
-          "code": "US87264ADD46",
-          "name": "TMUS 6 06/15/54",
+          "code": "US04686JAH41",
+          "name": "ATH 6 1/4 04/01/54",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
           "weight": 1.25,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 28.97
-        },
-        {
-          "code": "US04686JAH41",
-          "name": "ATH 6 1/4 04/01/54",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 1.24,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 28.74
+          "market_value_bn": 28.95
         },
         {
           "code": "US682680CF86",
@@ -2605,10 +2594,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.23,
+          "weight": 1.24,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 28.67
+          "market_value_bn": 28.66
         },
         {
           "code": "US03740MAF77",
@@ -2619,18 +2608,18 @@
           "weight": 1.23,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 28.49
+          "market_value_bn": 28.53
         },
         {
-          "code": "US08079KAA25",
-          "name": "LNC 6.792 05/15/55",
+          "code": "US87264ADD46",
+          "name": "TMUS 6 06/15/54",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.2,
+          "weight": 1.21,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 27.83
+          "market_value_bn": 28.07
         },
         {
           "code": "US260543DH36",
@@ -2638,10 +2627,21 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
+          "weight": 1.2,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 27.77
+        },
+        {
+          "code": "US08079KAA25",
+          "name": "LNC 6.792 05/15/55",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
           "weight": 1.19,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 27.71
+          "market_value_bn": 27.61
         },
         {
           "code": "US694308KH99",
@@ -2663,7 +2663,7 @@
           "weight": 1.15,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 26.62
+          "market_value_bn": 26.7
         },
         {
           "code": "USF2893TBG07",
@@ -2674,7 +2674,7 @@
           "weight": 1.13,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 26.31
+          "market_value_bn": 26.3
         },
         {
           "code": "US161175CK86",
@@ -2682,10 +2682,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.1,
+          "weight": 1.11,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 25.6
+          "market_value_bn": 25.66
         },
         {
           "code": "US458140CJ73",
@@ -2696,7 +2696,7 @@
           "weight": 1.1,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 25.5
+          "market_value_bn": 25.43
         },
         {
           "code": "USU77796AB30",
@@ -2707,29 +2707,7 @@
           "weight": 1.09,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 25.36
-        },
-        {
-          "code": "US501044DW87",
-          "name": "KR 5 1/2 09/15/54",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 1.06,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 24.56
-        },
-        {
-          "code": "USU52932BQ97",
-          "name": "LIBMUT 5 1/2 06/15/52",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 1.05,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 24.43
+          "market_value_bn": 25.27
         },
         {
           "code": "US073952AB93",
@@ -2740,7 +2718,18 @@
           "weight": 1.05,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 24.4
+          "market_value_bn": 24.34
+        },
+        {
+          "code": "US501044DW87",
+          "name": "KR 5 1/2 09/15/54",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.05,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 24.31
         },
         {
           "code": "US404119DC05",
@@ -2748,10 +2737,21 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 1.04,
+          "weight": 1.05,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 24.2
+          "market_value_bn": 24.25
+        },
+        {
+          "code": "USU52932BQ97",
+          "name": "LIBMUT 5 1/2 06/15/52",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 1.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 23.72
         },
         {
           "code": "US126650DZ02",
@@ -2773,18 +2773,7 @@
           "weight": 1.01,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 23.36
-        },
-        {
-          "code": "US68389XDT90",
-          "name": "ORCL 6.1 09/26/65",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 1.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 23.18
+          "market_value_bn": 23.37
         },
         {
           "code": "US92857WCA62",
@@ -2798,6 +2787,17 @@
           "market_value_bn": 23.18
         },
         {
+          "code": "US68389XDT90",
+          "name": "ORCL 6.1 09/26/65",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.99,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 22.98
+        },
+        {
           "code": "US87264ADB89",
           "name": "TMUS 5 3/4 01/15/54",
           "curr_shares": 0.0,
@@ -2806,7 +2806,7 @@
           "weight": 0.99,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 22.95
+          "market_value_bn": 22.94
         },
         {
           "code": "US00206RNQ10",
@@ -2828,7 +2828,7 @@
           "weight": 0.98,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 22.71
+          "market_value_bn": 22.75
         },
         {
           "code": "USU07264AM37",
@@ -2847,10 +2847,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.96,
+          "weight": 0.97,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 22.4
+          "market_value_bn": 22.41
         },
         {
           "code": "US161175BA14",
@@ -2861,18 +2861,7 @@
           "weight": 0.95,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 21.96
-        },
-        {
-          "code": "US92343VGW81",
-          "name": "VZ 5 1/2 02/23/54",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.94,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 21.77
+          "market_value_bn": 22.07
         },
         {
           "code": "USU3618TAG68",
@@ -2883,18 +2872,18 @@
           "weight": 0.94,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 21.77
+          "market_value_bn": 21.9
         },
         {
-          "code": "USN30707AR91",
-          "name": "ENELIM 5 1/2 06/15/52",
+          "code": "US92343VGW81",
+          "name": "VZ 5 1/2 02/23/54",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.93,
+          "weight": 0.94,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 21.63
+          "market_value_bn": 21.83
         },
         {
           "code": "US68389XEB73",
@@ -2905,7 +2894,18 @@
           "weight": 0.93,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 21.5
+          "market_value_bn": 21.55
+        },
+        {
+          "code": "USN30707AR91",
+          "name": "ENELIM 5 1/2 06/15/52",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.9,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 20.98
         },
         {
           "code": "US87938WAX11",
@@ -2913,10 +2913,21 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
+          "weight": 0.9,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 20.81
+        },
+        {
+          "code": "US68389XDC65",
+          "name": "ORCL 6 1/8 08/03/65",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
           "weight": 0.89,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 20.77
+          "market_value_bn": 20.6
         },
         {
           "code": "US126650DV97",
@@ -2927,18 +2938,7 @@
           "weight": 0.88,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 20.45
-        },
-        {
-          "code": "US68389XDC65",
-          "name": "ORCL 6 1/8 08/03/65",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.88,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 20.44
+          "market_value_bn": 20.46
         },
         {
           "code": "US126650EL07",
@@ -2946,21 +2946,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.87,
+          "weight": 0.88,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 20.3
-        },
-        {
-          "code": "US30161NBL47",
-          "name": "EXC 5.6 03/15/53",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.86,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 20.01
         },
         {
           "code": "US161175BL78",
@@ -2968,10 +2957,21 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
+          "weight": 0.86,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 19.87
+        },
+        {
+          "code": "US30161NBL47",
+          "name": "EXC 5.6 03/15/53",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
           "weight": 0.85,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 19.84
+          "market_value_bn": 19.73
         },
         {
           "code": "US552081AM30",
@@ -2982,7 +2982,7 @@
           "weight": 0.84,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 19.51
+          "market_value_bn": 19.56
         },
         {
           "code": "US87264ACW36",
@@ -2993,29 +2993,18 @@
           "weight": 0.82,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 18.98
+          "market_value_bn": 18.99
         },
         {
-          "code": "USU22018BC51",
-          "name": "COXENT 5.8 12/15/53",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.81,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 18.9
-        },
-        {
-          "code": "US10922NAF06",
-          "name": "BHF 4.7 06/22/47",
+          "code": "US68389XCV55",
+          "name": "ORCL 5 1/2 09/27/64",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
           "weight": 0.8,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 18.64
+          "market_value_bn": 18.55
         },
         {
           "code": "US65339KEH95",
@@ -3026,18 +3015,7 @@
           "weight": 0.8,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 18.48
-        },
-        {
-          "code": "US68389XCV55",
-          "name": "ORCL 5 1/2 09/27/64",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.79,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 18.46
+          "market_value_bn": 18.5
         },
         {
           "code": "US548661EM57",
@@ -3051,30 +3029,52 @@
           "market_value_bn": 18.3
         },
         {
+          "code": "US10922NAF06",
+          "name": "BHF 4.7 06/22/47",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.79,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 18.24
+        },
+        {
+          "code": "USU22018BC51",
+          "name": "COXENT 5.8 12/15/53",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.79,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 18.22
+        },
+        {
           "code": "US55336VCD01",
           "name": "MPLX 6.2 09/15/55",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.75,
+          "weight": 0.76,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 17.51
         },
         {
-          "code": "USU77796AE78",
-          "name": "RWE 5 7/8 09/18/55",
+          "code": "US00206RMZ28",
+          "name": "T 6.05 08/15/56",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
           "weight": 0.73,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 16.92
+          "market_value_bn": 16.9
         },
         {
-          "code": "US00206RMZ28",
-          "name": "T 6.05 08/15/56",
+          "code": "USU77796AE78",
+          "name": "RWE 5 7/8 09/18/55",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
@@ -3092,7 +3092,7 @@
           "weight": 0.71,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 16.43
+          "market_value_bn": 16.45
         },
         {
           "code": "US35137LAK17",
@@ -3103,7 +3103,7 @@
           "weight": 0.7,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 16.36
+          "market_value_bn": 16.34
         },
         {
           "code": "US205887CE05",
@@ -3111,10 +3111,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.7,
+          "weight": 0.69,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 16.16
+          "market_value_bn": 16.11
         },
         {
           "code": "USU22018BG65",
@@ -3136,7 +3136,7 @@
           "weight": 0.68,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 15.76
+          "market_value_bn": 15.75
         },
         {
           "code": "US444859CB64",
@@ -3147,7 +3147,7 @@
           "weight": 0.68,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 15.68
+          "market_value_bn": 15.74
         },
         {
           "code": "US161175DB78",
@@ -3158,7 +3158,7 @@
           "weight": 0.67,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 15.45
+          "market_value_bn": 15.47
         },
         {
           "code": "US832696AZ12",
@@ -3169,7 +3169,7 @@
           "weight": 0.66,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 15.38
+          "market_value_bn": 15.39
         },
         {
           "code": "US694308KK29",
@@ -3177,10 +3177,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.63,
+          "weight": 0.64,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 14.72
+          "market_value_bn": 14.75
         },
         {
           "code": "US87264ADU60",
@@ -3202,18 +3202,7 @@
           "weight": 0.61,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 14.11
-        },
-        {
-          "code": "US42824CBW82",
-          "name": "HPE 5.6 10/15/54",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.6,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 14.03
+          "market_value_bn": 14.15
         },
         {
           "code": "US68389XDR35",
@@ -3221,10 +3210,21 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.6,
+          "weight": 0.61,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 13.99
+          "market_value_bn": 14.09
+        },
+        {
+          "code": "US42824CBW82",
+          "name": "HPE 5.6 10/15/54",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.61,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 14.03
         },
         {
           "code": "US161175BS22",
@@ -3243,10 +3243,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.59,
+          "weight": 0.6,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 13.8
+          "market_value_bn": 13.83
         },
         {
           "code": "US404121AL94",
@@ -3257,7 +3257,7 @@
           "weight": 0.57,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 13.21
+          "market_value_bn": 13.24
         },
         {
           "code": "US345370CS72",
@@ -3265,10 +3265,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.57,
+          "weight": 0.55,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 13.16
+          "market_value_bn": 12.87
         },
         {
           "code": "USN3070QAD80",
@@ -3279,18 +3279,7 @@
           "weight": 0.52,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 12.18
-        },
-        {
-          "code": "US031162DT45",
-          "name": "AMGN 5.65 03/02/53",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.51,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 11.82
+          "market_value_bn": 12.17
         },
         {
           "code": "US68389XDB82",
@@ -3298,10 +3287,21 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.49,
+          "weight": 0.5,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 11.5
+          "market_value_bn": 11.55
+        },
+        {
+          "code": "US031162DT45",
+          "name": "AMGN 5.65 03/02/53",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.5,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 11.49
         },
         {
           "code": "US55336VAT70",
@@ -3312,7 +3312,7 @@
           "weight": 0.46,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 10.71
+          "market_value_bn": 10.69
         },
         {
           "code": "US68389XCU72",
@@ -3320,10 +3320,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.45,
+          "weight": 0.46,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 10.53
+          "market_value_bn": 10.57
         },
         {
           "code": "US29250NCD57",
@@ -3334,7 +3334,7 @@
           "weight": 0.44,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 10.3
+          "market_value_bn": 10.31
         },
         {
           "code": "US036752BE23",
@@ -3345,7 +3345,7 @@
           "weight": 0.4,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 9.37
+          "market_value_bn": 9.39
         },
         {
           "code": "US90353TAQ31",
@@ -3356,7 +3356,7 @@
           "weight": 0.39,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 8.98
+          "market_value_bn": 8.99
         },
         {
           "code": "US303901BR22",
@@ -3367,18 +3367,7 @@
           "weight": 0.38,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 8.87
-        },
-        {
-          "code": "US65339KCQ13",
-          "name": "NEE 5 1/4 02/28/53",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.36,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 8.37
+          "market_value_bn": 8.88
         },
         {
           "code": "US68389XCQ60",
@@ -3389,7 +3378,18 @@
           "weight": 0.35,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 8.15
+          "market_value_bn": 8.16
+        },
+        {
+          "code": "US65339KCQ13",
+          "name": "NEE 5 1/4 02/28/53",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.35,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 8.1
         },
         {
           "code": "USF2940EAD43",
@@ -3400,7 +3400,7 @@
           "weight": 0.35,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 8.02
+          "market_value_bn": 8.01
         },
         {
           "code": "US55336VBZ22",
@@ -3411,7 +3411,7 @@
           "weight": 0.34,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 7.85
+          "market_value_bn": 7.84
         },
         {
           "code": "US04316JAP49",
@@ -3422,7 +3422,7 @@
           "weight": 0.33,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 7.65
+          "market_value_bn": 7.67
         },
         {
           "code": "US126650EA42",
@@ -3433,7 +3433,7 @@
           "weight": 0.33,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 7.65
+          "market_value_bn": 7.64
         },
         {
           "code": "US161175BT05",
@@ -3444,7 +3444,7 @@
           "weight": 0.29,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 6.74
+          "market_value_bn": 6.72
         },
         {
           "code": "US036940AG90",
@@ -3466,7 +3466,7 @@
           "weight": 0.28,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 6.5
+          "market_value_bn": 6.51
         },
         {
           "code": "US00206RNE89",
@@ -3477,7 +3477,7 @@
           "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 6.29
+          "market_value_bn": 6.27
         },
         {
           "code": "USN7163RAY91",
@@ -3488,7 +3488,7 @@
           "weight": 0.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 6.17
+          "market_value_bn": 6.23
         },
         {
           "code": "US573284BG04",
@@ -3499,7 +3499,7 @@
           "weight": 0.26,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 6.14
+          "market_value_bn": 6.13
         },
         {
           "code": "USU07264AQ41",
@@ -3551,21 +3551,10 @@
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
-          "weight": 0.22,
+          "weight": 0.21,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 5.0
-        },
-        {
-          "code": "US036752BA01",
-          "name": "ELV 5.65 06/15/54",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.2,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 4.69
+          "market_value_bn": 4.98
         },
         {
           "code": "US63111XAL55",
@@ -3577,6 +3566,17 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 4.62
+        },
+        {
+          "code": "US036752BA01",
+          "name": "ELV 5.65 06/15/54",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.2,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 4.55
         },
         {
           "code": "US036752BF97",
@@ -3598,7 +3598,7 @@
           "weight": 0.19,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 4.45
+          "market_value_bn": 4.46
         },
         {
           "code": "US83444MAS08",
@@ -3653,7 +3653,7 @@
           "weight": 0.14,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.31
+          "market_value_bn": 3.3
         },
         {
           "code": "US970648AN13",
@@ -3664,7 +3664,7 @@
           "weight": 0.14,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.25
+          "market_value_bn": 3.27
         },
         {
           "code": "US210385AE04",
@@ -3686,7 +3686,7 @@
           "weight": 0.13,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.94
+          "market_value_bn": 2.95
         },
         {
           "code": "US969457CN88",
@@ -3719,7 +3719,7 @@
           "weight": 0.12,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.67
+          "market_value_bn": 2.68
         },
         {
           "code": "US031162DY30",
@@ -3774,7 +3774,7 @@
           "weight": 0.11,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.52
+          "market_value_bn": 2.53
         },
         {
           "code": "US694308KT38",
@@ -3788,17 +3788,6 @@
           "market_value_bn": 2.22
         },
         {
-          "code": "US125523CW86",
-          "name": "CI 5.6 02/15/54",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.1,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.21
-        },
-        {
           "code": "US628530BJ54",
           "name": "VTRS 5.2 04/15/48",
           "curr_shares": 0.0,
@@ -3807,7 +3796,7 @@
           "weight": 0.09,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.17
+          "market_value_bn": 2.18
         },
         {
           "code": "US87264ADY82",
@@ -3819,17 +3808,6 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 2.13
-        },
-        {
-          "code": "US13645RAX26",
-          "name": "CP 6 1/8 09/15/2115",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.09,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.98
         },
         {
           "code": "US260543CR27",
@@ -3851,7 +3829,18 @@
           "weight": 0.08,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.82
+          "market_value_bn": 1.81
+        },
+        {
+          "code": "US125523CW86",
+          "name": "CI 5.6 02/15/54",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.76
         },
         {
           "code": "US87264ACX19",
@@ -3863,6 +3852,17 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 1.68
+        },
+        {
+          "code": "US13645RAX26",
+          "name": "CP 6 1/8 09/15/2115",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.07,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.65
         },
         {
           "code": "US27636AAA07",
@@ -3884,7 +3884,7 @@
           "weight": 0.05,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.11
+          "market_value_bn": 1.12
         },
         {
           "code": "US87183XAG88",
@@ -3931,17 +3931,6 @@
           "market_value_bn": 0.78
         },
         {
-          "code": "US26441CBU80",
-          "name": "DUK 5 08/15/52",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.03,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.73
-        },
-        {
           "code": "US36267VAM54",
           "name": "GEHC 6.377 11/22/52",
           "curr_shares": 0.0,
@@ -3950,7 +3939,7 @@
           "weight": 0.03,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.7
+          "market_value_bn": 0.71
         },
         {
           "code": "US404119DT30",
@@ -3961,7 +3950,7 @@
           "weight": 0.03,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.66
+          "market_value_bn": 0.67
         },
         {
           "code": "US573284BB17",
@@ -3994,7 +3983,7 @@
           "weight": 0.02,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.57
+          "market_value_bn": 0.58
         },
         {
           "code": "US929160BD00",
@@ -4017,6 +4006,17 @@
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.49
+        },
+        {
+          "code": "US26441CBU80",
+          "name": "DUK 5 08/15/52",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.45
         },
         {
           "code": "US65339KCV08",
@@ -4060,7 +4060,7 @@
           "weight": 0.02,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.36
+          "market_value_bn": 0.35
         },
         {
           "code": "USU65354AT62",
@@ -4104,7 +4104,7 @@
           "weight": 0.01,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.28
+          "market_value_bn": 0.27
         },
         {
           "code": "US00206RCU41",
@@ -4214,7 +4214,7 @@
           "weight": 0.01,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.14
+          "market_value_bn": 0.15
         },
         {
           "code": "US55336VBT61",
@@ -4393,17 +4393,6 @@
           "market_value_bn": 0.08
         },
         {
-          "code": "US404119BZ18",
-          "name": "HCA 5 1/4 06/15/49",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.08
-        },
-        {
           "code": "US55336VAL45",
           "name": "MPLX 5.2 03/01/47",
           "curr_shares": 0.0,
@@ -4426,6 +4415,17 @@
           "market_value_bn": 0.08
         },
         {
+          "code": "US404119BZ18",
+          "name": "HCA 5 1/4 06/15/49",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.07
+        },
+        {
           "code": "US50077LAZ94",
           "name": "KHC 4 7/8 10/01/49",
           "curr_shares": 0.0,
@@ -4439,6 +4439,17 @@
         {
           "code": "US03990BAB71",
           "name": "ARES 5.6 10/11/54",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.06
+        },
+        {
+          "code": "US075887BX67",
+          "name": "BDX 4.669 06/06/47",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
@@ -4560,17 +4571,6 @@
         {
           "code": "US036752AH62",
           "name": "ELV 4.55 03/01/48",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.05
-        },
-        {
-          "code": "US075887BX67",
-          "name": "BDX 4.669 06/06/47",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
           "diff_lots": 0.0,
@@ -136755,14 +136755,14 @@
       "etf_name": "主動群益美國增長",
       "issuer": "群益投信",
       "category": "active",
-      "data_date": "2026-12-14",
-      "aum_bn": 85.26,
+      "data_date": "2026-12-15",
+      "aum_bn": 84.83,
       "summary": {
-        "net_trade_bn": 0.0,
-        "buy_bn": 0.0,
+        "net_trade_bn": 0.61,
+        "buy_bn": 0.61,
         "sell_bn": 0.0,
         "counts": {
-          "NEW": 0,
+          "NEW": 1,
           "BUY": 0,
           "SELL": 0,
           "EXIT": 0
@@ -136775,10 +136775,10 @@
           "curr_shares": 19200.0,
           "curr_lots": 19.2,
           "diff_lots": 0.0,
-          "weight": 5.51,
+          "weight": 5.58,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 4.7
+          "market_value_bn": 4.73
         },
         {
           "code": "AAPL US",
@@ -136786,10 +136786,10 @@
           "curr_shares": 41772.0,
           "curr_lots": 41.77,
           "diff_lots": 0.0,
-          "weight": 5.39,
+          "weight": 5.35,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 4.59
+          "market_value_bn": 4.54
         },
         {
           "code": "AMD US",
@@ -136797,10 +136797,10 @@
           "curr_shares": 27138.0,
           "curr_lots": 27.14,
           "diff_lots": 0.0,
-          "weight": 4.3,
+          "weight": 4.41,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.67
+          "market_value_bn": 3.74
         },
         {
           "code": "FTNT US",
@@ -136808,10 +136808,10 @@
           "curr_shares": 64663.0,
           "curr_lots": 64.66,
           "diff_lots": 0.0,
-          "weight": 4.22,
+          "weight": 4.34,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.6
+          "market_value_bn": 3.68
         },
         {
           "code": "STX US",
@@ -136819,10 +136819,10 @@
           "curr_shares": 20654.0,
           "curr_lots": 20.65,
           "diff_lots": 0.0,
-          "weight": 4.21,
+          "weight": 4.12,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.59
+          "market_value_bn": 3.5
         },
         {
           "code": "CRWD US",
@@ -136830,10 +136830,10 @@
           "curr_shares": 45209.0,
           "curr_lots": 45.21,
           "diff_lots": 0.0,
-          "weight": 3.99,
+          "weight": 4.09,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 3.4
+          "market_value_bn": 3.47
         },
         {
           "code": "WDC US",
@@ -136844,7 +136844,7 @@
           "weight": 3.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.79
+          "market_value_bn": 2.78
         },
         {
           "code": "2330",
@@ -136852,10 +136852,10 @@
           "curr_shares": 132000.0,
           "curr_lots": 132.0,
           "diff_lots": 0.0,
-          "weight": 3.17,
+          "weight": 3.11,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.71
+          "market_value_bn": 2.64
         },
         {
           "code": "ANET US",
@@ -136863,10 +136863,10 @@
           "curr_shares": 41873.0,
           "curr_lots": 41.87,
           "diff_lots": 0.0,
-          "weight": 3.07,
+          "weight": 3.12,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.62
+          "market_value_bn": 2.64
         },
         {
           "code": "ABBV US",
@@ -136874,21 +136874,10 @@
           "curr_shares": 27170.0,
           "curr_lots": 27.17,
           "diff_lots": 0.0,
-          "weight": 3.02,
+          "weight": 2.98,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.57
-        },
-        {
-          "code": "NVDA US",
-          "name": "輝達公司",
-          "curr_shares": 58576.0,
-          "curr_lots": 58.58,
-          "diff_lots": 0.0,
-          "weight": 2.81,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.39
+          "market_value_bn": 2.53
         },
         {
           "code": "GOOGL US",
@@ -136896,10 +136885,21 @@
           "curr_shares": 26903.0,
           "curr_lots": 26.9,
           "diff_lots": 0.0,
-          "weight": 2.78,
+          "weight": 2.76,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.37
+          "market_value_bn": 2.34
+        },
+        {
+          "code": "NVDA US",
+          "name": "輝達公司",
+          "curr_shares": 58576.0,
+          "curr_lots": 58.58,
+          "diff_lots": 0.0,
+          "weight": 2.73,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.31
         },
         {
           "code": "CRL US",
@@ -136907,21 +136907,10 @@
           "curr_shares": 21222.0,
           "curr_lots": 21.22,
           "diff_lots": 0.0,
-          "weight": 2.65,
+          "weight": 2.66,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 2.26
-        },
-        {
-          "code": "SNDK US",
-          "name": "晟碟公司（德拉瓦州）",
-          "curr_shares": 76710.0,
-          "curr_lots": 76.71,
-          "diff_lots": 0.0,
-          "weight": 2.56,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.19
         },
         {
           "code": "CSCO US",
@@ -136929,10 +136918,10 @@
           "curr_shares": 55328.0,
           "curr_lots": 55.33,
           "diff_lots": 0.0,
-          "weight": 2.55,
+          "weight": 2.56,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.18
+          "market_value_bn": 2.17
         },
         {
           "code": "PANW US",
@@ -136940,10 +136929,21 @@
           "curr_shares": 14427.0,
           "curr_lots": 14.43,
           "diff_lots": 0.0,
-          "weight": 2.41,
+          "weight": 2.48,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.05
+          "market_value_bn": 2.1
+        },
+        {
+          "code": "SNDK US",
+          "name": "晟碟公司（德拉瓦州）",
+          "curr_shares": 76710.0,
+          "curr_lots": 76.71,
+          "diff_lots": 0.0,
+          "weight": 2.47,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.09
         },
         {
           "code": "009150 KS",
@@ -136951,10 +136951,10 @@
           "curr_shares": 8900.0,
           "curr_lots": 8.9,
           "diff_lots": 0.0,
-          "weight": 2.39,
+          "weight": 2.36,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 2.04
+          "market_value_bn": 2.0
         },
         {
           "code": "SPCX US",
@@ -136962,21 +136962,10 @@
           "curr_shares": 38822.0,
           "curr_lots": 38.82,
           "diff_lots": 0.0,
-          "weight": 2.21,
+          "weight": 2.26,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.89
-        },
-        {
-          "code": "AMAT US",
-          "name": "應用材料",
-          "curr_shares": 18332.0,
-          "curr_lots": 18.33,
-          "diff_lots": 0.0,
-          "weight": 2.11,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.8
+          "market_value_bn": 1.92
         },
         {
           "code": "SN US",
@@ -136984,10 +136973,10 @@
           "curr_shares": 22618.0,
           "curr_lots": 22.62,
           "diff_lots": 0.0,
-          "weight": 2.1,
+          "weight": 2.15,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.79
+          "market_value_bn": 1.82
         },
         {
           "code": "PLTR US",
@@ -136995,10 +136984,21 @@
           "curr_shares": 29990.0,
           "curr_lots": 29.99,
           "diff_lots": 0.0,
-          "weight": 2.05,
+          "weight": 2.09,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.74
+          "market_value_bn": 1.77
+        },
+        {
+          "code": "AMAT US",
+          "name": "應用材料",
+          "curr_shares": 18332.0,
+          "curr_lots": 18.33,
+          "diff_lots": 0.0,
+          "weight": 2.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.76
         },
         {
           "code": "DELL US",
@@ -137006,7 +137006,7 @@
           "curr_shares": 17000.0,
           "curr_lots": 17.0,
           "diff_lots": 0.0,
-          "weight": 1.97,
+          "weight": 1.98,
           "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 1.68
@@ -137017,10 +137017,10 @@
           "curr_shares": 91816.0,
           "curr_lots": 91.82,
           "diff_lots": 0.0,
-          "weight": 1.85,
+          "weight": 1.84,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.57
+          "market_value_bn": 1.56
         },
         {
           "code": "TXN US",
@@ -137031,7 +137031,7 @@
           "weight": 1.8,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.54
+          "market_value_bn": 1.53
         },
         {
           "code": "LRCX US",
@@ -137039,10 +137039,10 @@
           "curr_shares": 26011.0,
           "curr_lots": 26.01,
           "diff_lots": 0.0,
-          "weight": 1.76,
+          "weight": 1.74,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.5
+          "market_value_bn": 1.48
         },
         {
           "code": "AVGO US",
@@ -137050,10 +137050,10 @@
           "curr_shares": 11017.0,
           "curr_lots": 11.02,
           "diff_lots": 0.0,
-          "weight": 1.49,
+          "weight": 1.51,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.27
+          "market_value_bn": 1.28
         },
         {
           "code": "APH US",
@@ -137061,21 +137061,10 @@
           "curr_shares": 52516.0,
           "curr_lots": 52.52,
           "diff_lots": 0.0,
-          "weight": 1.48,
+          "weight": 1.44,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.26
-        },
-        {
-          "code": "GE US",
-          "name": "奇異公司",
-          "curr_shares": 10935.0,
-          "curr_lots": 10.94,
-          "diff_lots": 0.0,
-          "weight": 1.43,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.22
+          "market_value_bn": 1.23
         },
         {
           "code": "MSFT US",
@@ -137083,10 +137072,21 @@
           "curr_shares": 8630.0,
           "curr_lots": 8.63,
           "diff_lots": 0.0,
-          "weight": 1.43,
+          "weight": 1.42,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.22
+          "market_value_bn": 1.21
+        },
+        {
+          "code": "GE US",
+          "name": "奇異公司",
+          "curr_shares": 10935.0,
+          "curr_lots": 10.94,
+          "diff_lots": 0.0,
+          "weight": 1.41,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.19
         },
         {
           "code": "HWM US",
@@ -137094,10 +137094,10 @@
           "curr_shares": 15147.0,
           "curr_lots": 15.15,
           "diff_lots": 0.0,
-          "weight": 1.4,
+          "weight": 1.39,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.19
+          "market_value_bn": 1.18
         },
         {
           "code": "KLAC US",
@@ -137105,10 +137105,10 @@
           "curr_shares": 24570.0,
           "curr_lots": 24.57,
           "diff_lots": 0.0,
-          "weight": 1.29,
+          "weight": 1.27,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.1
+          "market_value_bn": 1.08
         },
         {
           "code": "U US",
@@ -137116,10 +137116,10 @@
           "curr_shares": 66793.0,
           "curr_lots": 66.79,
           "diff_lots": 0.0,
-          "weight": 1.29,
+          "weight": 1.25,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 1.1
+          "market_value_bn": 1.06
         },
         {
           "code": "MRVL US",
@@ -137127,10 +137127,10 @@
           "curr_shares": 20339.0,
           "curr_lots": 20.34,
           "diff_lots": 0.0,
-          "weight": 1.16,
+          "weight": 1.19,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.99
+          "market_value_bn": 1.01
         },
         {
           "code": "LMT US",
@@ -137138,10 +137138,10 @@
           "curr_shares": 4854.0,
           "curr_lots": 4.85,
           "diff_lots": 0.0,
-          "weight": 1.15,
+          "weight": 1.12,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.98
+          "market_value_bn": 0.95
         },
         {
           "code": "ADI US",
@@ -137152,7 +137152,7 @@
           "weight": 1.09,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.93
+          "market_value_bn": 0.92
         },
         {
           "code": "FROG US",
@@ -137160,10 +137160,10 @@
           "curr_shares": 26000.0,
           "curr_lots": 26.0,
           "diff_lots": 0.0,
-          "weight": 1.05,
+          "weight": 1.08,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.9
+          "market_value_bn": 0.92
         },
         {
           "code": "NET US",
@@ -137171,10 +137171,10 @@
           "curr_shares": 8000.0,
           "curr_lots": 8.0,
           "diff_lots": 0.0,
-          "weight": 0.97,
+          "weight": 1.07,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.82
+          "market_value_bn": 0.91
         },
         {
           "code": "CDNS US",
@@ -137185,7 +137185,7 @@
           "weight": 0.93,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.8
+          "market_value_bn": 0.79
         },
         {
           "code": "DDOG US",
@@ -137193,10 +137193,10 @@
           "curr_shares": 11884.0,
           "curr_lots": 11.88,
           "diff_lots": 0.0,
-          "weight": 0.81,
+          "weight": 0.87,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.69
+          "market_value_bn": 0.74
         },
         {
           "code": "VRT US",
@@ -137210,15 +137210,26 @@
           "market_value_bn": 0.68
         },
         {
+          "code": "SHOP US",
+          "name": "SHOPIFY INC - CLASS A",
+          "curr_shares": 11000.0,
+          "curr_lots": 11.0,
+          "diff_lots": 11.0,
+          "weight": 0.72,
+          "action": "NEW",
+          "est_trade_bn": 0.61,
+          "market_value_bn": 0.61
+        },
+        {
           "code": "ARM US",
           "name": "安謀控股公開有限公司",
           "curr_shares": 10410.0,
           "curr_lots": 10.41,
           "diff_lots": 0.0,
-          "weight": 0.61,
+          "weight": 0.64,
           "action": "HOLD",
           "est_trade_bn": 0.0,
-          "market_value_bn": 0.52
+          "market_value_bn": 0.54
         },
         {
           "code": "6787 JP",
@@ -346650,7 +346661,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 132.0,
         "diff_lots": 0.0,
-        "market_value_bn": 2.71
+        "market_value_bn": 2.64
       },
       {
         "etf_code": "00999A",
@@ -373390,7 +373401,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 41.77,
         "diff_lots": 0.0,
-        "market_value_bn": 4.59
+        "market_value_bn": 4.54
       },
       {
         "etf_code": "00402A",
@@ -373532,7 +373543,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 8.63,
         "diff_lots": 0.0,
-        "market_value_bn": 1.22
+        "market_value_bn": 1.21
       },
       {
         "etf_code": "00402A",
@@ -373702,7 +373713,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 58.58,
         "diff_lots": 0.0,
-        "market_value_bn": 2.39
+        "market_value_bn": 2.31
       },
       {
         "etf_code": "00412A",
@@ -374021,7 +374032,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 19.2,
         "diff_lots": 0.0,
-        "market_value_bn": 4.7
+        "market_value_bn": 4.73
       },
       {
         "etf_code": "00402A",
@@ -374412,7 +374423,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 27.14,
         "diff_lots": 0.0,
-        "market_value_bn": 3.67
+        "market_value_bn": 3.74
       },
       {
         "etf_code": "00412A",
@@ -374575,7 +374586,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 38.82,
         "diff_lots": 0.0,
-        "market_value_bn": 1.89
+        "market_value_bn": 1.92
       },
       {
         "etf_code": "00910",
@@ -374668,7 +374679,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 11.02,
         "diff_lots": 0.0,
-        "market_value_bn": 1.27
+        "market_value_bn": 1.28
       },
       {
         "etf_code": "00412A",
@@ -374889,7 +374900,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 26.9,
         "diff_lots": 0.0,
-        "market_value_bn": 2.37
+        "market_value_bn": 2.34
       },
       {
         "etf_code": "00402A",
@@ -375138,7 +375149,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 55.33,
         "diff_lots": 0.0,
-        "market_value_bn": 2.18
+        "market_value_bn": 2.17
       },
       {
         "etf_code": "009815",
@@ -375282,7 +375293,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 29.99,
         "diff_lots": 0.0,
-        "market_value_bn": 1.74
+        "market_value_bn": 1.77
       },
       {
         "etf_code": "00402A",
@@ -375438,7 +375449,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 14.43,
         "diff_lots": 0.0,
-        "market_value_bn": 2.05
+        "market_value_bn": 2.1
       },
       {
         "etf_code": "00402A",
@@ -375552,7 +375563,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 91.82,
         "diff_lots": 0.0,
-        "market_value_bn": 1.57
+        "market_value_bn": 1.56
       },
       {
         "etf_code": "00412A",
@@ -375831,7 +375842,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 45.21,
         "diff_lots": 0.0,
-        "market_value_bn": 3.4
+        "market_value_bn": 3.47
       },
       {
         "etf_code": "00402A",
@@ -375966,7 +375977,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 17.77,
         "diff_lots": 0.0,
-        "market_value_bn": 1.54
+        "market_value_bn": 1.53
       },
       {
         "etf_code": "00412A",
@@ -376094,7 +376105,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 18.33,
         "diff_lots": 0.0,
-        "market_value_bn": 1.8
+        "market_value_bn": 1.76
       },
       {
         "etf_code": "009815",
@@ -376238,7 +376249,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 26.01,
         "diff_lots": 0.0,
-        "market_value_bn": 1.5
+        "market_value_bn": 1.48
       },
       {
         "etf_code": "00402A",
@@ -376325,6 +376336,13 @@
         "lots": 19.0,
         "diff_lots": 19.0,
         "market_value_bn": 1.06
+      },
+      {
+        "etf_code": "00997A",
+        "etf_name": "主動群益美國增長",
+        "lots": 11.0,
+        "diff_lots": 11.0,
+        "market_value_bn": 0.61
       },
       {
         "etf_code": "00402A",
@@ -376491,7 +376509,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 24.57,
         "diff_lots": 0.0,
-        "market_value_bn": 1.1
+        "market_value_bn": 1.08
       },
       {
         "etf_code": "00402A",
@@ -376614,7 +376632,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 8.61,
         "diff_lots": 0.0,
-        "market_value_bn": 0.93
+        "market_value_bn": 0.92
       },
       {
         "etf_code": "00402A",
@@ -376981,7 +376999,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 20.34,
         "diff_lots": 0.0,
-        "market_value_bn": 0.99
+        "market_value_bn": 1.01
       },
       {
         "etf_code": "00412A",
@@ -377081,7 +377099,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 64.66,
         "diff_lots": 0.0,
-        "market_value_bn": 3.6
+        "market_value_bn": 3.68
       },
       {
         "etf_code": "009824",
@@ -377292,7 +377310,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 20.65,
         "diff_lots": 0.0,
-        "market_value_bn": 3.59
+        "market_value_bn": 3.5
       },
       {
         "etf_code": "00402A",
@@ -377357,7 +377375,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 26.75,
         "diff_lots": 0.0,
-        "market_value_bn": 2.79
+        "market_value_bn": 2.78
       },
       {
         "etf_code": "009824",
@@ -377603,7 +377621,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 76.71,
         "diff_lots": 0.0,
-        "market_value_bn": 2.19
+        "market_value_bn": 2.09
       },
       {
         "etf_code": "009824",
@@ -378039,7 +378057,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 7.87,
         "diff_lots": 0.0,
-        "market_value_bn": 0.8
+        "market_value_bn": 0.79
       },
       {
         "etf_code": "00402A",
@@ -378547,7 +378565,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 10.41,
         "diff_lots": 0.0,
-        "market_value_bn": 0.52
+        "market_value_bn": 0.54
       },
       {
         "etf_code": "00402A",
@@ -378707,7 +378725,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 11.88,
         "diff_lots": 0.0,
-        "market_value_bn": 0.69
+        "market_value_bn": 0.74
       },
       {
         "etf_code": "009824",
@@ -436787,7 +436805,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 8.0,
         "diff_lots": 0.0,
-        "market_value_bn": 0.82
+        "market_value_bn": 0.91
       },
       {
         "etf_code": "009819",
@@ -448544,7 +448562,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 41.87,
         "diff_lots": 0.0,
-        "market_value_bn": 2.62
+        "market_value_bn": 2.64
       },
       {
         "etf_code": "00402A",
@@ -448623,7 +448641,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 27.17,
         "diff_lots": 0.0,
-        "market_value_bn": 2.57
+        "market_value_bn": 2.53
       },
       {
         "etf_code": "00858",
@@ -448667,7 +448685,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 10.94,
         "diff_lots": 0.0,
-        "market_value_bn": 1.22
+        "market_value_bn": 1.19
       },
       {
         "etf_code": "00858",
@@ -448718,7 +448736,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 52.52,
         "diff_lots": 0.0,
-        "market_value_bn": 1.26
+        "market_value_bn": 1.23
       },
       {
         "etf_code": "00858",
@@ -449330,7 +449348,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 15.15,
         "diff_lots": 0.0,
-        "market_value_bn": 1.19
+        "market_value_bn": 1.18
       },
       {
         "etf_code": "00858",
@@ -460030,7 +460048,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 26.0,
         "diff_lots": 0.0,
-        "market_value_bn": 0.9
+        "market_value_bn": 0.92
       },
       {
         "etf_code": "009831",
@@ -460263,7 +460281,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 66.79,
         "diff_lots": 0.0,
-        "market_value_bn": 1.1
+        "market_value_bn": 1.06
       },
       {
         "etf_code": "009831",
@@ -460286,7 +460304,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 22.62,
         "diff_lots": 0.0,
-        "market_value_bn": 1.79
+        "market_value_bn": 1.82
       },
       {
         "etf_code": "009823",
@@ -478778,7 +478796,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 8.9,
         "diff_lots": 0.0,
-        "market_value_bn": 2.04
+        "market_value_bn": 2.0
       },
       {
         "etf_code": "009829",
@@ -478859,7 +478877,7 @@
         "etf_name": "主動群益美國增長",
         "lots": 4.85,
         "diff_lots": 0.0,
-        "market_value_bn": 0.98
+        "market_value_bn": 0.95
       },
       {
         "etf_code": "00858",
@@ -567740,15 +567758,15 @@
     ]
   },
   "issuer_health": {
-    "checked_at": "2026-12-15 21:11:23",
-    "market_date": "2026-12-16",
+    "checked_at": "2026-12-17 01:34:11",
+    "market_date": "2026-12-17",
     "overall": "warn",
     "alert_count": 0,
     "issuers": [
       {
         "issuer": "元大投信",
         "etf_count": 54,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567756,7 +567774,7 @@
       {
         "issuer": "國泰投信",
         "etf_count": 41,
-        "latest_date": "2026-12-14",
+        "latest_date": "2026-12-15",
         "lag_days": 2,
         "status": "ok",
         "note": "正常"
@@ -567764,7 +567782,7 @@
       {
         "issuer": "群益投信",
         "etf_count": 28,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567772,15 +567790,15 @@
       {
         "issuer": "富邦投信",
         "etf_count": 50,
-        "latest_date": "2026-12-15",
-        "lag_days": 1,
+        "latest_date": "2026-12-17",
+        "lag_days": 0,
         "status": "ok",
         "note": "正常"
       },
       {
         "issuer": "統一投信",
         "etf_count": 11,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567788,7 +567806,7 @@
       {
         "issuer": "凱基投信",
         "etf_count": 18,
-        "latest_date": "2026-12-16",
+        "latest_date": "2026-12-17",
         "lag_days": 0,
         "status": "ok",
         "note": "正常"
@@ -567796,7 +567814,7 @@
       {
         "issuer": "中信投信",
         "etf_count": 36,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567804,7 +567822,7 @@
       {
         "issuer": "大華銀投信",
         "etf_count": 6,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567812,15 +567830,15 @@
       {
         "issuer": "復華投信",
         "etf_count": 22,
-        "latest_date": "2026-12-14",
-        "lag_days": 2,
+        "latest_date": "2026-12-16",
+        "lag_days": 1,
         "status": "ok",
         "note": "正常"
       },
       {
         "issuer": "野村投信",
         "etf_count": 13,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567828,7 +567846,7 @@
       {
         "issuer": "台新投信",
         "etf_count": 22,
-        "latest_date": "2026-12-16",
+        "latest_date": "2026-12-17",
         "lag_days": 0,
         "status": "ok",
         "note": "正常"
@@ -567836,7 +567854,7 @@
       {
         "issuer": "永豐投信",
         "etf_count": 13,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567844,7 +567862,7 @@
       {
         "issuer": "第一金投信",
         "etf_count": 6,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567852,7 +567870,7 @@
       {
         "issuer": "聯博投信",
         "etf_count": 5,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567860,7 +567878,7 @@
       {
         "issuer": "貝萊德投信",
         "etf_count": 6,
-        "latest_date": "2026-12-11",
+        "latest_date": "2026-12-14",
         "lag_days": 3,
         "status": "warn",
         "note": "稍有延遲（落後 3 個工作日）"
@@ -567868,7 +567886,7 @@
       {
         "issuer": "富蘭克林華美投信",
         "etf_count": 6,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567876,7 +567894,7 @@
       {
         "issuer": "安聯投信",
         "etf_count": 4,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567884,7 +567902,7 @@
       {
         "issuer": "玉山投信",
         "etf_count": 5,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567892,7 +567910,7 @@
       {
         "issuer": "兆豐投信",
         "etf_count": 10,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567900,7 +567918,7 @@
       {
         "issuer": "摩根投信",
         "etf_count": 4,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567908,7 +567926,7 @@
       {
         "issuer": "聯邦投信",
         "etf_count": 2,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
@@ -567916,7 +567934,7 @@
       {
         "issuer": "街口投信",
         "etf_count": 4,
-        "latest_date": "2026-12-14",
+        "latest_date": "2026-12-15",
         "lag_days": 2,
         "status": "ok",
         "note": "正常"
@@ -567924,15 +567942,23 @@
       {
         "issuer": "華南永昌投信",
         "etf_count": 3,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
+        "status": "ok",
+        "note": "正常"
+      },
+      {
+        "issuer": "東方匯理投信",
+        "etf_count": 1,
+        "latest_date": "2026-12-15",
+        "lag_days": 2,
         "status": "ok",
         "note": "正常"
       },
       {
         "issuer": "施羅德投信",
         "etf_count": 1,
-        "latest_date": "2026-12-15",
+        "latest_date": "2026-12-16",
         "lag_days": 1,
         "status": "ok",
         "note": "正常"
