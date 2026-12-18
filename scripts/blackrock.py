@@ -1,9 +1,11 @@
 # -*- coding: utf-8 -*-
 """
 貝萊德投信 (BlackRock iShares) ETF 成分股爬蟲模組
-自動從官網 /tw/ishares 探索全部台灣 ETF，並抓取各產品頁規模與 tab=all JSON 完整持股。
+自動從官網 /tw/ishares 與 /tw/products/products-list 探索全部台灣 ETF，
+並抓取各產品頁規模與 tab=all JSON 完整持股。
 """
 
+import json
 import re
 import time
 from typing import Any
@@ -15,12 +17,13 @@ ISSUER_NAME = "貝萊德投信"
 
 BASE_URL = "https://www.blackrock.com"
 HUB_URL = f"{BASE_URL}/tw/ishares"
+PRODUCTS_LIST_URL = f"{BASE_URL}/tw/products/products-list"
 
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
         "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
+        "Chrome/131.0.0.0 Safari/537.36"
     ),
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
     "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
@@ -45,9 +48,7 @@ def _to_float(val: Any) -> float:
 
 
 def _clean_etf_name(raw_title: str, etf_code: str) -> str:
-    # 去掉右側 "| 009813" 或 "- BlackRock"
     name = raw_title.split("|")[0].split(" - ")[0].strip()
-    # 去掉括號內的配息警語
     name = re.sub(r"[\(（][^\)）]*(?:配息|收益平準金|本金)[^\)）]*[\)）]", "", name)
     name = re.sub(r"\s+", " ", name).strip()
     return name or etf_code
@@ -62,9 +63,6 @@ def _is_cash_row(code: str, name: str, sector: str) -> bool:
     if code.strip().upper() in {"TWD", "USD", "EUR", "JPY", "CASH", "XTSLA"} and "cash" in combined:
         return True
     return False
-
-
-PRODUCTS_LIST_URL = f"{BASE_URL}/tw/products/products-list"
 
 
 def _discover_product_urls(session: requests.Session) -> list[tuple[str, str]]:
@@ -92,6 +90,7 @@ def _discover_product_urls(session: requests.Session) -> list[tuple[str, str]]:
                 by_id[pid] = f"{BASE_URL}{path}"
 
     return list(by_id.items())
+
 
 def _fetch_single_etf(
     session: requests.Session, pid: str, prod_url: str
@@ -133,7 +132,7 @@ def _fetch_single_etf(
 
     aum_bn = round(aum_twd / 1e8, 4) if aum_twd > 0 else 0.0
 
-    # 3. 抓取全部持股 JSON API
+    # 3. 抓取全部持股 JSON API（使用 utf-8-sig 去除 BOM）
     m_ajax = re.search(r'(/tw/products/\d+/fund/\d+\.ajax\?tab=all&fileType=json)', html)
     ajax_path = m_ajax.group(1) if m_ajax else f"/tw/products/{pid}/fund/1480664180144.ajax?tab=all&fileType=json"
 
@@ -143,7 +142,7 @@ def _fetch_single_etf(
         timeout=45,
     )
     rj.raise_for_status()
-    payload = rj.json()
+    payload = json.loads(rj.content.decode("utf-8-sig"))
     rows = payload.get("aaData", []) if isinstance(payload, dict) else []
 
     holdings: dict[str, dict[str, Any]] = {}
@@ -164,7 +163,6 @@ def _fetch_single_etf(
         if shares == 0.0 and weight == 0.0:
             continue
 
-        # 清理台股可能附帶的 TT/TW 後綴
         m_tw = re.match(r"^(\d{4,6}[A-Za-z]?)\s+(?:TT|TW)$", code, re.IGNORECASE)
         if m_tw:
             code = m_tw.group(1).upper()
