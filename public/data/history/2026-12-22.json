@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-22",
-  "updated_at": "2026-12-22 05:20:00",
+  "updated_at": "2026-12-22 06:04:32",
   "available_dates": [
     "2026-12-22",
     "2026-12-21",
@@ -160567,6 +160567,588 @@
       }
     },
     {
+      "etf_code": "00998A",
+      "etf_name": "主動復華金融股息",
+      "issuer": "復華投信",
+      "category": "active",
+      "data_date": "2026-12-18",
+      "aum_bn": 64.24,
+      "summary": {
+        "net_trade_bn": 0.12,
+        "buy_bn": 0.49,
+        "sell_bn": 0.37,
+        "counts": {
+          "NEW": 0,
+          "BUY": 1,
+          "SELL": 2,
+          "EXIT": 0
+        }
+      },
+      "holdings": [
+        {
+          "code": "UCG IM",
+          "name": "裕信銀行",
+          "curr_shares": 180000.0,
+          "curr_lots": 180.0,
+          "diff_lots": 0.0,
+          "weight": 7.888,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 5.07
+        },
+        {
+          "code": "TPEIR GA",
+          "name": "Piraeus Bank SA",
+          "curr_shares": 950000.0,
+          "curr_lots": 950.0,
+          "diff_lots": 150.0,
+          "weight": 4.814,
+          "action": "BUY",
+          "est_trade_bn": 0.49,
+          "market_value_bn": 3.09
+        },
+        {
+          "code": "BAMI IM",
+          "name": "BPM銀行股份公司",
+          "curr_shares": 600000.0,
+          "curr_lots": 600.0,
+          "diff_lots": 0.0,
+          "weight": 4.585,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.95
+        },
+        {
+          "code": "ARR US",
+          "name": "亞幕住宅不動產投資信託公司",
+          "curr_shares": 750000.0,
+          "curr_lots": 750.0,
+          "diff_lots": 0.0,
+          "weight": 4.538,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.92
+        },
+        {
+          "code": "ISP IM",
+          "name": "聯合聖保羅銀行",
+          "curr_shares": 1450000.0,
+          "curr_lots": 1450.0,
+          "diff_lots": 0.0,
+          "weight": 4.501,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.89
+        },
+        {
+          "code": "REM US",
+          "name": "iShares安碩房地產抵押貸款上",
+          "curr_shares": 560000.0,
+          "curr_lots": 560.0,
+          "diff_lots": 0.0,
+          "weight": 4.431,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.85
+        },
+        {
+          "code": "ADM LN",
+          "name": "Admiral集團公開有限公司",
+          "curr_shares": 140000.0,
+          "curr_lots": 140.0,
+          "diff_lots": 0.0,
+          "weight": 3.806,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.45
+        },
+        {
+          "code": "AGS BB",
+          "name": "Ageas",
+          "curr_shares": 90000.0,
+          "curr_lots": 90.0,
+          "diff_lots": 0.0,
+          "weight": 3.712,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.38
+        },
+        {
+          "code": "EUROB GA",
+          "name": "Eurobank SA",
+          "curr_shares": 1400000.0,
+          "curr_lots": 1400.0,
+          "diff_lots": 0.0,
+          "weight": 3.621,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.33
+        },
+        {
+          "code": "AV/ LN",
+          "name": "英傑華保險",
+          "curr_shares": 730000.0,
+          "curr_lots": 730.0,
+          "diff_lots": 0.0,
+          "weight": 3.561,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.29
+        },
+        {
+          "code": "BOCHGR GA",
+          "name": "賽普勒斯銀行控股公開有限公司",
+          "curr_shares": 610000.0,
+          "curr_lots": 610.0,
+          "diff_lots": 0.0,
+          "weight": 3.432,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 2.2
+        },
+        {
+          "code": "AGN NA",
+          "name": "荷蘭保險公司",
+          "curr_shares": 680000.0,
+          "curr_lots": 680.0,
+          "diff_lots": 0.0,
+          "weight": 2.924,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.88
+        },
+        {
+          "code": "HSX LN",
+          "name": "Hiscox有限公司",
+          "curr_shares": 200000.0,
+          "curr_lots": 200.0,
+          "diff_lots": 0.0,
+          "weight": 2.753,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.77
+        },
+        {
+          "code": "ENX FP",
+          "name": "泛歐交易所",
+          "curr_shares": 25000.0,
+          "curr_lots": 25.0,
+          "diff_lots": 0.0,
+          "weight": 2.397,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.54
+        },
+        {
+          "code": "JPM US",
+          "name": "摩根大通銀行",
+          "curr_shares": 15000.0,
+          "curr_lots": 15.0,
+          "diff_lots": 0.0,
+          "weight": 2.354,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.51
+        },
+        {
+          "code": "BLK US",
+          "name": "貝萊德公司",
+          "curr_shares": 4000.0,
+          "curr_lots": 4.0,
+          "diff_lots": 0.0,
+          "weight": 2.283,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.47
+        },
+        {
+          "code": "V US",
+          "name": "威士卡",
+          "curr_shares": 10000.0,
+          "curr_lots": 10.0,
+          "diff_lots": 0.0,
+          "weight": 2.209,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.42
+        },
+        {
+          "code": "ALPHA GA",
+          "name": "Alpha Bank SA",
+          "curr_shares": 900000.0,
+          "curr_lots": 900.0,
+          "diff_lots": -100.0,
+          "weight": 2.049,
+          "action": "SELL",
+          "est_trade_bn": -0.15,
+          "market_value_bn": 1.32
+        },
+        {
+          "code": "ETE GA",
+          "name": "希臘國家銀行",
+          "curr_shares": 200000.0,
+          "curr_lots": 200.0,
+          "diff_lots": -40.0,
+          "weight": 1.724,
+          "action": "SELL",
+          "est_trade_bn": -0.22,
+          "market_value_bn": 1.11
+        },
+        {
+          "code": "8725 JP",
+          "name": "MS&AD保險集團控股公司",
+          "curr_shares": 100000.0,
+          "curr_lots": 100.0,
+          "diff_lots": 0.0,
+          "weight": 1.611,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.03
+        },
+        {
+          "code": "ICE US",
+          "name": "洲際交易所",
+          "curr_shares": 17500.0,
+          "curr_lots": 17.5,
+          "diff_lots": 0.0,
+          "weight": 1.592,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 1.02
+        },
+        {
+          "code": "EQH US",
+          "name": "公平控股公司",
+          "curr_shares": 60000.0,
+          "curr_lots": 60.0,
+          "diff_lots": 0.0,
+          "weight": 1.525,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.98
+        },
+        {
+          "code": "8766 JP",
+          "name": "東京海上控股",
+          "curr_shares": 840000.0,
+          "curr_lots": 840.0,
+          "diff_lots": 0.0,
+          "weight": 1.508,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.97
+        },
+        {
+          "code": "TRV US",
+          "name": "旅行者保險公司",
+          "curr_shares": 7600.0,
+          "curr_lots": 7.6,
+          "diff_lots": 0.0,
+          "weight": 1.491,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.96
+        },
+        {
+          "code": "VCTR US",
+          "name": "Victory Capital Holdings Inc",
+          "curr_shares": 25000.0,
+          "curr_lots": 25.0,
+          "diff_lots": 0.0,
+          "weight": 1.435,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.92
+        },
+        {
+          "code": "ALV GY",
+          "name": "安聯集團",
+          "curr_shares": 5400.0,
+          "curr_lots": 5.4,
+          "diff_lots": 0.0,
+          "weight": 1.383,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.89
+        },
+        {
+          "code": "AMUN FP",
+          "name": "東方匯理資產管理有限責任公司",
+          "curr_shares": 25000.0,
+          "curr_lots": 25.0,
+          "diff_lots": 0.0,
+          "weight": 1.343,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.86
+        },
+        {
+          "code": "ASRNL NA",
+          "name": "ASR荷蘭公眾有限公司",
+          "curr_shares": 30000.0,
+          "curr_lots": 30.0,
+          "diff_lots": 0.0,
+          "weight": 1.316,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.85
+        },
+        {
+          "code": "LRE LN",
+          "name": "Lancashire Holdings Ltd",
+          "curr_shares": 300000.0,
+          "curr_lots": 300.0,
+          "diff_lots": 0.0,
+          "weight": 1.322,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.85
+        },
+        {
+          "code": "8411 JP",
+          "name": "瑞穗金融集團",
+          "curr_shares": 50000.0,
+          "curr_lots": 50.0,
+          "diff_lots": 0.0,
+          "weight": 1.177,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.76
+        },
+        {
+          "code": "8630 JP",
+          "name": "損保控股公司",
+          "curr_shares": 52000.0,
+          "curr_lots": 52.0,
+          "diff_lots": 0.0,
+          "weight": 1.149,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.74
+        },
+        {
+          "code": "NDAQ US",
+          "name": "那斯達克有限公司",
+          "curr_shares": 20000.0,
+          "curr_lots": 20.0,
+          "diff_lots": 0.0,
+          "weight": 1.158,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.74
+        },
+        {
+          "code": "SDLF LN",
+          "name": "標準人壽公開有限公司",
+          "curr_shares": 200000.0,
+          "curr_lots": 200.0,
+          "diff_lots": 0.0,
+          "weight": 1.119,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.72
+        },
+        {
+          "code": "UNI IM",
+          "name": "Unipol保險股份公司",
+          "curr_shares": 70160.0,
+          "curr_lots": 70.16,
+          "diff_lots": 0.0,
+          "weight": 1.065,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.68
+        },
+        {
+          "code": "8309 JP",
+          "name": "三井住友信託集團公司",
+          "curr_shares": 200000.0,
+          "curr_lots": 200.0,
+          "diff_lots": 0.0,
+          "weight": 1.034,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.66
+        },
+        {
+          "code": "ABN NA",
+          "name": "荷蘭銀行公眾有限公司",
+          "curr_shares": 50000.0,
+          "curr_lots": 50.0,
+          "diff_lots": 0.0,
+          "weight": 1.024,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.66
+        },
+        {
+          "code": "BNY US",
+          "name": "紐約梅隆銀行",
+          "curr_shares": 14000.0,
+          "curr_lots": 14.0,
+          "diff_lots": 0.0,
+          "weight": 1.015,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.65
+        },
+        {
+          "code": "CBOE US",
+          "name": "芝加哥選擇權交易所全球市場公",
+          "curr_shares": 5200.0,
+          "curr_lots": 5.2,
+          "diff_lots": 0.0,
+          "weight": 0.994,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.64
+        },
+        {
+          "code": "NLY US",
+          "name": "安納利資本管理公司",
+          "curr_shares": 110000.0,
+          "curr_lots": 110.0,
+          "diff_lots": 0.0,
+          "weight": 0.994,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.64
+        },
+        {
+          "code": "CS FP",
+          "name": "安盛有限責任公司",
+          "curr_shares": 38000.0,
+          "curr_lots": 38.0,
+          "diff_lots": 0.0,
+          "weight": 0.988,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.63
+        },
+        {
+          "code": "G IM",
+          "name": "忠意保險股份公司",
+          "curr_shares": 40000.0,
+          "curr_lots": 40.0,
+          "diff_lots": 0.0,
+          "weight": 0.987,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.63
+        },
+        {
+          "code": "GLE FP",
+          "name": "法國興業銀行股份有限公司",
+          "curr_shares": 26000.0,
+          "curr_lots": 26.0,
+          "diff_lots": 0.0,
+          "weight": 0.969,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.62
+        },
+        {
+          "code": "8750 JP",
+          "name": "第一生命集團公司",
+          "curr_shares": 130000.0,
+          "curr_lots": 130.0,
+          "diff_lots": 0.0,
+          "weight": 0.714,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.46
+        },
+        {
+          "code": "CHYM US",
+          "name": "Chime Financial Inc",
+          "curr_shares": 20000.0,
+          "curr_lots": 20.0,
+          "diff_lots": 0.0,
+          "weight": 0.351,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.23
+        },
+        {
+          "code": "2882",
+          "name": "國泰金",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
+          "code": "7167 JP",
+          "name": "7167 JP",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
+          "code": "8331 JP",
+          "name": "8331 JP",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
+          "code": "BAC/PM PERP",
+          "name": "BAC/PM PERP",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
+          "code": "DBS SP",
+          "name": "DBS SP",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        },
+        {
+          "code": "STAN LN",
+          "name": "STAN LN",
+          "curr_shares": 0.0,
+          "curr_lots": 0.0,
+          "diff_lots": 0.0,
+          "weight": 0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
+          "market_value_bn": 0.0
+        }
+      ],
+      "nav": {
+        "market_price": 15.04,
+        "est_nav": 15.07,
+        "prev_nav": 15.09,
+        "premium_discount_pct": -0.2,
+        "issued_units": 425609000.0,
+        "units_diff": 3000000.0,
+        "nav_date": "2026-12-21",
+        "nav_time": "16:59:59",
+        "market_region": "歐美"
+      }
+    },
+    {
       "etf_code": "0055",
       "etf_name": "元大台灣ETF傘型證券投資信託基金之金融",
       "issuer": "元大投信",
@@ -161277,588 +161859,6 @@
         "nav_date": "2026-12-21",
         "nav_time": "17:00:00",
         "market_region": "全球"
-      }
-    },
-    {
-      "etf_code": "00998A",
-      "etf_name": "主動復華金融股息",
-      "issuer": "復華投信",
-      "category": "active",
-      "data_date": "2026-12-17",
-      "aum_bn": 62.9,
-      "summary": {
-        "net_trade_bn": 1.76,
-        "buy_bn": 4.46,
-        "sell_bn": 2.7,
-        "counts": {
-          "NEW": 2,
-          "BUY": 3,
-          "SELL": 4,
-          "EXIT": 1
-        }
-      },
-      "holdings": [
-        {
-          "code": "UCG IM",
-          "name": "裕信銀行",
-          "curr_shares": 180000.0,
-          "curr_lots": 180.0,
-          "diff_lots": 0.0,
-          "weight": 7.921,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 4.98
-        },
-        {
-          "code": "BAMI IM",
-          "name": "BPM銀行股份公司",
-          "curr_shares": 600000.0,
-          "curr_lots": 600.0,
-          "diff_lots": 0.0,
-          "weight": 4.554,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.86
-        },
-        {
-          "code": "ARR US",
-          "name": "亞幕住宅不動產投資信託公司",
-          "curr_shares": 750000.0,
-          "curr_lots": 750.0,
-          "diff_lots": 0.0,
-          "weight": 4.529,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.85
-        },
-        {
-          "code": "ISP IM",
-          "name": "聯合聖保羅銀行",
-          "curr_shares": 1450000.0,
-          "curr_lots": 1450.0,
-          "diff_lots": 0.0,
-          "weight": 4.52,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.84
-        },
-        {
-          "code": "REM US",
-          "name": "iShares安碩房地產抵押貸款上",
-          "curr_shares": 560000.0,
-          "curr_lots": 560.0,
-          "diff_lots": 0.0,
-          "weight": 4.496,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.83
-        },
-        {
-          "code": "TPEIR GA",
-          "name": "Piraeus Bank SA",
-          "curr_shares": 800000.0,
-          "curr_lots": 800.0,
-          "diff_lots": 450.0,
-          "weight": 4.151,
-          "action": "BUY",
-          "est_trade_bn": 1.47,
-          "market_value_bn": 2.61
-        },
-        {
-          "code": "ADM LN",
-          "name": "Admiral集團公開有限公司",
-          "curr_shares": 140000.0,
-          "curr_lots": 140.0,
-          "diff_lots": 0.0,
-          "weight": 3.799,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.39
-        },
-        {
-          "code": "EUROB GA",
-          "name": "Eurobank SA",
-          "curr_shares": 1400000.0,
-          "curr_lots": 1400.0,
-          "diff_lots": 0.0,
-          "weight": 3.713,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.34
-        },
-        {
-          "code": "AGS BB",
-          "name": "Ageas",
-          "curr_shares": 90000.0,
-          "curr_lots": 90.0,
-          "diff_lots": 0.0,
-          "weight": 3.706,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.33
-        },
-        {
-          "code": "AV/ LN",
-          "name": "英傑華保險",
-          "curr_shares": 730000.0,
-          "curr_lots": 730.0,
-          "diff_lots": 0.0,
-          "weight": 3.575,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.25
-        },
-        {
-          "code": "BOCHGR GA",
-          "name": "賽普勒斯銀行控股公開有限公司",
-          "curr_shares": 610000.0,
-          "curr_lots": 610.0,
-          "diff_lots": 0.0,
-          "weight": 3.515,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 2.21
-        },
-        {
-          "code": "AGN NA",
-          "name": "荷蘭保險公司",
-          "curr_shares": 680000.0,
-          "curr_lots": 680.0,
-          "diff_lots": 0.0,
-          "weight": 2.93,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.84
-        },
-        {
-          "code": "HSX LN",
-          "name": "Hiscox有限公司",
-          "curr_shares": 200000.0,
-          "curr_lots": 200.0,
-          "diff_lots": 123.0,
-          "weight": 2.736,
-          "action": "BUY",
-          "est_trade_bn": 1.06,
-          "market_value_bn": 1.72
-        },
-        {
-          "code": "ENX FP",
-          "name": "泛歐交易所",
-          "curr_shares": 25000.0,
-          "curr_lots": 25.0,
-          "diff_lots": 0.0,
-          "weight": 2.396,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.51
-        },
-        {
-          "code": "JPM US",
-          "name": "摩根大通銀行",
-          "curr_shares": 15000.0,
-          "curr_lots": 15.0,
-          "diff_lots": 0.0,
-          "weight": 2.376,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.49
-        },
-        {
-          "code": "ALPHA GA",
-          "name": "Alpha Bank SA",
-          "curr_shares": 1000000.0,
-          "curr_lots": 1000.0,
-          "diff_lots": -940.0,
-          "weight": 2.333,
-          "action": "SELL",
-          "est_trade_bn": -1.38,
-          "market_value_bn": 1.47
-        },
-        {
-          "code": "BLK US",
-          "name": "貝萊德公司",
-          "curr_shares": 4000.0,
-          "curr_lots": 4.0,
-          "diff_lots": 0.0,
-          "weight": 2.302,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.45
-        },
-        {
-          "code": "V US",
-          "name": "威士卡",
-          "curr_shares": 10000.0,
-          "curr_lots": 10.0,
-          "diff_lots": 0.0,
-          "weight": 2.23,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.4
-        },
-        {
-          "code": "ETE GA",
-          "name": "希臘國家銀行",
-          "curr_shares": 240000.0,
-          "curr_lots": 240.0,
-          "diff_lots": -70.0,
-          "weight": 2.094,
-          "action": "SELL",
-          "est_trade_bn": -0.38,
-          "market_value_bn": 1.32
-        },
-        {
-          "code": "8725 JP",
-          "name": "MS&AD保險集團控股公司",
-          "curr_shares": 100000.0,
-          "curr_lots": 100.0,
-          "diff_lots": 0.0,
-          "weight": 1.606,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.01
-        },
-        {
-          "code": "ICE US",
-          "name": "洲際交易所",
-          "curr_shares": 17500.0,
-          "curr_lots": 17.5,
-          "diff_lots": 0.0,
-          "weight": 1.603,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 1.01
-        },
-        {
-          "code": "EQH US",
-          "name": "公平控股公司",
-          "curr_shares": 60000.0,
-          "curr_lots": 60.0,
-          "diff_lots": 0.0,
-          "weight": 1.546,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.97
-        },
-        {
-          "code": "TRV US",
-          "name": "旅行者保險公司",
-          "curr_shares": 7600.0,
-          "curr_lots": 7.6,
-          "diff_lots": 0.0,
-          "weight": 1.51,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.95
-        },
-        {
-          "code": "8766 JP",
-          "name": "東京海上控股",
-          "curr_shares": 840000.0,
-          "curr_lots": 840.0,
-          "diff_lots": 0.0,
-          "weight": 1.496,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.94
-        },
-        {
-          "code": "VCTR US",
-          "name": "Victory Capital Holdings Inc",
-          "curr_shares": 25000.0,
-          "curr_lots": 25.0,
-          "diff_lots": 0.0,
-          "weight": 1.494,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.94
-        },
-        {
-          "code": "ALV GY",
-          "name": "安聯集團",
-          "curr_shares": 5400.0,
-          "curr_lots": 5.4,
-          "diff_lots": 0.0,
-          "weight": 1.378,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.87
-        },
-        {
-          "code": "AMUN FP",
-          "name": "東方匯理資產管理有限責任公司",
-          "curr_shares": 25000.0,
-          "curr_lots": 25.0,
-          "diff_lots": 0.0,
-          "weight": 1.344,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.85
-        },
-        {
-          "code": "ASRNL NA",
-          "name": "ASR荷蘭公眾有限公司",
-          "curr_shares": 30000.0,
-          "curr_lots": 30.0,
-          "diff_lots": 0.0,
-          "weight": 1.32,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.83
-        },
-        {
-          "code": "LRE LN",
-          "name": "Lancashire Holdings Ltd",
-          "curr_shares": 300000.0,
-          "curr_lots": 300.0,
-          "diff_lots": 200.0,
-          "weight": 1.327,
-          "action": "BUY",
-          "est_trade_bn": 0.56,
-          "market_value_bn": 0.83
-        },
-        {
-          "code": "8411 JP",
-          "name": "瑞穗金融集團",
-          "curr_shares": 50000.0,
-          "curr_lots": 50.0,
-          "diff_lots": -20.0,
-          "weight": 1.172,
-          "action": "SELL",
-          "est_trade_bn": -0.29,
-          "market_value_bn": 0.74
-        },
-        {
-          "code": "NDAQ US",
-          "name": "那斯達克有限公司",
-          "curr_shares": 20000.0,
-          "curr_lots": 20.0,
-          "diff_lots": 20.0,
-          "weight": 1.163,
-          "action": "NEW",
-          "est_trade_bn": 0.73,
-          "market_value_bn": 0.73
-        },
-        {
-          "code": "8630 JP",
-          "name": "損保控股公司",
-          "curr_shares": 52000.0,
-          "curr_lots": 52.0,
-          "diff_lots": 0.0,
-          "weight": 1.15,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.72
-        },
-        {
-          "code": "SDLF LN",
-          "name": "標準人壽公開有限公司",
-          "curr_shares": 200000.0,
-          "curr_lots": 200.0,
-          "diff_lots": 0.0,
-          "weight": 1.134,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.71
-        },
-        {
-          "code": "UNI IM",
-          "name": "Unipol保險股份公司",
-          "curr_shares": 70160.0,
-          "curr_lots": 70.16,
-          "diff_lots": 0.0,
-          "weight": 1.055,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.66
-        },
-        {
-          "code": "8309 JP",
-          "name": "三井住友信託集團公司",
-          "curr_shares": 200000.0,
-          "curr_lots": 200.0,
-          "diff_lots": 0.0,
-          "weight": 1.03,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.65
-        },
-        {
-          "code": "ABN NA",
-          "name": "荷蘭銀行公眾有限公司",
-          "curr_shares": 50000.0,
-          "curr_lots": 50.0,
-          "diff_lots": -50.0,
-          "weight": 1.029,
-          "action": "SELL",
-          "est_trade_bn": -0.65,
-          "market_value_bn": 0.65
-        },
-        {
-          "code": "BNY US",
-          "name": "紐約梅隆銀行",
-          "curr_shares": 14000.0,
-          "curr_lots": 14.0,
-          "diff_lots": 0.0,
-          "weight": 1.027,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.65
-        },
-        {
-          "code": "NLY US",
-          "name": "安納利資本管理公司",
-          "curr_shares": 110000.0,
-          "curr_lots": 110.0,
-          "diff_lots": 110.0,
-          "weight": 1.011,
-          "action": "NEW",
-          "est_trade_bn": 0.64,
-          "market_value_bn": 0.64
-        },
-        {
-          "code": "CBOE US",
-          "name": "芝加哥選擇權交易所全球市場公",
-          "curr_shares": 5200.0,
-          "curr_lots": 5.2,
-          "diff_lots": 0.0,
-          "weight": 0.997,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.63
-        },
-        {
-          "code": "CS FP",
-          "name": "安盛有限責任公司",
-          "curr_shares": 38000.0,
-          "curr_lots": 38.0,
-          "diff_lots": 0.0,
-          "weight": 0.991,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.62
-        },
-        {
-          "code": "G IM",
-          "name": "忠意保險股份公司",
-          "curr_shares": 40000.0,
-          "curr_lots": 40.0,
-          "diff_lots": 0.0,
-          "weight": 0.99,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.62
-        },
-        {
-          "code": "GLE FP",
-          "name": "法國興業銀行股份有限公司",
-          "curr_shares": 26000.0,
-          "curr_lots": 26.0,
-          "diff_lots": 0.0,
-          "weight": 0.962,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.61
-        },
-        {
-          "code": "8750 JP",
-          "name": "第一生命集團公司",
-          "curr_shares": 130000.0,
-          "curr_lots": 130.0,
-          "diff_lots": 0.0,
-          "weight": 0.723,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.45
-        },
-        {
-          "code": "CHYM US",
-          "name": "Chime Financial Inc",
-          "curr_shares": 20000.0,
-          "curr_lots": 20.0,
-          "diff_lots": 0.0,
-          "weight": 0.36,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.23
-        },
-        {
-          "code": "2882",
-          "name": "國泰金",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.0
-        },
-        {
-          "code": "7167 JP",
-          "name": "7167 JP",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.0
-        },
-        {
-          "code": "8331 JP",
-          "name": "8331 JP",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.0
-        },
-        {
-          "code": "BAC/PM PERP",
-          "name": "BAC/PM PERP",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.0
-        },
-        {
-          "code": "DBS SP",
-          "name": "DBS SP",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": 0.0,
-          "weight": 0.0,
-          "action": "HOLD",
-          "est_trade_bn": 0.0,
-          "market_value_bn": 0.0
-        },
-        {
-          "code": "STAN LN",
-          "name": "STAN LN",
-          "curr_shares": 0.0,
-          "curr_lots": 0.0,
-          "diff_lots": -120.0,
-          "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
-          "market_value_bn": 0.0
-        }
-      ],
-      "nav": {
-        "market_price": 15.04,
-        "est_nav": 15.07,
-        "prev_nav": 15.09,
-        "premium_discount_pct": -0.2,
-        "issued_units": 425609000.0,
-        "units_diff": 3000000.0,
-        "nav_date": "2026-12-21",
-        "nav_time": "16:59:59",
-        "market_region": "歐美"
       }
     },
     {
@@ -235619,30 +235619,30 @@
       "etf_name": "主動復華金融債息",
       "issuer": "復華投信",
       "category": "active",
-      "data_date": "2026-12-17",
-      "aum_bn": 18.52,
+      "data_date": "2026-12-18",
+      "aum_bn": 18.56,
       "summary": {
-        "net_trade_bn": 0.96,
-        "buy_bn": 0.96,
+        "net_trade_bn": 0.11,
+        "buy_bn": 0.11,
         "sell_bn": 0.0,
         "counts": {
-          "NEW": 1,
-          "BUY": 0,
+          "NEW": 0,
+          "BUY": 1,
           "SELL": 0,
-          "EXIT": 19
+          "EXIT": 0
         }
       },
       "holdings": [
         {
           "code": "TLTW US",
           "name": "iShares TLT Premium Income+",
-          "curr_shares": 140279.0,
-          "curr_lots": 140.28,
-          "diff_lots": 140.28,
-          "weight": 5.205,
-          "action": "NEW",
-          "est_trade_bn": 0.96,
-          "market_value_bn": 0.96
+          "curr_shares": 156683.0,
+          "curr_lots": 156.68,
+          "diff_lots": 16.4,
+          "weight": 5.815,
+          "action": "BUY",
+          "est_trade_bn": 0.11,
+          "market_value_bn": 1.08
         },
         {
           "code": "TY202703",
@@ -235660,10 +235660,10 @@
           "name": "US054989AD07",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3000.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235671,10 +235671,10 @@
           "name": "US0641598S88",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -4000.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235682,10 +235682,10 @@
           "name": "US06423AAJ25",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3900.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235693,10 +235693,10 @@
           "name": "US172967EW71",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3100.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235715,10 +235715,10 @@
           "name": "US279158AS81",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -1200.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235737,10 +235737,10 @@
           "name": "US345370CX67",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3900.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235748,10 +235748,10 @@
           "name": "US38141GFD16",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -1500.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235759,10 +235759,10 @@
           "name": "US404280DT33",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3000.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235770,10 +235770,10 @@
           "name": "US53944YAV56",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -1500.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235781,10 +235781,10 @@
           "name": "US59023VAA89",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3900.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235792,10 +235792,10 @@
           "name": "US617482V925",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2700.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235803,10 +235803,10 @@
           "name": "US682680BN20",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2800.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235814,10 +235814,10 @@
           "name": "US71654QDP46",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2700.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235825,10 +235825,10 @@
           "name": "US718286AY36",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2200.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235836,10 +235836,10 @@
           "name": "US89117F8Z56",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -3400.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235847,10 +235847,10 @@
           "name": "US92976GAJ04",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2750.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235858,10 +235858,10 @@
           "name": "USH3698DDW14",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -800.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235880,10 +235880,10 @@
           "name": "USY0606WBQ25",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2146.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         },
         {
@@ -235891,10 +235891,10 @@
           "name": "XS2725962638",
           "curr_shares": 0.0,
           "curr_lots": 0.0,
-          "diff_lots": -2900.0,
+          "diff_lots": 0.0,
           "weight": 0.0,
-          "action": "EXIT",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.0
         }
       ],
@@ -431090,7 +431090,7 @@
         "etf_code": "00998A",
         "etf_name": "主動復華金融股息",
         "lots": 110.0,
-        "diff_lots": 110.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.64
       },
       {
@@ -431187,7 +431187,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 750.0,
         "diff_lots": 0.0,
-        "market_value_bn": 2.85
+        "market_value_bn": 2.92
       }
     ],
     "LADR US": [
@@ -448464,7 +448464,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 15.0,
         "diff_lots": 0.0,
-        "market_value_bn": 1.49
+        "market_value_bn": 1.51
       },
       {
         "etf_code": "00858",
@@ -448529,7 +448529,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 10.0,
         "diff_lots": 0.0,
-        "market_value_bn": 1.4
+        "market_value_bn": 1.42
       },
       {
         "etf_code": "00402A",
@@ -448914,7 +448914,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 4.0,
         "diff_lots": 0.0,
-        "market_value_bn": 1.45
+        "market_value_bn": 1.47
       },
       {
         "etf_code": "00858",
@@ -450269,7 +450269,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 17.5,
         "diff_lots": 0.0,
-        "market_value_bn": 1.01
+        "market_value_bn": 1.02
       },
       {
         "etf_code": "00858",
@@ -450964,7 +450964,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 7.6,
         "diff_lots": 0.0,
-        "market_value_bn": 0.95
+        "market_value_bn": 0.96
       },
       {
         "etf_code": "00858",
@@ -451312,8 +451312,8 @@
         "etf_code": "00998A",
         "etf_name": "主動復華金融股息",
         "lots": 20.0,
-        "diff_lots": 20.0,
-        "market_value_bn": 0.73
+        "diff_lots": 0.0,
+        "market_value_bn": 0.74
       },
       {
         "etf_code": "009823",
@@ -451853,7 +451853,7 @@
         "etf_name": "主動復華金融股息",
         "lots": 5.2,
         "diff_lots": 0.0,
-        "market_value_bn": 0.63
+        "market_value_bn": 0.64
       },
       {
         "etf_code": "009823",
@@ -491564,6 +491564,613 @@
         "market_value_bn": 0.08
       }
     ],
+    "UCG IM": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 180.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 5.07
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 1.69,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.05
+      }
+    ],
+    "TPEIR GA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 950.0,
+        "diff_lots": 150.0,
+        "market_value_bn": 3.09
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 1.29,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "BAMI IM": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 600.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.95
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 1.29,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "ISP IM": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 1450.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.89
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 18.23,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.04
+      }
+    ],
+    "REM US": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 560.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.85
+      }
+    ],
+    "ADM LN": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 140.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.45
+      },
+      {
+        "etf_code": "00963",
+        "etf_name": "中信全球高股息",
+        "lots": 20.86,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.32,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "AGS BB": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 90.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.38
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.17,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "EUROB GA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 1400.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.33
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 2.91,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "AV/ LN": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 730.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.29
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 3.84,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "BOCHGR GA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 610.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 2.2
+      }
+    ],
+    "AGN NA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 680.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.88
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 1.62,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "HSX LN": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 200.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.77
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.39,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "ENX FP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 25.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.54
+      },
+      {
+        "etf_code": "00917",
+        "etf_name": "中信特選金融",
+        "lots": 1.57,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.11,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "ALPHA GA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 900.0,
+        "diff_lots": -100.0,
+        "market_value_bn": 1.32
+      }
+    ],
+    "ETE GA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 200.0,
+        "diff_lots": -40.0,
+        "market_value_bn": 1.11
+      }
+    ],
+    "8725 JP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 100.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 1.03
+      },
+      {
+        "etf_code": "00645",
+        "etf_name": "富邦日本東証",
+        "lots": 15.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.16
+      },
+      {
+        "etf_code": "00956",
+        "etf_name": "中信日經高股息",
+        "lots": 13.9,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.7
+      }
+    ],
+    "EQH US": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 60.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.98
+      },
+      {
+        "etf_code": "00917",
+        "etf_name": "中信特選金融",
+        "lots": 4.64,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "8766 JP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 840.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.97
+      },
+      {
+        "etf_code": "00645",
+        "etf_name": "富邦日本東証",
+        "lots": 316.6,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.37
+      }
+    ],
+    "VCTR US": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 25.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.92
+      }
+    ],
+    "ALV GY": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 5.4,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.89
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.46,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.08
+      },
+      {
+        "etf_code": "00660",
+        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
+        "lots": 0.7,
+        "diff_lots": -0.02,
+        "market_value_bn": 0.12
+      }
+    ],
+    "AMUN FP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 25.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.86
+      },
+      {
+        "etf_code": "00917",
+        "etf_name": "中信特選金融",
+        "lots": 0.98,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.04,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "ASRNL NA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 30.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.85
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.2,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "LRE LN": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 300.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.85
+      }
+    ],
+    "8411 JP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 50.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.76
+      },
+      {
+        "etf_code": "00645",
+        "etf_name": "富邦日本東証",
+        "lots": 28.25,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.44
+      }
+    ],
+    "8630 JP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 52.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.74
+      },
+      {
+        "etf_code": "00645",
+        "etf_name": "富邦日本東証",
+        "lots": 10.2,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.15
+      }
+    ],
+    "SDLF LN": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 200.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.72
+      },
+      {
+        "etf_code": "00963",
+        "etf_name": "中信全球高股息",
+        "lots": 107.55,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 1.01,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "UNI IM": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 70.16,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.68
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.49,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
+    "8309 JP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 200.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.66
+      },
+      {
+        "etf_code": "00645",
+        "etf_name": "富邦日本東証",
+        "lots": 30.1,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.1
+      },
+      {
+        "etf_code": "00956",
+        "etf_name": "中信日經高股息",
+        "lots": 28.7,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.46
+      }
+    ],
+    "ABN NA": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 50.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.66
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.72,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "CS FP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 38.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.63
+      },
+      {
+        "etf_code": "00963",
+        "etf_name": "中信全球高股息",
+        "lots": 16.65,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 2.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "00423A",
+        "etf_name": "主動聯博全球高息",
+        "lots": 1.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.03
+      },
+      {
+        "etf_code": "009810",
+        "etf_name": "玉山全球藍籌100",
+        "lots": 0.42,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "G IM": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 40.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.63
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 1.14,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      }
+    ],
+    "GLE FP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 26.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.62
+      },
+      {
+        "etf_code": "00917",
+        "etf_name": "中信特選金融",
+        "lots": 4.49,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      },
+      {
+        "etf_code": "00709",
+        "etf_name": "富邦富時歐洲",
+        "lots": 0.83,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.02
+      },
+      {
+        "etf_code": "00423A",
+        "etf_name": "主動聯博全球高息",
+        "lots": 0.54,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.01
+      }
+    ],
+    "8750 JP": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 130.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.46
+      },
+      {
+        "etf_code": "00645",
+        "etf_name": "富邦日本東証",
+        "lots": 39.5,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.14
+      },
+      {
+        "etf_code": "00956",
+        "etf_name": "中信日經高股息",
+        "lots": 40.6,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.7
+      },
+      {
+        "etf_code": "00972",
+        "etf_name": "野村日本動能高息",
+        "lots": 62.9,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.22
+      }
+    ],
+    "CHYM US": [
+      {
+        "etf_code": "00998A",
+        "etf_name": "主動復華金融股息",
+        "lots": 20.0,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.23
+      },
+      {
+        "etf_code": "009825",
+        "etf_name": "聯邦美國金融創新ETF",
+        "lots": 36.03,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.41
+      },
+      {
+        "etf_code": "00886",
+        "etf_name": "永豐美國科技",
+        "lots": 0.2,
+        "diff_lots": 0.0,
+        "market_value_bn": 0.0
+      }
+    ],
     "8001 JP": [
       {
         "etf_code": "00955",
@@ -492381,613 +492988,6 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 0.1,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "UCG IM": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 180.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 4.98
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 1.69,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.05
-      }
-    ],
-    "BAMI IM": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 600.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.86
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 1.29,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "ISP IM": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 1450.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.84
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 18.23,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.04
-      }
-    ],
-    "REM US": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 560.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.83
-      }
-    ],
-    "TPEIR GA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 800.0,
-        "diff_lots": 450.0,
-        "market_value_bn": 2.61
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 1.29,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "ADM LN": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 140.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.39
-      },
-      {
-        "etf_code": "00963",
-        "etf_name": "中信全球高股息",
-        "lots": 20.86,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.32,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "EUROB GA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 1400.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.34
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 2.91,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "AGS BB": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 90.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.33
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.17,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "AV/ LN": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 730.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.25
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 3.84,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "BOCHGR GA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 610.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 2.21
-      }
-    ],
-    "AGN NA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 680.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.84
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 1.62,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "HSX LN": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 200.0,
-        "diff_lots": 123.0,
-        "market_value_bn": 1.72
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.39,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "ENX FP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 25.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.51
-      },
-      {
-        "etf_code": "00917",
-        "etf_name": "中信特選金融",
-        "lots": 1.57,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.11,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "ALPHA GA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 1000.0,
-        "diff_lots": -940.0,
-        "market_value_bn": 1.47
-      }
-    ],
-    "ETE GA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 240.0,
-        "diff_lots": -70.0,
-        "market_value_bn": 1.32
-      }
-    ],
-    "8725 JP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 100.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 1.01
-      },
-      {
-        "etf_code": "00645",
-        "etf_name": "富邦日本東証",
-        "lots": 15.1,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.16
-      },
-      {
-        "etf_code": "00956",
-        "etf_name": "中信日經高股息",
-        "lots": 13.9,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.7
-      }
-    ],
-    "EQH US": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 60.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.97
-      },
-      {
-        "etf_code": "00917",
-        "etf_name": "中信特選金融",
-        "lots": 4.64,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "8766 JP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 840.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.94
-      },
-      {
-        "etf_code": "00645",
-        "etf_name": "富邦日本東証",
-        "lots": 316.6,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.37
-      }
-    ],
-    "VCTR US": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 25.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.94
-      }
-    ],
-    "ALV GY": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 5.4,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.87
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.46,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.08
-      },
-      {
-        "etf_code": "00660",
-        "etf_name": "元大已開發國家傘型證券投資信託基金之元大歐洲50",
-        "lots": 0.7,
-        "diff_lots": -0.02,
-        "market_value_bn": 0.12
-      }
-    ],
-    "AMUN FP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 25.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.85
-      },
-      {
-        "etf_code": "00917",
-        "etf_name": "中信特選金融",
-        "lots": 0.98,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.04,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "ASRNL NA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 30.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.83
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.2,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "LRE LN": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 300.0,
-        "diff_lots": 200.0,
-        "market_value_bn": 0.83
-      }
-    ],
-    "8411 JP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 50.0,
-        "diff_lots": -20.0,
-        "market_value_bn": 0.74
-      },
-      {
-        "etf_code": "00645",
-        "etf_name": "富邦日本東証",
-        "lots": 28.25,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.44
-      }
-    ],
-    "8630 JP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 52.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.72
-      },
-      {
-        "etf_code": "00645",
-        "etf_name": "富邦日本東証",
-        "lots": 10.2,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.15
-      }
-    ],
-    "SDLF LN": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 200.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.71
-      },
-      {
-        "etf_code": "00963",
-        "etf_name": "中信全球高股息",
-        "lots": 107.55,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 1.01,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "UNI IM": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 70.16,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.66
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.49,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      }
-    ],
-    "8309 JP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 200.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.65
-      },
-      {
-        "etf_code": "00645",
-        "etf_name": "富邦日本東証",
-        "lots": 30.1,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.1
-      },
-      {
-        "etf_code": "00956",
-        "etf_name": "中信日經高股息",
-        "lots": 28.7,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.46
-      }
-    ],
-    "ABN NA": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 50.0,
-        "diff_lots": -50.0,
-        "market_value_bn": 0.65
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.72,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "CS FP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 38.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.62
-      },
-      {
-        "etf_code": "00963",
-        "etf_name": "中信全球高股息",
-        "lots": 16.65,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 2.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.03
-      },
-      {
-        "etf_code": "00423A",
-        "etf_name": "主動聯博全球高息",
-        "lots": 1.5,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.03
-      },
-      {
-        "etf_code": "009810",
-        "etf_name": "玉山全球藍籌100",
-        "lots": 0.42,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "G IM": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 40.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.62
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 1.14,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      }
-    ],
-    "GLE FP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 26.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.61
-      },
-      {
-        "etf_code": "00917",
-        "etf_name": "中信特選金融",
-        "lots": 4.49,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.0
-      },
-      {
-        "etf_code": "00709",
-        "etf_name": "富邦富時歐洲",
-        "lots": 0.83,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.02
-      },
-      {
-        "etf_code": "00423A",
-        "etf_name": "主動聯博全球高息",
-        "lots": 0.54,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.01
-      }
-    ],
-    "8750 JP": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 130.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.45
-      },
-      {
-        "etf_code": "00645",
-        "etf_name": "富邦日本東証",
-        "lots": 39.5,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.14
-      },
-      {
-        "etf_code": "00956",
-        "etf_name": "中信日經高股息",
-        "lots": 40.6,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.7
-      },
-      {
-        "etf_code": "00972",
-        "etf_name": "野村日本動能高息",
-        "lots": 62.9,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.22
-      }
-    ],
-    "CHYM US": [
-      {
-        "etf_code": "00998A",
-        "etf_name": "主動復華金融股息",
-        "lots": 20.0,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.23
-      },
-      {
-        "etf_code": "009825",
-        "etf_name": "聯邦美國金融創新ETF",
-        "lots": 36.03,
-        "diff_lots": 0.0,
-        "market_value_bn": 0.41
-      },
-      {
-        "etf_code": "00886",
-        "etf_name": "永豐美國科技",
-        "lots": 0.2,
         "diff_lots": 0.0,
         "market_value_bn": 0.0
       }
@@ -532766,9 +532766,9 @@
       {
         "etf_code": "00986D",
         "etf_name": "主動復華金融債息",
-        "lots": 140.28,
-        "diff_lots": 140.28,
-        "market_value_bn": 0.96
+        "lots": 156.68,
+        "diff_lots": 16.4,
+        "market_value_bn": 1.08
       },
       {
         "etf_code": "00983D",
@@ -574286,7 +574286,7 @@
     ]
   },
   "issuer_health": {
-    "checked_at": "2026-12-21 18:56:44",
+    "checked_at": "2026-12-22 05:20:02",
     "market_date": "2026-12-22",
     "overall": "ok",
     "alert_count": 0,
@@ -574318,8 +574318,8 @@
       {
         "issuer": "富邦投信",
         "etf_count": 50,
-        "latest_date": "2026-12-21",
-        "lag_days": 1,
+        "latest_date": "2026-12-22",
+        "lag_days": 0,
         "status": "ok",
         "note": "正常"
       },
@@ -574358,8 +574358,8 @@
       {
         "issuer": "復華投信",
         "etf_count": 22,
-        "latest_date": "2026-12-18",
-        "lag_days": 2,
+        "latest_date": "2026-12-21",
+        "lag_days": 1,
         "status": "ok",
         "note": "正常"
       },
