@@ -3,6 +3,7 @@ import time
 from typing import Any
 
 import requests
+from tw_proxy import create_tw_session
 
 LIST_URL = "https://cwapi.cathaysite.com.tw/api/ETF/GetETFList"
 ASSETS_URL = "https://cwapi.cathaysite.com.tw/api/ETF/GetETFAssets"
@@ -36,15 +37,23 @@ def normalize_date(raw: Any) -> str:
     return text[:10].replace("/", "-")
 
 
-def discover_etfs() -> list[dict[str, str]]:
+def _is_valid_cathay_json(resp: requests.Response) -> bool:
+    return resp.text.lstrip().startswith("{") and '"result"' in resp.text
+
+
+def discover_etfs(
+    session: requests.Session, initial_resp: requests.Response | None = None
+) -> list[dict[str, str]]:
     """自動取得國泰投信全部 ETF 清單（未來出新商品會自動納入）。"""
-    resp = requests.get(
-        LIST_URL,
-        params={"FundType": "", "PerPageCount": 9999, "status": 1},
-        headers=HEADERS,
-        timeout=20,
-    )
-    resp.raise_for_status()
+    if initial_resp is not None:
+        resp = initial_resp
+    else:
+        resp = session.get(
+            LIST_URL,
+            params={"FundType": "", "PerPageCount": 9999, "status": 1},
+            timeout=20,
+        )
+        resp.raise_for_status()
     rows = resp.json().get("result") or []
 
     seen: set[str] = set()
@@ -69,13 +78,14 @@ def discover_etfs() -> list[dict[str, str]]:
     return etfs
 
 
-def fetch_single_etf(fund_code: str) -> dict[str, Any] | None:
+def fetch_single_etf(
+    session: requests.Session, fund_code: str
+) -> dict[str, Any] | None:
     """抓取單檔國泰 ETF 的官方資料日、淨資產規模與股票／債券／期貨明細。"""
     # 1. 取得最新資料日與基金淨資產價值
-    r_assets = requests.get(
+    r_assets = session.get(
         ASSETS_URL,
         params={"FundCode": fund_code, "status": 1},
-        headers=HEADERS,
         timeout=20,
     )
     r_assets.raise_for_status()
@@ -92,10 +102,9 @@ def fetch_single_etf(fund_code: str) -> dict[str, Any] | None:
     holdings: dict[str, dict[str, Any]] = {}
 
     # 2. 優先讀取股票明細
-    r_stock = requests.get(
+    r_stock = session.get(
         STOCK_URL,
         params={"FundCode": fund_code, "SearchDate": data_date, "status": 1},
-        headers=HEADERS,
         timeout=20,
     )
     if r_stock.ok:
@@ -115,10 +124,9 @@ def fetch_single_etf(fund_code: str) -> dict[str, Any] | None:
 
     # 3. 若無股票明細，讀取債券明細
     if not holdings:
-        r_bond = requests.get(
+        r_bond = session.get(
             BOND_URL,
             params={"FundCode": fund_code, "SearchDate": data_date, "status": 1},
-            headers=HEADERS,
             timeout=20,
         )
         if r_bond.ok:
@@ -138,10 +146,9 @@ def fetch_single_etf(fund_code: str) -> dict[str, Any] | None:
 
     # 4. 若仍無明細（槓桿／反向 ETF），讀取期貨明細
     if not holdings:
-        r_fut = requests.get(
+        r_fut = session.get(
             FUTURE_URL,
             params={"FundCode": fund_code, "SearchDate": data_date, "status": 1},
-            headers=HEADERS,
             timeout=20,
         )
         if r_fut.ok:
@@ -163,10 +170,9 @@ def fetch_single_etf(fund_code: str) -> dict[str, Any] | None:
 
     # 5. 最後備援：從 GetIndexStockWeights 取得權重清單
     if not holdings:
-        r_w = requests.get(
+        r_w = session.get(
             WEIGHTS_URL,
             params={"FundCode": fund_code, "status": 1},
-            headers=HEADERS,
             timeout=20,
         )
         if r_w.ok:
@@ -192,15 +198,21 @@ def fetch_single_etf(fund_code: str) -> dict[str, Any] | None:
 
 def fetch_all_etfs() -> list[dict[str, Any]]:
     """對外統一出口：回傳國泰投信所有 ETF 的標準化清單。"""
+    session, initial_resp = create_tw_session(
+        f"{LIST_URL}?FundType=&PerPageCount=9999&status=1",
+        HEADERS,
+        validator=_is_valid_cathay_json,
+    )
+
     results: list[dict[str, Any]] = []
-    for item in discover_etfs():
+    for item in discover_etfs(session, initial_resp=initial_resp):
         fund_code = item["fund_code"]
         etf_code = item["etf_code"]
         etf_name = item["etf_name"]
         etf_type = item["etf_type"]
 
         try:
-            data = fetch_single_etf(fund_code)
+            data = fetch_single_etf(session, fund_code)
             time.sleep(0.35)
             if not data:
                 continue

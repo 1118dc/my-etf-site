@@ -4,6 +4,7 @@ from typing import Any
 
 import requests
 from bs4 import BeautifulSoup
+from tw_proxy import create_tw_session
 
 ISSUER_NAME = "兆豐投信"
 PCF_URL = "https://www.megafunds.com.tw/MEGA/etf/trade_pcf.aspx"
@@ -175,9 +176,13 @@ def _parse_page(soup: BeautifulSoup, fallback_name: str) -> dict[str, Any] | Non
 
 
 def fetch_all_etfs() -> list[dict[str, Any]]:
-    session = requests.Session()
-    resp = session.get(PCF_URL, headers=HEADERS, timeout=20)
-    resp.raise_for_status()
+    session, resp = create_tw_session(
+        PCF_URL,
+        HEADERS,
+        validator=lambda r: "__VIEWSTATE" in r.text and "fund_id" in r.text,
+        direct_timeout=20,
+    )
+    session.cookies.update(resp.cookies)
     soup = BeautifulSoup(resp.text, "html.parser")
 
     fund_select = soup.find("select", attrs={"id": "fund_id"}) or soup.find(
