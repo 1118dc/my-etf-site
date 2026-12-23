@@ -25,12 +25,22 @@ CATHAY_HEADERS = {
 OVPN_CFG = "/tmp/vpngate_tw.ovpn"
 OVPN_LOG = "/tmp/vpngate_ovpn.log"
 MAX_TRY_SERVERS = 8
-# 優先順序：台灣 -> 香港 -> 新加坡 -> 日本 -> 韓國
 COUNTRY_PRIORITY = {"TW": 0, "HK": 1, "SG": 2, "JP": 3, "KR": 4}
 
 
 def log(msg: str) -> None:
     print(msg, flush=True)
+
+
+def read_ovpn_log() -> str:
+    res = subprocess.run(
+        ["sudo", "cat", OVPN_LOG],
+        capture_output=True,
+        text=True,
+        errors="ignore",
+        check=False,
+    )
+    return res.stdout or ""
 
 
 def resolve_host_ips() -> dict[str, list[str]]:
@@ -136,8 +146,7 @@ def connect_and_verify(servers: list[dict[str, str]], route_ips: list[str]) -> b
         log(f"[vpngate] ({idx}/{len(servers)}) 嘗試 [{cc}] {host} ({ip})")
 
         stop_openvpn()
-        if os.path.exists(OVPN_LOG):
-            os.remove(OVPN_LOG)
+        subprocess.run(["sudo", "rm", "-f", OVPN_LOG], check=False)
 
         try:
             ovpn_text = build_split_ovpn(srv["OpenVPN_ConfigData_Base64"], route_ips)
@@ -155,9 +164,7 @@ def connect_and_verify(servers: list[dict[str, str]], route_ips: list[str]) -> b
         connected = False
         for _ in range(12):
             time.sleep(1)
-            if not os.path.exists(OVPN_LOG):
-                continue
-            log_text = open(OVPN_LOG, encoding="utf-8", errors="ignore").read()
+            log_text = read_ovpn_log()
             if "Initialization Sequence Completed" in log_text:
                 connected = True
                 break
