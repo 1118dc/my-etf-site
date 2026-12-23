@@ -2,11 +2,10 @@ name: Daily ETF Data Update
 
 on:
   schedule:
-    # 台灣時間 (UTC+8) 週一至週五：08:47、21:47
-    - cron: "47 0,13 * * 1-5"
-    # 台灣時間 (UTC+8) 週一至週五：11:17、14:17、18:17、20:17、23:17
-    - cron: "17 3,6,10,12,15 * * 1-5"
-  workflow_dispatch: # 允許隨時在 GitHub 網頁手動按按鈕執行
+    # 台灣時間週一至週五 08:47、11:17、14:17、18:17、20:17、21:47、23:17
+    - cron: '47 0,13 * * 1-5'
+    - cron: '17 3,6,10,12,15 * * 1-5'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,6 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+
     steps:
       - name: 下載專案程式碼
         uses: actions/checkout@v4
@@ -26,31 +26,32 @@ jobs:
       - name: 安裝 Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: '3.11'
 
       - name: 安裝相依套件
-        run: pip install requests beautifulsoup4
+        run: pip install requests beautifulsoup4 lxml
+
+      - name: 安裝 OpenVPN（台灣節點分流用）
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq openvpn
 
       - name: 執行資料更新腳本
-        env:
-          TZ: Asia/Taipei
-        run: python scripts/update_etf_data.py
+        run: python scripts/run_vpngate_tw.py
 
       - name: 執行投信健康檢查與異常提醒
         env:
-          TZ: Asia/Taipei
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python scripts/health_check.py
 
       - name: 若資料有更新則自動推送回倉庫
         run: |
-          if [ -n "$(git status --porcelain public/data/)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add public/data/
-            git commit -m "chore: update ETF data $(date +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: daily ETF data update"
             git pull --rebase --autostash origin main
             git push
           else
-            echo "目前無新資料，無需推送。"
+            echo "無新資料變更，略過推送"
           fi
