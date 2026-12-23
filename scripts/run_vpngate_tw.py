@@ -1,7 +1,6 @@
 import base64
 import csv
 import io
-import os
 import socket
 import subprocess
 import sys
@@ -20,6 +19,15 @@ CATHAY_TEST_URL = (
 CATHAY_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
     "Referer": "https://www.cathaysite.com.tw/ETF/purchase",
+}
+MEGA_TEST_URL = "https://www.megafunds.com.tw/MEGA/etf/trade_pcf.aspx"
+MEGA_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/131.0.0.0 Safari/537.36"
+    ),
+    "Referer": MEGA_TEST_URL,
 }
 
 OVPN_CFG = "/tmp/vpngate_tw.ovpn"
@@ -115,17 +123,23 @@ def build_split_ovpn(b64_config: str, route_ips: list[str]) -> str:
     cleaned = []
     for ln in raw.splitlines():
         low = ln.strip().lower()
-        if low.startswith("redirect-gateway") or low.startswith("block-outside-dns"):
+        if (
+            low.startswith("redirect-gateway")
+            or low.startswith("block-outside-dns")
+            or low.startswith("keepalive")
+            or low.startswith("ping")
+        ):
             continue
         cleaned.append(ln)
 
     extra = [
         "",
-        "# --- Split tunnel & OpenVPN 2.6/2.7 compatibility ---",
+        "# --- Split tunnel, keepalive & OpenVPN 2.6/2.7 compatibility ---",
         "data-ciphers AES-128-CBC:AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305",
         "data-ciphers-fallback AES-128-CBC",
         "route-nopull",
-        "connect-retry-max 1",
+        "keepalive 10 30",
+        "persist-tun",
     ]
     for ip in route_ips:
         extra.append(f"route {ip} 255.255.255.255")
@@ -176,13 +190,21 @@ def connect_and_verify(servers: list[dict[str, str]], route_ips: list[str]) -> b
             continue
 
         try:
-            r = requests.get(CATHAY_TEST_URL, headers=CATHAY_HEADERS, timeout=12)
-            if r.status_code == 200 and '"result"' in r.text:
-                log(f"[vpngate] 成功！[{cc}] 節點 {ip} 通過國泰驗證（HTTP 200）")
-                return True
-            log(f"[vpngate] [{cc}] 節點 {ip} 已連線，但國泰回傳 HTTP {r.status_code}，換下一個")
+            r_c = requests.get(CATHAY_TEST_URL, headers=CATHAY_HEADERS, timeout=12)
+            cathay_ok = r_c.status_code == 200 and '"result"' in r_c.text
+            if not cathay_ok:
+                log(f"[vpngate] [{cc}] 節點 {ip} 已連線，但國泰回傳 HTTP {r_c.status_code}，換下一個")
+                continue
+
+            r_m = requests.get(MEGA_TEST_URL, headers=MEGA_HEADERS, timeout=12)
+            mega_ok = r_m.status_code == 200 and "__VIEWSTATE" in r_m.text
+            log(
+                f"[vpngate] 成功！[{cc}] 節點 {ip} 驗證結果："
+                f"國泰=OK(200), 兆豐={'OK(200)' if mega_ok else f'HTTP {r_m.status_code}'}"
+            )
+            return True
         except Exception as exc:
-            log(f"[vpngate] [{cc}] 節點 {ip} 測試國泰連線異常：{exc}")
+            log(f"[vpngate] [{cc}] 節點 {ip} 測試連線異常：{exc}")
 
     stop_openvpn()
     return False
