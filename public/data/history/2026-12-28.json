@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-28",
-  "updated_at": "2026-12-25 10:53:29",
+  "updated_at": "2026-12-25 19:02:52",
   "available_dates": [
     "2026-12-28",
     "2026-12-24",
@@ -1197,7 +1197,7 @@
       "etf_name": "富邦台灣釆吉50",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 3975.42,
       "summary": {
         "net_trade_bn": 0.0,
@@ -7270,7 +7270,7 @@
       "etf_name": "富邦台灣科技指數",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 1394.2,
       "summary": {
         "net_trade_bn": 0.0,
@@ -10633,7 +10633,7 @@
       "etf_name": "富邦NASDAQ-100",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 1192.46,
       "summary": {
         "net_trade_bn": 0.0,
@@ -22989,7 +22989,7 @@
       "etf_name": "富邦彭博9-35年A級美元息收公司債券",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 914.61,
       "summary": {
         "net_trade_bn": 0.0,
@@ -34986,7 +34986,7 @@
       "etf_name": "富邦彭博10年期BBB美元息收公司債券",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 867.35,
       "summary": {
         "net_trade_bn": 0.0,
@@ -52364,7 +52364,7 @@
       "etf_name": "富邦臺灣公司治理100",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 469.42,
       "summary": {
         "net_trade_bn": 0.0,
@@ -69039,7 +69039,7 @@
       "etf_name": "富邦全球金融業10年以上美元投等債券",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 365.55,
       "summary": {
         "net_trade_bn": 0.0,
@@ -79940,7 +79940,7 @@
       "etf_name": "富邦臺灣加權單日正向兩倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 261.11,
       "summary": {
         "net_trade_bn": 0.0,
@@ -81838,7 +81838,7 @@
       "etf_name": "富邦特選台灣高股息30",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 233.79,
       "summary": {
         "net_trade_bn": 0.0,
@@ -92412,7 +92412,7 @@
       "etf_name": "富邦美國政府債券20年期以上",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 171.59,
       "summary": {
         "net_trade_bn": 0.0,
@@ -93939,7 +93939,7 @@
       "etf_name": "富邦台灣龍耀主動式",
       "issuer": "富邦投信",
       "category": "active",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 167.21,
       "summary": {
         "net_trade_bn": 0.0,
@@ -96400,16 +96400,16 @@
       "etf_name": "富邦NASDAQ-100單日正向兩倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 155.94,
       "summary": {
-        "net_trade_bn": -1.49,
+        "net_trade_bn": 0.0,
         "buy_bn": 0.0,
-        "sell_bn": 1.49,
+        "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
           "BUY": 0,
-          "SELL": 1,
+          "SELL": 0,
           "EXIT": 0
         }
       },
@@ -96419,10 +96419,10 @@
           "name": "2027/03小型那斯達克100指數",
           "curr_shares": 1653.0,
           "curr_lots": 1.65,
-          "diff_lots": -0.01,
+          "diff_lots": 0.0,
           "weight": 197.66,
-          "action": "SELL",
-          "est_trade_bn": -1.49,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 308.24
         },
         {
@@ -106474,7 +106474,7 @@
       "etf_name": "富邦台灣核心半導體",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 119.16,
       "summary": {
         "net_trade_bn": 0.0,
@@ -139469,15 +139469,15 @@
       "etf_name": "富邦富時越南",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 87.47,
       "summary": {
-        "net_trade_bn": 0.65,
-        "buy_bn": 0.65,
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
         "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
-          "BUY": 27,
+          "BUY": 0,
           "SELL": 0,
           "EXIT": 0
         }
@@ -139488,10 +139488,10 @@
           "name": "VINGROUP JSC",
           "curr_shares": 3584550.0,
           "curr_lots": 3584.55,
-          "diff_lots": 28.0,
+          "diff_lots": 0.0,
           "weight": 12.3,
-          "action": "BUY",
-          "est_trade_bn": 0.08,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 10.76
         },
         {
@@ -139499,10 +139499,10 @@
           "name": "VINHOMES JSC",
           "curr_shares": 12113368.0,
           "curr_lots": 12113.37,
-          "diff_lots": 96.0,
+          "diff_lots": 0.0,
           "weight": 8.81,
-          "action": "BUY",
-          "est_trade_bn": 0.06,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 7.7
         },
         {
@@ -139510,10 +139510,10 @@
           "name": "HOA PHAT GROUP JSC",
           "curr_shares": 31357894.0,
           "curr_lots": 31357.89,
-          "diff_lots": 248.0,
+          "diff_lots": 0.0,
           "weight": 8.35,
-          "action": "BUY",
-          "est_trade_bn": 0.06,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 7.3
         },
         {
@@ -139521,10 +139521,10 @@
           "name": "VIETNAM PROSPERITY JSC BANK",
           "curr_shares": 22739514.0,
           "curr_lots": 22739.51,
-          "diff_lots": 180.0,
+          "diff_lots": 0.0,
           "weight": 6.05,
-          "action": "BUY",
-          "est_trade_bn": 0.04,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 5.29
         },
         {
@@ -139532,10 +139532,10 @@
           "name": "MASAN GROUP CORP",
           "curr_shares": 5613396.0,
           "curr_lots": 5613.4,
-          "diff_lots": 44.0,
+          "diff_lots": 0.0,
           "weight": 4.94,
-          "action": "BUY",
-          "est_trade_bn": 0.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 4.32
         },
         {
@@ -139543,10 +139543,10 @@
           "name": "VIETNAM DAIRY PRODUCTS JSC",
           "curr_shares": 5396500.0,
           "curr_lots": 5396.5,
-          "diff_lots": 43.0,
+          "diff_lots": 0.0,
           "weight": 4.23,
-          "action": "BUY",
-          "est_trade_bn": 0.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.7
         },
         {
@@ -139554,10 +139554,10 @@
           "name": "MASAN CONSUMER CORP",
           "curr_shares": 2396000.0,
           "curr_lots": 2396.0,
-          "diff_lots": 12.0,
+          "diff_lots": 0.0,
           "weight": 4.22,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.69
         },
         {
@@ -139565,10 +139565,10 @@
           "name": "FPT CORP",
           "curr_shares": 6327300.0,
           "curr_lots": 6327.3,
-          "diff_lots": 32.0,
+          "diff_lots": 0.0,
           "weight": 4.19,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.66
         },
         {
@@ -139576,10 +139576,10 @@
           "name": "BANK FOR FOREIGN TRADE OF VIETNAM",
           "curr_shares": 6456319.0,
           "curr_lots": 6456.32,
-          "diff_lots": 51.0,
+          "diff_lots": 0.0,
           "weight": 4.14,
-          "action": "BUY",
-          "est_trade_bn": 0.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.62
         },
         {
@@ -139587,10 +139587,10 @@
           "name": "SAIGON THUONG TIN COMMERCIAL JSB",
           "curr_shares": 4286700.0,
           "curr_lots": 4286.7,
-          "diff_lots": 34.0,
+          "diff_lots": 0.0,
           "weight": 4.11,
-          "action": "BUY",
-          "est_trade_bn": 0.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.6
         },
         {
@@ -139598,10 +139598,10 @@
           "name": "SSI SECURITIES CORP",
           "curr_shares": 16579782.0,
           "curr_lots": 16579.78,
-          "diff_lots": 131.0,
+          "diff_lots": 0.0,
           "weight": 4.1,
-          "action": "BUY",
-          "est_trade_bn": 0.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.58
         },
         {
@@ -139609,10 +139609,10 @@
           "name": "HO CHI MINH CITY DEVELOPMENT JOINT STOCK COMMERCIAL BANK",
           "curr_shares": 13316600.0,
           "curr_lots": 13316.6,
-          "diff_lots": 106.0,
+          "diff_lots": 0.0,
           "weight": 3.92,
-          "action": "BUY",
-          "est_trade_bn": 0.03,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.43
         },
         {
@@ -139620,10 +139620,10 @@
           "name": "VIETJET AVIATION JSC",
           "curr_shares": 1748398.0,
           "curr_lots": 1748.4,
-          "diff_lots": 13.0,
+          "diff_lots": 0.0,
           "weight": 3.55,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.1
         },
         {
@@ -139631,10 +139631,10 @@
           "name": "ASIA COMMERCIAL BANK JSC",
           "curr_shares": 13199000.0,
           "curr_lots": 13199.0,
-          "diff_lots": 105.0,
+          "diff_lots": 0.0,
           "weight": 3.52,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.08
         },
         {
@@ -139642,10 +139642,10 @@
           "name": "VPS SECURITIES JSC",
           "curr_shares": 9597000.0,
           "curr_lots": 9597.0,
-          "diff_lots": 76.0,
+          "diff_lots": 0.0,
           "weight": 3.5,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.06
         },
         {
@@ -139653,10 +139653,10 @@
           "name": "VIETNAM JOINT STOCK COMMERCIAL",
           "curr_shares": 8626400.0,
           "curr_lots": 8626.4,
-          "diff_lots": 68.0,
+          "diff_lots": 0.0,
           "weight": 3.49,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 3.05
         },
         {
@@ -139664,10 +139664,10 @@
           "name": "VINPEARL JSC",
           "curr_shares": 1932600.0,
           "curr_lots": 1932.6,
-          "diff_lots": 16.0,
+          "diff_lots": 0.0,
           "weight": 2.66,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 2.33
         },
         {
@@ -139675,10 +139675,10 @@
           "name": "VINCOM RETAIL JSC",
           "curr_shares": 6752780.0,
           "curr_lots": 6752.78,
-          "diff_lots": 54.0,
+          "diff_lots": 0.0,
           "weight": 2.17,
-          "action": "BUY",
-          "est_trade_bn": 0.02,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 1.9
         },
         {
@@ -139686,10 +139686,10 @@
           "name": "SAIGON - HANOI COMMERCIAL JOIN",
           "curr_shares": 14135701.0,
           "curr_lots": 14135.7,
-          "diff_lots": 112.0,
+          "diff_lots": 0.0,
           "weight": 2.12,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 1.85
         },
         {
@@ -139697,10 +139697,10 @@
           "name": "BANK FOR INVESTMENT AND DEVELO",
           "curr_shares": 6141947.0,
           "curr_lots": 6141.95,
-          "diff_lots": 49.0,
+          "diff_lots": 0.0,
           "weight": 2.06,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 1.8
         },
         {
@@ -139708,10 +139708,10 @@
           "name": "TECHCOM SECURITIES JSC",
           "curr_shares": 3354560.0,
           "curr_lots": 3354.56,
-          "diff_lots": 27.0,
+          "diff_lots": 0.0,
           "weight": 1.14,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 1.0
         },
         {
@@ -139719,10 +139719,10 @@
           "name": "PETROVIETNAM POWER CORP",
           "curr_shares": 6364010.0,
           "curr_lots": 6364.01,
-          "diff_lots": 50.0,
+          "diff_lots": 0.0,
           "weight": 1.11,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.97
         },
         {
@@ -139741,10 +139741,10 @@
           "name": "BINH SON REFINING AND PETROCHE",
           "curr_shares": 2984495.0,
           "curr_lots": 2984.49,
-          "diff_lots": 23.0,
+          "diff_lots": 0.0,
           "weight": 0.81,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.71
         },
         {
@@ -139752,10 +139752,10 @@
           "name": "BAO VIET HOLDINGS",
           "curr_shares": 1117900.0,
           "curr_lots": 1117.9,
-          "diff_lots": 9.0,
+          "diff_lots": 0.0,
           "weight": 0.79,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.69
         },
         {
@@ -139763,10 +139763,10 @@
           "name": "VP BANK SECURITIES LTD CO",
           "curr_shares": 4129150.0,
           "curr_lots": 4129.15,
-          "diff_lots": 33.0,
+          "diff_lots": 0.0,
           "weight": 0.79,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.69
         },
         {
@@ -139774,9 +139774,9 @@
           "name": "SAIGON BEER ALCOHOL BEVERAGE CORP",
           "curr_shares": 1011578.0,
           "curr_lots": 1011.58,
-          "diff_lots": 8.0,
+          "diff_lots": 0.0,
           "weight": 0.65,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.57
         },
@@ -139785,9 +139785,9 @@
           "name": "VIETNAM NATIONAL PETROLEUM GROUP",
           "curr_shares": 906300.0,
           "curr_lots": 906.3,
-          "diff_lots": 7.0,
+          "diff_lots": 0.0,
           "weight": 0.34,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.3
         },
@@ -147523,7 +147523,7 @@
       "etf_name": "富邦中國以外新興市場美元5年以上投資等級債券",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 77.62,
       "summary": {
         "net_trade_bn": 0.0,
@@ -149645,7 +149645,7 @@
       "etf_name": "富邦台灣旗艦動能50",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 77.56,
       "summary": {
         "net_trade_bn": 0.0,
@@ -162847,7 +162847,7 @@
       "etf_name": "富邦未來車",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 60.94,
       "summary": {
         "net_trade_bn": 0.0,
@@ -169602,7 +169602,7 @@
       "etf_name": "富邦上証180單日正向兩倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 52.3,
       "summary": {
         "net_trade_bn": 0.0,
@@ -184905,7 +184905,7 @@
       "etf_name": "富邦上証180",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 36.42,
       "summary": {
         "net_trade_bn": 0.0,
@@ -199174,7 +199174,7 @@
       "etf_name": "富邦恒生國企單日正向兩倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 32.37,
       "summary": {
         "net_trade_bn": 0.0,
@@ -200491,7 +200491,7 @@
       "etf_name": "富邦臺灣中小A級動能50",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 31.38,
       "summary": {
         "net_trade_bn": 0.0,
@@ -206169,7 +206169,7 @@
       "etf_name": "富邦彭博歐洲區美元7-15年期銀行債",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 26.53,
       "summary": {
         "net_trade_bn": 0.0,
@@ -206982,16 +206982,16 @@
       "etf_name": "富邦日本東証",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 25.87,
       "summary": {
-        "net_trade_bn": 0.11,
-        "buy_bn": 0.12,
-        "sell_bn": 0.01,
+        "net_trade_bn": 0.0,
+        "buy_bn": 0.0,
+        "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
-          "BUY": 174,
-          "SELL": 3,
+          "BUY": 0,
+          "SELL": 0,
           "EXIT": 0
         }
       },
@@ -207001,10 +207001,10 @@
           "name": "Mitsubishi UFJ Financial Group Inc",
           "curr_shares": 131200.0,
           "curr_lots": 131.2,
-          "diff_lots": 1.7,
+          "diff_lots": 0.0,
           "weight": 3.17,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.82
         },
         {
@@ -207012,10 +207012,10 @@
           "name": "Toyota Motor Corp",
           "curr_shares": 103700.0,
           "curr_lots": 103.7,
-          "diff_lots": 1.3,
+          "diff_lots": 0.0,
           "weight": 2.9,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.75
         },
         {
@@ -207023,10 +207023,10 @@
           "name": "Hitachi Ltd",
           "curr_shares": 53700.0,
           "curr_lots": 53.7,
-          "diff_lots": 0.7,
+          "diff_lots": 0.0,
           "weight": 2.49,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.64
         },
         {
@@ -207034,10 +207034,10 @@
           "name": "Sony Corp",
           "curr_shares": 70600.0,
           "curr_lots": 70.6,
-          "diff_lots": 0.8,
+          "diff_lots": 0.0,
           "weight": 2.37,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.61
         },
         {
@@ -207045,10 +207045,10 @@
           "name": "Sumitomo Mitsui Financial Group Inc",
           "curr_shares": 90000.0,
           "curr_lots": 90.0,
-          "diff_lots": 1.1,
+          "diff_lots": 0.0,
           "weight": 2.11,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.55
         },
         {
@@ -207056,10 +207056,10 @@
           "name": "Recruit Holdings Co Ltd",
           "curr_shares": 16300.0,
           "curr_lots": 16.3,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 2.09,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.54
         },
         {
@@ -207067,10 +207067,10 @@
           "name": "Mizuho Financial Group Inc",
           "curr_shares": 28650.0,
           "curr_lots": 28.65,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 1.71,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.44
         },
         {
@@ -207078,10 +207078,10 @@
           "name": "Mitsubishi Corp",
           "curr_shares": 38100.0,
           "curr_lots": 38.1,
-          "diff_lots": 0.5,
+          "diff_lots": 0.0,
           "weight": 1.52,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.39
         },
         {
@@ -207089,10 +207089,10 @@
           "name": "ADVANTEST CORP",
           "curr_shares": 6900.0,
           "curr_lots": 6.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 1.48,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.38
         },
         {
@@ -207100,9 +207100,9 @@
           "name": "Tokio Marine Holdings Inc",
           "curr_shares": 320700.0,
           "curr_lots": 320.7,
-          "diff_lots": 4.1,
+          "diff_lots": 0.0,
           "weight": 1.47,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.38
         },
@@ -207111,9 +207111,9 @@
           "name": "KEYENCE CORP",
           "curr_shares": 11500.0,
           "curr_lots": 11.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 1.42,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.37
         },
@@ -207122,10 +207122,10 @@
           "name": "Tokyo Electron Ltd",
           "curr_shares": 22200.0,
           "curr_lots": 22.2,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 1.43,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.37
         },
         {
@@ -207133,9 +207133,9 @@
           "name": "SoftBank Group Corp",
           "curr_shares": 40600.0,
           "curr_lots": 40.6,
-          "diff_lots": 0.5,
+          "diff_lots": 0.0,
           "weight": 1.45,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.37
         },
@@ -207144,9 +207144,9 @@
           "name": "ITOCHU Corp",
           "curr_shares": 75100.0,
           "curr_lots": 75.1,
-          "diff_lots": 1.0,
+          "diff_lots": 0.0,
           "weight": 1.38,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.36
         },
@@ -207155,9 +207155,9 @@
           "name": "Mitsui & Co Ltd",
           "curr_shares": 31700.0,
           "curr_lots": 31.7,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 1.19,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.31
         },
@@ -207166,9 +207166,9 @@
           "name": "Mitsubishi Heavy Industries Ltd",
           "curr_shares": 40000.0,
           "curr_lots": 40.0,
-          "diff_lots": 0.5,
+          "diff_lots": 0.0,
           "weight": 1.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.28
         },
@@ -207177,9 +207177,9 @@
           "name": "Takeda Pharmaceutical Co Ltd",
           "curr_shares": 19000.0,
           "curr_lots": 19.0,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 1.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.27
         },
@@ -207188,9 +207188,9 @@
           "name": "Nintendo Co Ltd",
           "curr_shares": 14200.0,
           "curr_lots": 14.2,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 1.04,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.27
         },
@@ -207199,9 +207199,9 @@
           "name": "Mitsubishi Electric Corp",
           "curr_shares": 23400.0,
           "curr_lots": 23.4,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.99,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.26
         },
@@ -207210,9 +207210,9 @@
           "name": "KIOXIA HOLDINGS CORP",
           "curr_shares": 13000.0,
           "curr_lots": 13.0,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.91,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.24
         },
@@ -207232,9 +207232,9 @@
           "name": "Shin-Etsu Chemical Co Ltd",
           "curr_shares": 18800.0,
           "curr_lots": 18.8,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.82,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.21
         },
@@ -207243,9 +207243,9 @@
           "name": "Nippon Telegraph & Telephone Corp",
           "curr_shares": 581400.0,
           "curr_lots": 581.4,
-          "diff_lots": 7.3,
+          "diff_lots": 0.0,
           "weight": 0.83,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.21
         },
@@ -207254,9 +207254,9 @@
           "name": "Murata Manufacturing Co Ltd",
           "curr_shares": 18600.0,
           "curr_lots": 18.6,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.78,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.2
         },
@@ -207265,10 +207265,10 @@
           "name": "Hoya Corp",
           "curr_shares": 4000.0,
           "curr_lots": 4.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.78,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.2
         },
         {
@@ -207276,9 +207276,9 @@
           "name": "Sumitomo Corp",
           "curr_shares": 56600.0,
           "curr_lots": 56.6,
-          "diff_lots": 0.7,
+          "diff_lots": 0.0,
           "weight": 0.74,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.19
         },
@@ -207287,9 +207287,9 @@
           "name": "KDDI Corp",
           "curr_shares": 31600.0,
           "curr_lots": 31.6,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.72,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.19
         },
@@ -207298,9 +207298,9 @@
           "name": "NEC Corp",
           "curr_shares": 15100.0,
           "curr_lots": 15.1,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.7,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.18
         },
@@ -207309,9 +207309,9 @@
           "name": "Marubeni Corp",
           "curr_shares": 18400.0,
           "curr_lots": 18.4,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.68,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.18
         },
@@ -207320,9 +207320,9 @@
           "name": "SOFTBANK CORP",
           "curr_shares": 341700.0,
           "curr_lots": 341.7,
-          "diff_lots": 4.3,
+          "diff_lots": 0.0,
           "weight": 0.68,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.18
         },
@@ -207331,9 +207331,9 @@
           "name": "Fujitsu Ltd",
           "curr_shares": 20600.0,
           "curr_lots": 20.6,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.67,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.17
         },
@@ -207342,9 +207342,9 @@
           "name": "Japan Tobacco Inc",
           "curr_shares": 12600.0,
           "curr_lots": 12.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.6,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.16
         },
@@ -207353,9 +207353,9 @@
           "name": "Panasonic Corp",
           "curr_shares": 27100.0,
           "curr_lots": 27.1,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.63,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.16
         },
@@ -207364,9 +207364,9 @@
           "name": "Honda Motor Co Ltd",
           "curr_shares": 42900.0,
           "curr_lots": 42.9,
-          "diff_lots": 0.5,
+          "diff_lots": 0.0,
           "weight": 0.63,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.16
         },
@@ -207375,9 +207375,9 @@
           "name": "MS&AD Insurance Group Holdings Inc",
           "curr_shares": 15300.0,
           "curr_lots": 15.3,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.62,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.16
         },
@@ -207386,9 +207386,9 @@
           "name": "ORIX Corp",
           "curr_shares": 13300.0,
           "curr_lots": 13.3,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.56,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.15
         },
@@ -207397,9 +207397,9 @@
           "name": "Sompo Holdings Inc",
           "curr_shares": 10300.0,
           "curr_lots": 10.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.58,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.15
         },
@@ -207408,9 +207408,9 @@
           "name": "Dai-ichi Life Holdings Inc",
           "curr_shares": 40000.0,
           "curr_lots": 40.0,
-          "diff_lots": 0.5,
+          "diff_lots": 0.0,
           "weight": 0.56,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.15
         },
@@ -207441,9 +207441,9 @@
           "name": "Komatsu Ltd",
           "curr_shares": 10100.0,
           "curr_lots": 10.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.49,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.13
         },
@@ -207452,9 +207452,9 @@
           "name": "FANUC Corp",
           "curr_shares": 10100.0,
           "curr_lots": 10.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.5,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.13
         },
@@ -207463,9 +207463,9 @@
           "name": "Japan Post Bank Co Ltd",
           "curr_shares": 22600.0,
           "curr_lots": 22.6,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.5,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.13
         },
@@ -207474,9 +207474,9 @@
           "name": "Daiichi Sankyo Co Ltd",
           "curr_shares": 19100.0,
           "curr_lots": 19.1,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.46,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.12
         },
@@ -207485,9 +207485,9 @@
           "name": "FUJIFILM Holdings Corp",
           "curr_shares": 13600.0,
           "curr_lots": 13.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.46,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.12
         },
@@ -207496,9 +207496,9 @@
           "name": "Astellas Pharma Inc",
           "curr_shares": 20000.0,
           "curr_lots": 20.0,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.42,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.11
         },
@@ -207507,9 +207507,9 @@
           "name": "RENESAS ELECTRONICS CORP",
           "curr_shares": 20700.0,
           "curr_lots": 20.7,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.41,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.11
         },
@@ -207518,9 +207518,9 @@
           "name": "Mitsubishi Estate Co Ltd",
           "curr_shares": 12400.0,
           "curr_lots": 12.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.42,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.11
         },
@@ -207529,9 +207529,9 @@
           "name": "Chugai Pharmaceutical Co Ltd",
           "curr_shares": 6600.0,
           "curr_lots": 6.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.38,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207540,9 +207540,9 @@
           "name": "Bridgestone Corp",
           "curr_shares": 11200.0,
           "curr_lots": 11.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.39,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207551,9 +207551,9 @@
           "name": "Sumitomo Electric Industries Ltd",
           "curr_shares": 32600.0,
           "curr_lots": 32.6,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.4,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207562,9 +207562,9 @@
           "name": "TDK Corp",
           "curr_shares": 18400.0,
           "curr_lots": 18.4,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.39,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207573,9 +207573,9 @@
           "name": "Canon Inc",
           "curr_shares": 9500.0,
           "curr_lots": 9.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.38,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207584,9 +207584,9 @@
           "name": "Resona Holdings Inc",
           "curr_shares": 25500.0,
           "curr_lots": 25.5,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.39,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207595,9 +207595,9 @@
           "name": "Sumitomo Mitsui Trust Holdings Inc",
           "curr_shares": 30500.0,
           "curr_lots": 30.5,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.39,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207606,9 +207606,9 @@
           "name": "Nomura Holdings Inc",
           "curr_shares": 34100.0,
           "curr_lots": 34.1,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.38,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207617,9 +207617,9 @@
           "name": "Mitsui Fudosan Co Ltd",
           "curr_shares": 29800.0,
           "curr_lots": 29.8,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.38,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207628,9 +207628,9 @@
           "name": "East Japan Railway Co",
           "curr_shares": 11600.0,
           "curr_lots": 11.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.37,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.1
         },
@@ -207639,9 +207639,9 @@
           "name": "AJINOMOTO CO INC",
           "curr_shares": 10000.0,
           "curr_lots": 10.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.34,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
@@ -207650,9 +207650,9 @@
           "name": "Seven & i Holdings Co Ltd",
           "curr_shares": 20200.0,
           "curr_lots": 20.2,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.36,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
@@ -207661,9 +207661,9 @@
           "name": "Oriental Land Co Ltd/Japan",
           "curr_shares": 12800.0,
           "curr_lots": 12.8,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.35,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
@@ -207672,9 +207672,9 @@
           "name": "Nippon Steel & Sumitomo Metal Corp",
           "curr_shares": 59400.0,
           "curr_lots": 59.4,
-          "diff_lots": 0.8,
+          "diff_lots": 0.0,
           "weight": 0.33,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
@@ -207694,9 +207694,9 @@
           "name": "Japan Post Holdings Co Ltd",
           "curr_shares": 20000.0,
           "curr_lots": 20.0,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.36,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
@@ -207705,10 +207705,10 @@
           "name": "SMC CORP",
           "curr_shares": 700.0,
           "curr_lots": 0.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.36,
-          "action": "BUY",
-          "est_trade_bn": 0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
         {
@@ -207716,9 +207716,9 @@
           "name": "Toyota Tsusho Corp",
           "curr_shares": 6700.0,
           "curr_lots": 6.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.33,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.09
         },
@@ -207727,9 +207727,9 @@
           "name": "Kao Corp",
           "curr_shares": 10000.0,
           "curr_lots": 10.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.32,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207738,9 +207738,9 @@
           "name": "Terumo Corp",
           "curr_shares": 14000.0,
           "curr_lots": 14.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.3,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207749,9 +207749,9 @@
           "name": "JXTG Holdings Inc",
           "curr_shares": 31600.0,
           "curr_lots": 31.6,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.3,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207760,9 +207760,9 @@
           "name": "FUJIKURA",
           "curr_shares": 16800.0,
           "curr_lots": 16.8,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.32,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207771,9 +207771,9 @@
           "name": "Denso Corp",
           "curr_shares": 18400.0,
           "curr_lots": 18.4,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.3,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207782,9 +207782,9 @@
           "name": "Suzuki Motor Corp",
           "curr_shares": 18600.0,
           "curr_lots": 18.6,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.32,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207793,9 +207793,9 @@
           "name": "Bandai Namco Holdings Inc",
           "curr_shares": 5600.0,
           "curr_lots": 5.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.32,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207804,9 +207804,9 @@
           "name": "Central Japan Railway Co",
           "curr_shares": 8600.0,
           "curr_lots": 8.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.3,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.08
         },
@@ -207815,9 +207815,9 @@
           "name": "Inpex Corp",
           "curr_shares": 9900.0,
           "curr_lots": 9.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.26,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.07
         },
@@ -207848,9 +207848,9 @@
           "name": "Kyocera Corp",
           "curr_shares": 11200.0,
           "curr_lots": 11.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.26,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.07
         },
@@ -207859,9 +207859,9 @@
           "name": "IHI Corp",
           "curr_shares": 12800.0,
           "curr_lots": 12.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.28,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.07
         },
@@ -207870,9 +207870,9 @@
           "name": "Asics Corp",
           "curr_shares": 8400.0,
           "curr_lots": 8.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.26,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.07
         },
@@ -207892,9 +207892,9 @@
           "name": "Daiwa House Industry Co Ltd",
           "curr_shares": 12500.0,
           "curr_lots": 12.5,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.23,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207903,9 +207903,9 @@
           "name": "Asahi Group Holdings Ltd",
           "curr_shares": 15600.0,
           "curr_lots": 15.6,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.22,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207914,9 +207914,9 @@
           "name": "RESONAC HOLDINGS CORP",
           "curr_shares": 2000.0,
           "curr_lots": 2.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.23,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207925,9 +207925,9 @@
           "name": "Ibiden Co Ltd",
           "curr_shares": 5000.0,
           "curr_lots": 5.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.22,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207936,9 +207936,9 @@
           "name": "Shionogi & Co Ltd",
           "curr_shares": 8400.0,
           "curr_lots": 8.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.22,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207947,9 +207947,9 @@
           "name": "Kubota Corp",
           "curr_shares": 10800.0,
           "curr_lots": 10.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.22,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207958,9 +207958,9 @@
           "name": "Aeon Co Ltd",
           "curr_shares": 26420.0,
           "curr_lots": 26.42,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.24,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207969,9 +207969,9 @@
           "name": "Daiwa Securities Group Inc",
           "curr_shares": 16100.0,
           "curr_lots": 16.1,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.22,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207980,9 +207980,9 @@
           "name": "Japan Exchange Group Inc",
           "curr_shares": 12200.0,
           "curr_lots": 12.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.21,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -207991,9 +207991,9 @@
           "name": "SUMITOMO REALTY & DEVELOPMNT",
           "curr_shares": 7400.0,
           "curr_lots": 7.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.21,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -208002,9 +208002,9 @@
           "name": "Nippon Yusen KK",
           "curr_shares": 4500.0,
           "curr_lots": 4.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.25,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -208013,9 +208013,9 @@
           "name": "Kansai Electric Power Co Inc/The",
           "curr_shares": 11400.0,
           "curr_lots": 11.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.25,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -208024,9 +208024,9 @@
           "name": "Secom Co Ltd",
           "curr_shares": 4100.0,
           "curr_lots": 4.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.25,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.06
         },
@@ -208057,9 +208057,9 @@
           "name": "Kajima Corp",
           "curr_shares": 4600.0,
           "curr_lots": 4.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.18,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208068,9 +208068,9 @@
           "name": "Kirin Holdings Co Ltd",
           "curr_shares": 9000.0,
           "curr_lots": 9.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.21,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208079,9 +208079,9 @@
           "name": "Asahi Kasei Corp",
           "curr_shares": 14800.0,
           "curr_lots": 14.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.19,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208101,9 +208101,9 @@
           "name": "Nitto Denko Corp",
           "curr_shares": 6300.0,
           "curr_lots": 6.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.18,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208112,9 +208112,9 @@
           "name": "RYOHIN KEIKAKU CO LTD",
           "curr_shares": 4900.0,
           "curr_lots": 4.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.18,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208123,9 +208123,9 @@
           "name": "Olympus Corp",
           "curr_shares": 11400.0,
           "curr_lots": 11.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.18,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208134,9 +208134,9 @@
           "name": "T&D Holdings Inc",
           "curr_shares": 5000.0,
           "curr_lots": 5.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.19,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208156,9 +208156,9 @@
           "name": "Chubu Electric Power Co Inc",
           "curr_shares": 8400.0,
           "curr_lots": 8.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.18,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208167,9 +208167,9 @@
           "name": "Tokyo Gas Co Ltd",
           "curr_shares": 3200.0,
           "curr_lots": 3.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.18,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.05
         },
@@ -208189,9 +208189,9 @@
           "name": "Sekisui House Ltd",
           "curr_shares": 6700.0,
           "curr_lots": 6.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.17,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208200,9 +208200,9 @@
           "name": "Toray Industries Inc",
           "curr_shares": 14300.0,
           "curr_lots": 14.3,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.16,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208211,9 +208211,9 @@
           "name": "Yahoo Japan Corp",
           "curr_shares": 32600.0,
           "curr_lots": 32.6,
-          "diff_lots": 0.4,
+          "diff_lots": 0.0,
           "weight": 0.14,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208233,9 +208233,9 @@
           "name": "EBARA CORP",
           "curr_shares": 5100.0,
           "curr_lots": 5.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.15,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208277,9 +208277,9 @@
           "name": "Kawasaki Heavy Industries Ltd",
           "curr_shares": 9000.0,
           "curr_lots": 9.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.14,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208299,9 +208299,9 @@
           "name": "Yamaha Motor Co Ltd",
           "curr_shares": 10500.0,
           "curr_lots": 10.5,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.15,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208321,9 +208321,9 @@
           "name": "Japan Airlines Co Ltd",
           "curr_shares": 5200.0,
           "curr_lots": 5.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.15,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208332,9 +208332,9 @@
           "name": "ANA Holdings Inc",
           "curr_shares": 5400.0,
           "curr_lots": 5.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.15,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.04
         },
@@ -208354,9 +208354,9 @@
           "name": "Shimizu Corp",
           "curr_shares": 5700.0,
           "curr_lots": 5.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208387,9 +208387,9 @@
           "name": "KIKKOMAN CORP",
           "curr_shares": 6900.0,
           "curr_lots": 6.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208398,9 +208398,9 @@
           "name": "Isetan Mitsukoshi Holdings Ltd",
           "curr_shares": 7500.0,
           "curr_lots": 7.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208409,9 +208409,9 @@
           "name": "FOOD & LIFE COS LTD",
           "curr_shares": 2600.0,
           "curr_lots": 2.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208442,9 +208442,9 @@
           "name": "Mitsubishi Chemical Holdings Corp",
           "curr_shares": 14800.0,
           "curr_lots": 14.8,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.12,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208453,9 +208453,9 @@
           "name": "Eisai Co Ltd",
           "curr_shares": 2800.0,
           "curr_lots": 2.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.12,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208464,9 +208464,9 @@
           "name": "Nippon Paint Holdings Co Ltd",
           "curr_shares": 11200.0,
           "curr_lots": 11.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.14,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208475,9 +208475,9 @@
           "name": "JX ADVANCED METALS CORP",
           "curr_shares": 7470.0,
           "curr_lots": 7.47,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208497,9 +208497,9 @@
           "name": "NITERRA CO LTD",
           "curr_shares": 3800.0,
           "curr_lots": 3.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.12,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208508,9 +208508,9 @@
           "name": "JFE Holdings Inc",
           "curr_shares": 7100.0,
           "curr_lots": 7.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208530,9 +208530,9 @@
           "name": "FURUKAWA ELECTRIC CO LTD",
           "curr_shares": 7800.0,
           "curr_lots": 7.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.12,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208541,9 +208541,9 @@
           "name": "SHIZUOKA FINANCIAL GROUP INC",
           "curr_shares": 4600.0,
           "curr_lots": 4.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208552,9 +208552,9 @@
           "name": "Brother Industries Ltd",
           "curr_shares": 2800.0,
           "curr_lots": 2.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208574,9 +208574,9 @@
           "name": "Makita Corp",
           "curr_shares": 2700.0,
           "curr_lots": 2.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208585,9 +208585,9 @@
           "name": "Sysmex Corp",
           "curr_shares": 5800.0,
           "curr_lots": 5.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208596,9 +208596,9 @@
           "name": "足利控股有限公司",
           "curr_shares": 10500.0,
           "curr_lots": 10.5,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208607,9 +208607,9 @@
           "name": "CONCORDIA FINANCIAL GROUP LT",
           "curr_shares": 10800.0,
           "curr_lots": 10.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.13,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208618,9 +208618,9 @@
           "name": "Isuzu Motors Ltd",
           "curr_shares": 6000.0,
           "curr_lots": 6.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208629,9 +208629,9 @@
           "name": "Aisin Seiki Co Ltd",
           "curr_shares": 5200.0,
           "curr_lots": 5.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208640,9 +208640,9 @@
           "name": "PAN PACIFIC INTERNATIONAL HOLD",
           "curr_shares": 22700.0,
           "curr_lots": 22.7,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.13,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208673,9 +208673,9 @@
           "name": "DAINIPPON SCREEN MFG CO LTD",
           "curr_shares": 1700.0,
           "curr_lots": 1.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208684,9 +208684,9 @@
           "name": "Unicharm Corp",
           "curr_shares": 13200.0,
           "curr_lots": 13.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208706,9 +208706,9 @@
           "name": "SBI Holdings Inc/Japan",
           "curr_shares": 6300.0,
           "curr_lots": 6.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.13,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208717,9 +208717,9 @@
           "name": "Mitsubishi UFJ Lease & Finance Co Ltd",
           "curr_shares": 10400.0,
           "curr_lots": 10.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208739,9 +208739,9 @@
           "name": "Hankyu Hanshin Holdings Inc",
           "curr_shares": 2800.0,
           "curr_lots": 2.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208772,9 +208772,9 @@
           "name": "Nitori Holdings Co Ltd",
           "curr_shares": 4100.0,
           "curr_lots": 4.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.11,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.03
         },
@@ -208794,9 +208794,9 @@
           "name": "KANDENKO CO LTD",
           "curr_shares": 1500.0,
           "curr_lots": 1.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208849,9 +208849,9 @@
           "name": "HULIC CO LTD",
           "curr_shares": 6100.0,
           "curr_lots": 6.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.1,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208860,9 +208860,9 @@
           "name": "J Front Retailing Co Ltd",
           "curr_shares": 2600.0,
           "curr_lots": 2.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208871,9 +208871,9 @@
           "name": "MATSUKIYOCOCOKARA & CO",
           "curr_shares": 4200.0,
           "curr_lots": 4.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208882,9 +208882,9 @@
           "name": "SKYLARK HOLDINGS CO LTD",
           "curr_shares": 3100.0,
           "curr_lots": 3.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208893,9 +208893,9 @@
           "name": "東急不動產控股公司",
           "curr_shares": 6300.0,
           "curr_lots": 6.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208926,9 +208926,9 @@
           "name": "Sumitomo Chemical Co Ltd",
           "curr_shares": 18400.0,
           "curr_lots": 18.4,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208948,9 +208948,9 @@
           "name": "Sekisui Chemical Co Ltd",
           "curr_shares": 4200.0,
           "curr_lots": 4.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -208992,9 +208992,9 @@
           "name": "USS Co Ltd",
           "curr_shares": 4900.0,
           "curr_lots": 4.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209003,9 +209003,9 @@
           "name": "Rakuten Inc",
           "curr_shares": 17300.0,
           "curr_lots": 17.3,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.08,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209025,9 +209025,9 @@
           "name": "IDEMITSU KOSAN CO LTD",
           "curr_shares": 8700.0,
           "curr_lots": 8.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.08,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209036,9 +209036,9 @@
           "name": "INFRONEER HOLDINGS INC",
           "curr_shares": 3100.0,
           "curr_lots": 3.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209047,9 +209047,9 @@
           "name": "YOKOHAMA RUBBER CO LTD",
           "curr_shares": 1100.0,
           "curr_lots": 1.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209102,9 +209102,9 @@
           "name": "KYOTO FINANCIAL GROUP INC",
           "curr_shares": 2900.0,
           "curr_lots": 2.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209113,9 +209113,9 @@
           "name": "SANWA HOLDINGS CORP",
           "curr_shares": 2100.0,
           "curr_lots": 2.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209146,9 +209146,9 @@
           "name": "KOKUSAI ELECTRIC CORP",
           "curr_shares": 2300.0,
           "curr_lots": 2.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209201,9 +209201,9 @@
           "name": "AZBIL CORP",
           "curr_shares": 5600.0,
           "curr_lots": 5.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209234,9 +209234,9 @@
           "name": "Hamamatsu Photonics KK",
           "curr_shares": 3300.0,
           "curr_lots": 3.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209256,9 +209256,9 @@
           "name": "Japan Post Insurance Co Ltd",
           "curr_shares": 6000.0,
           "curr_lots": 6.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.08,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209278,9 +209278,9 @@
           "name": "Mazda Motor Corp",
           "curr_shares": 7000.0,
           "curr_lots": 7.0,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209311,9 +209311,9 @@
           "name": "Ricoh Co Ltd",
           "curr_shares": 4500.0,
           "curr_lots": 4.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209344,9 +209344,9 @@
           "name": "Sanrio Co Ltd",
           "curr_shares": 12100.0,
           "curr_lots": 12.1,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.09,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209355,9 +209355,9 @@
           "name": "GUNMA BANK LTD/THE",
           "curr_shares": 3800.0,
           "curr_lots": 3.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209377,9 +209377,9 @@
           "name": "HACHIJUNI BANK LTD/THE",
           "curr_shares": 4700.0,
           "curr_lots": 4.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.08,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209388,9 +209388,9 @@
           "name": "Hokuhoku Financial Group Inc",
           "curr_shares": 13200.0,
           "curr_lots": 13.2,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209399,9 +209399,9 @@
           "name": "Sony Financial Holdings Inc",
           "curr_shares": 69500.0,
           "curr_lots": 69.5,
-          "diff_lots": 0.9,
+          "diff_lots": 0.0,
           "weight": 0.08,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209410,9 +209410,9 @@
           "name": "Tokyu Corp",
           "curr_shares": 5900.0,
           "curr_lots": 5.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209432,9 +209432,9 @@
           "name": "Kintetsu Group Holdings Co Ltd",
           "curr_shares": 2300.0,
           "curr_lots": 2.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209454,9 +209454,9 @@
           "name": "Tokyo Electric Power Co Holdings Inc",
           "curr_shares": 19000.0,
           "curr_lots": 19.0,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 0.07,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.02
         },
@@ -209608,9 +209608,9 @@
           "name": "SUMITOMO FORESTRY CO LTD",
           "curr_shares": 5400.0,
           "curr_lots": 5.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -209685,9 +209685,9 @@
           "name": "TEMP HOLDINGS CO LTD",
           "curr_shares": 21600.0,
           "curr_lots": 21.6,
-          "diff_lots": 0.3,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -209806,9 +209806,9 @@
           "name": "M3 Inc",
           "curr_shares": 4300.0,
           "curr_lots": 4.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -209861,9 +209861,9 @@
           "name": "COCA-COLA WEST CO LTD",
           "curr_shares": 1400.0,
           "curr_lots": 1.4,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -210246,9 +210246,9 @@
           "name": "Oji Holdings Corp",
           "curr_shares": 7900.0,
           "curr_lots": 7.9,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -210543,9 +210543,9 @@
           "name": "Santen Pharmaceutical Co Ltd",
           "curr_shares": 3600.0,
           "curr_lots": 3.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -210686,9 +210686,9 @@
           "name": "CYBERAGENT INC",
           "curr_shares": 4800.0,
           "curr_lots": 4.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -210730,9 +210730,9 @@
           "name": "LION CORP",
           "curr_shares": 2700.0,
           "curr_lots": 2.7,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -210928,9 +210928,9 @@
           "name": "Mitsubishi Materials Corp",
           "curr_shares": 1600.0,
           "curr_lots": 1.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -210961,9 +210961,9 @@
           "name": "CHUGIN FINANCIAL GROUP INC",
           "curr_shares": 1800.0,
           "curr_lots": 1.8,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -211280,10 +211280,10 @@
           "name": "JTEKT Corp",
           "curr_shares": 2300.0,
           "curr_lots": 2.3,
-          "diff_lots": -0.5,
+          "diff_lots": 0.0,
           "weight": 0.04,
-          "action": "SELL",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
         {
@@ -211555,9 +211555,9 @@
           "name": "TOYODA GOSEI CO LTD",
           "curr_shares": 5100.0,
           "curr_lots": 5.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.04,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -211577,10 +211577,10 @@
           "name": "Daishi Hokuetsu Financial Group Inc",
           "curr_shares": 1400.0,
           "curr_lots": 1.4,
-          "diff_lots": -0.2,
+          "diff_lots": 0.0,
           "weight": 0.02,
-          "action": "SELL",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
         {
@@ -212171,9 +212171,9 @@
           "name": "ODAKYU ELECTRIC RAILWAY CO",
           "curr_shares": 3500.0,
           "curr_lots": 3.5,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -212193,9 +212193,9 @@
           "name": "KEISEI ELECTRIC RAILWAY CO",
           "curr_shares": 4100.0,
           "curr_lots": 4.1,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.05,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -212248,9 +212248,9 @@
           "name": "Yamato Holdings Co Ltd",
           "curr_shares": 2300.0,
           "curr_lots": 2.3,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.04,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -212435,9 +212435,9 @@
           "name": "Tohoku Electric Power Co Inc",
           "curr_shares": 5600.0,
           "curr_lots": 5.6,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 0.06,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
@@ -212567,10 +212567,10 @@
           "name": "YAMADA DENKI CO LTD",
           "curr_shares": 6100.0,
           "curr_lots": 6.1,
-          "diff_lots": -3.4,
+          "diff_lots": 0.0,
           "weight": 0.04,
-          "action": "SELL",
-          "est_trade_bn": -0.01,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 0.01
         },
         {
@@ -235844,7 +235844,7 @@
       "etf_name": "富邦印度NIFTY",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 18.93,
       "summary": {
         "net_trade_bn": 0.0,
@@ -236809,7 +236809,7 @@
       "etf_name": "富邦道瓊臺灣優質高息30",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 17.98,
       "summary": {
         "net_trade_bn": 0.0,
@@ -237171,7 +237171,7 @@
       "etf_name": "富邦標普500",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 17.4,
       "summary": {
         "net_trade_bn": 0.0,
@@ -246217,7 +246217,7 @@
       "etf_name": "富邦基因免疫生技",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 16.28,
       "summary": {
         "net_trade_bn": 0.0,
@@ -246225,7 +246225,7 @@
         "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
-          "BUY": 22,
+          "BUY": 0,
           "SELL": 0,
           "EXIT": 0
         }
@@ -246238,7 +246238,7 @@
           "curr_lots": 2.04,
           "diff_lots": 0.0,
           "weight": 4.32,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.7
         },
@@ -246247,9 +246247,9 @@
           "name": "MODERNA INC",
           "curr_shares": 8185.0,
           "curr_lots": 8.19,
-          "diff_lots": 0.01,
+          "diff_lots": 0.0,
           "weight": 4.2,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.68
         },
@@ -246258,9 +246258,9 @@
           "name": "ROCHE HOLDING AG",
           "curr_shares": 4307.0,
           "curr_lots": 4.31,
-          "diff_lots": 0.01,
+          "diff_lots": 0.0,
           "weight": 4.15,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.68
         },
@@ -246269,9 +246269,9 @@
           "name": "SANOFI",
           "curr_shares": 19195.0,
           "curr_lots": 19.2,
-          "diff_lots": 0.02,
+          "diff_lots": 0.0,
           "weight": 4.2,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.68
         },
@@ -246280,9 +246280,9 @@
           "name": "REVOLUTION MEDICINES INC",
           "curr_shares": 11069.0,
           "curr_lots": 11.07,
-          "diff_lots": 0.01,
+          "diff_lots": 0.0,
           "weight": 4.13,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.67
         },
@@ -246291,9 +246291,9 @@
           "name": "EXELIXIS INC",
           "curr_shares": 29487.0,
           "curr_lots": 29.49,
-          "diff_lots": 0.04,
+          "diff_lots": 0.0,
           "weight": 4.02,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.66
         },
@@ -246302,9 +246302,9 @@
           "name": "GSK PLC",
           "curr_shares": 79476.0,
           "curr_lots": 79.48,
-          "diff_lots": 0.09,
+          "diff_lots": 0.0,
           "weight": 3.96,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.65
         },
@@ -246313,9 +246313,9 @@
           "name": "INCYTE CORP",
           "curr_shares": 17226.0,
           "curr_lots": 17.23,
-          "diff_lots": 0.02,
+          "diff_lots": 0.0,
           "weight": 4.0,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.65
         },
@@ -246324,9 +246324,9 @@
           "name": "Takeda Pharmaceutical Co Ltd",
           "curr_shares": 45050.0,
           "curr_lots": 45.05,
-          "diff_lots": 0.1,
+          "diff_lots": 0.0,
           "weight": 3.92,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.64
         },
@@ -246335,9 +246335,9 @@
           "name": "IDEAYA BIOSCIENCES INC",
           "curr_shares": 70833.0,
           "curr_lots": 70.83,
-          "diff_lots": 0.08,
+          "diff_lots": 0.0,
           "weight": 3.88,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.63
         },
@@ -246346,9 +246346,9 @@
           "name": "ABCELLERA BIOLOGICS INC",
           "curr_shares": 166282.0,
           "curr_lots": 166.28,
-          "diff_lots": 0.2,
+          "diff_lots": 0.0,
           "weight": 3.69,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.6
         },
@@ -246359,7 +246359,7 @@
           "curr_lots": 3.42,
           "diff_lots": 0.0,
           "weight": 3.67,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.6
         },
@@ -246368,9 +246368,9 @@
           "name": "IOVANCE BIOTHERAPEUTICS INC",
           "curr_shares": 289600.0,
           "curr_lots": 289.6,
-          "diff_lots": 0.34,
+          "diff_lots": 0.0,
           "weight": 3.69,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.6
         },
@@ -246379,9 +246379,9 @@
           "name": "LEGEND BIOTECH CORP",
           "curr_shares": 107576.0,
           "curr_lots": 107.58,
-          "diff_lots": 0.13,
+          "diff_lots": 0.0,
           "weight": 3.7,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.6
         },
@@ -246390,9 +246390,9 @@
           "name": "CRISPR THERAPEUTICS AG",
           "curr_shares": 44853.0,
           "curr_lots": 44.85,
-          "diff_lots": 0.05,
+          "diff_lots": 0.0,
           "weight": 3.65,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.59
         },
@@ -246401,9 +246401,9 @@
           "name": "BIONTECH SE",
           "curr_shares": 21180.0,
           "curr_lots": 21.18,
-          "diff_lots": 0.03,
+          "diff_lots": 0.0,
           "weight": 3.59,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.58
         },
@@ -246412,9 +246412,9 @@
           "name": "ULTRAGENYX PHARMACEUTICAL INC",
           "curr_shares": 73938.0,
           "curr_lots": 73.94,
-          "diff_lots": 0.09,
+          "diff_lots": 0.0,
           "weight": 2.83,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.46
         },
@@ -246423,9 +246423,9 @@
           "name": "ABLBIO INC",
           "curr_shares": 32808.0,
           "curr_lots": 32.81,
-          "diff_lots": 0.04,
+          "diff_lots": 0.0,
           "weight": 2.58,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.42
         },
@@ -246434,9 +246434,9 @@
           "name": "ARCUS BIOSCIENCES INC",
           "curr_shares": 79122.0,
           "curr_lots": 79.12,
-          "diff_lots": 0.09,
+          "diff_lots": 0.0,
           "weight": 2.52,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.41
         },
@@ -246445,9 +246445,9 @@
           "name": "GENEDX HOLDINGS CORP",
           "curr_shares": 22517.0,
           "curr_lots": 22.52,
-          "diff_lots": 0.03,
+          "diff_lots": 0.0,
           "weight": 2.44,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.4
         },
@@ -246456,9 +246456,9 @@
           "name": "UNIQURE NV",
           "curr_shares": 51782.0,
           "curr_lots": 51.78,
-          "diff_lots": 0.06,
+          "diff_lots": 0.0,
           "weight": 2.03,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.33
         },
@@ -246467,9 +246467,9 @@
           "name": "NOVAVAX INC",
           "curr_shares": 121920.0,
           "curr_lots": 121.92,
-          "diff_lots": 0.14,
+          "diff_lots": 0.0,
           "weight": 1.89,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.31
         },
@@ -247546,7 +247546,7 @@
       "etf_name": "富邦標普美國特別股",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 16.12,
       "summary": {
         "net_trade_bn": 0.0,
@@ -256985,7 +256985,7 @@
       "etf_name": "富邦美國政府債券7-10年期",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 13.07,
       "summary": {
         "net_trade_bn": 0.0,
@@ -258443,7 +258443,7 @@
       "etf_name": "富邦深証100",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 12.71,
       "summary": {
         "net_trade_bn": 0.0,
@@ -259498,7 +259498,7 @@
       "etf_name": "富邦臺灣加權單日反向一倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 11.94,
       "summary": {
         "net_trade_bn": 0.0,
@@ -259506,7 +259506,7 @@
         "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
-          "BUY": 1,
+          "BUY": 0,
           "SELL": 0,
           "EXIT": 0
         }
@@ -259517,9 +259517,9 @@
           "name": "2027/01台股指數期貨",
           "curr_shares": -157.0,
           "curr_lots": -0.16,
-          "diff_lots": 0.01,
+          "diff_lots": 0.0,
           "weight": 100.7,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 12.02
         },
@@ -259969,7 +259969,7 @@
       "etf_name": "富邦NASDAQ-100單日反向一倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 11.52,
       "summary": {
         "net_trade_bn": 0.0,
@@ -259978,7 +259978,7 @@
         "counts": {
           "NEW": 0,
           "BUY": 0,
-          "SELL": 1,
+          "SELL": 0,
           "EXIT": 0
         }
       },
@@ -259988,10 +259988,10 @@
           "name": "2027/03小型那斯達克100指數",
           "curr_shares": -63.0,
           "curr_lots": -0.06,
-          "diff_lots": -0.0,
+          "diff_lots": 0.0,
           "weight": 101.95,
-          "action": "SELL",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 11.75
         },
         {
@@ -260023,7 +260023,7 @@
       "etf_name": "富邦美國政府債券1-3年期",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 11.49,
       "summary": {
         "net_trade_bn": 0.0,
@@ -275088,7 +275088,7 @@
       "etf_name": "富邦環球複合優選收益債主動式",
       "issuer": "富邦投信",
       "category": "active",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 8.71,
       "summary": {
         "net_trade_bn": 0.0,
@@ -276767,7 +276767,7 @@
       "etf_name": "富邦元宇宙",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 7.87,
       "summary": {
         "net_trade_bn": 0.0,
@@ -284558,7 +284558,7 @@
       "etf_name": "富邦日本東証單日正向兩倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 6.28,
       "summary": {
         "net_trade_bn": 0.0,
@@ -285215,7 +285215,7 @@
       "etf_name": "富邦環球動態入息投資級債主動式",
       "issuer": "富邦投信",
       "category": "active",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 6.15,
       "summary": {
         "net_trade_bn": 0.0,
@@ -288762,7 +288762,7 @@
       "etf_name": "富邦富時歐洲",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 5.57,
       "summary": {
         "net_trade_bn": 0.0,
@@ -298877,7 +298877,7 @@
       "etf_name": "富邦彭博優選1-5年非投資等級債券",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 4.93,
       "summary": {
         "net_trade_bn": 0.0,
@@ -301042,7 +301042,7 @@
       "etf_name": "富邦全球入息不動產與基礎建設",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 4.85,
       "summary": {
         "net_trade_bn": 0.0,
@@ -301404,7 +301404,7 @@
       "etf_name": "富邦恒生國企",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 4.79,
       "summary": {
         "net_trade_bn": 0.0,
@@ -305875,7 +305875,7 @@
       "etf_name": "富邦台灣淨零轉型ESG 50",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 4.63,
       "summary": {
         "net_trade_bn": 0.0,
@@ -306479,7 +306479,7 @@
       "etf_name": "富邦印度NIFTY單日正向兩倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 4.31,
       "summary": {
         "net_trade_bn": 0.0,
@@ -307676,7 +307676,7 @@
       "etf_name": "富邦台灣摩根",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 4.04,
       "summary": {
         "net_trade_bn": 0.0,
@@ -308500,7 +308500,7 @@
       "etf_name": "富邦全球ESG綠色電力",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 3.99,
       "summary": {
         "net_trade_bn": 0.0,
@@ -322025,7 +322025,7 @@
       "etf_name": "富邦日本東証單日反向一倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 2.93,
       "summary": {
         "net_trade_bn": 0.0,
@@ -322033,7 +322033,7 @@
         "sell_bn": 0.0,
         "counts": {
           "NEW": 0,
-          "BUY": 1,
+          "BUY": 0,
           "SELL": 0,
           "EXIT": 0
         }
@@ -322057,7 +322057,7 @@
           "curr_lots": -0.03,
           "diff_lots": 0.0,
           "weight": 6.86,
-          "action": "BUY",
+          "action": "HOLD",
           "est_trade_bn": 0.0,
           "market_value_bn": 0.2
         }
@@ -335624,7 +335624,7 @@
       "etf_name": "富邦中國中証中小500",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 1.7,
       "summary": {
         "net_trade_bn": 0.0,
@@ -342153,7 +342153,7 @@
       "etf_name": "富邦上証180單日反向一倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 1.5,
       "summary": {
         "net_trade_bn": 0.0,
@@ -342162,7 +342162,7 @@
         "counts": {
           "NEW": 0,
           "BUY": 0,
-          "SELL": 1,
+          "SELL": 0,
           "EXIT": 0
         }
       },
@@ -342172,10 +342172,10 @@
           "name": "2026/12富時中國A50指數",
           "curr_shares": -316.0,
           "curr_lots": -0.32,
-          "diff_lots": -0.0,
+          "diff_lots": 0.0,
           "weight": 88.47,
-          "action": "SELL",
-          "est_trade_bn": -0.0,
+          "action": "HOLD",
+          "est_trade_bn": 0.0,
           "market_value_bn": 1.33
         },
         {
@@ -348459,7 +348459,7 @@
       "etf_name": "富邦印度NIFTY單日反向一倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 1.2,
       "summary": {
         "net_trade_bn": 0.0,
@@ -348502,7 +348502,7 @@
       "etf_name": "富邦恒生國企單日反向一倍",
       "issuer": "富邦投信",
       "category": "passive",
-      "data_date": "2026-12-25",
+      "data_date": "2026-12-26",
       "aum_bn": 1.19,
       "summary": {
         "net_trade_bn": 0.0,
@@ -384014,7 +384014,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 8.19,
-        "diff_lots": 0.01,
+        "diff_lots": 0.0,
         "market_value_bn": 0.68
       },
       {
@@ -449532,7 +449532,7 @@
         "etf_code": "00670L",
         "etf_name": "富邦NASDAQ-100單日正向兩倍",
         "lots": 1.65,
-        "diff_lots": -0.01,
+        "diff_lots": 0.0,
         "market_value_bn": 308.24
       }
     ],
@@ -452885,7 +452885,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 17.23,
-        "diff_lots": 0.02,
+        "diff_lots": 0.0,
         "market_value_bn": 0.65
       },
       {
@@ -467088,7 +467088,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -467111,7 +467111,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -467127,7 +467127,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.47,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -485847,7 +485847,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.8,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.21
       }
     ],
@@ -485886,7 +485886,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.38
       },
       {
@@ -485930,7 +485930,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 22.2,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.37
       },
       {
@@ -485953,7 +485953,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 14.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -486097,7 +486097,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       },
       {
@@ -486159,7 +486159,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -486941,7 +486941,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 3584.55,
-        "diff_lots": 28.0,
+        "diff_lots": 0.0,
         "market_value_bn": 10.76
       }
     ],
@@ -486950,7 +486950,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 12113.37,
-        "diff_lots": 96.0,
+        "diff_lots": 0.0,
         "market_value_bn": 7.7
       }
     ],
@@ -486959,7 +486959,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 31357.89,
-        "diff_lots": 248.0,
+        "diff_lots": 0.0,
         "market_value_bn": 7.3
       }
     ],
@@ -486968,7 +486968,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 22739.51,
-        "diff_lots": 180.0,
+        "diff_lots": 0.0,
         "market_value_bn": 5.29
       }
     ],
@@ -486977,7 +486977,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 5613.4,
-        "diff_lots": 44.0,
+        "diff_lots": 0.0,
         "market_value_bn": 4.32
       }
     ],
@@ -486986,7 +486986,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 5396.5,
-        "diff_lots": 43.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.7
       }
     ],
@@ -486995,7 +486995,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 2396.0,
-        "diff_lots": 12.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.69
       }
     ],
@@ -487004,7 +487004,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 6327.3,
-        "diff_lots": 32.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.66
       }
     ],
@@ -487013,7 +487013,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 6456.32,
-        "diff_lots": 51.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.62
       }
     ],
@@ -487022,7 +487022,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 4286.7,
-        "diff_lots": 34.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.6
       }
     ],
@@ -487031,7 +487031,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 16579.78,
-        "diff_lots": 131.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.58
       }
     ],
@@ -487040,7 +487040,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 13316.6,
-        "diff_lots": 106.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.43
       }
     ],
@@ -487049,7 +487049,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 1748.4,
-        "diff_lots": 13.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.1
       }
     ],
@@ -487058,7 +487058,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 13199.0,
-        "diff_lots": 105.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.08
       }
     ],
@@ -487067,7 +487067,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 9597.0,
-        "diff_lots": 76.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.06
       }
     ],
@@ -487076,7 +487076,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 8626.4,
-        "diff_lots": 68.0,
+        "diff_lots": 0.0,
         "market_value_bn": 3.05
       }
     ],
@@ -487085,7 +487085,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 1932.6,
-        "diff_lots": 16.0,
+        "diff_lots": 0.0,
         "market_value_bn": 2.33
       }
     ],
@@ -487094,7 +487094,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 6752.78,
-        "diff_lots": 54.0,
+        "diff_lots": 0.0,
         "market_value_bn": 1.9
       }
     ],
@@ -487103,7 +487103,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 14135.7,
-        "diff_lots": 112.0,
+        "diff_lots": 0.0,
         "market_value_bn": 1.85
       }
     ],
@@ -487112,7 +487112,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 6141.95,
-        "diff_lots": 49.0,
+        "diff_lots": 0.0,
         "market_value_bn": 1.8
       }
     ],
@@ -487121,7 +487121,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 3354.56,
-        "diff_lots": 27.0,
+        "diff_lots": 0.0,
         "market_value_bn": 1.0
       }
     ],
@@ -487130,7 +487130,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 6364.01,
-        "diff_lots": 50.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.97
       }
     ],
@@ -487148,7 +487148,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 2984.49,
-        "diff_lots": 23.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.71
       }
     ],
@@ -487157,7 +487157,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 1117.9,
-        "diff_lots": 9.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.69
       }
     ],
@@ -487166,7 +487166,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 4129.15,
-        "diff_lots": 33.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.69
       }
     ],
@@ -487175,7 +487175,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 1011.58,
-        "diff_lots": 8.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.57
       }
     ],
@@ -487184,7 +487184,7 @@
         "etf_code": "00885",
         "etf_name": "富邦富時越南",
         "lots": 906.3,
-        "diff_lots": 7.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.3
       }
     ],
@@ -492116,7 +492116,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 75.1,
-        "diff_lots": 1.0,
+        "diff_lots": 0.0,
         "market_value_bn": 0.36
       }
     ],
@@ -492139,7 +492139,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 31.7,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.31
       }
     ],
@@ -492162,7 +492162,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 38.1,
-        "diff_lots": 0.5,
+        "diff_lots": 0.0,
         "market_value_bn": 0.39
       }
     ],
@@ -492178,7 +492178,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 56.6,
-        "diff_lots": 0.7,
+        "diff_lots": 0.0,
         "market_value_bn": 0.19
       }
     ],
@@ -492201,7 +492201,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.4,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.18
       }
     ],
@@ -492231,7 +492231,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       }
     ],
@@ -492247,7 +492247,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -493218,7 +493218,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 15.3,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.16
       },
       {
@@ -493241,7 +493241,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 320.7,
-        "diff_lots": 4.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.38
       }
     ],
@@ -493353,7 +493353,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 28.65,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.44
       }
     ],
@@ -493369,7 +493369,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.15
       }
     ],
@@ -493502,7 +493502,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 30.5,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       },
       {
@@ -493525,7 +493525,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 40.0,
-        "diff_lots": 0.5,
+        "diff_lots": 0.0,
         "market_value_bn": 0.15
       },
       {
@@ -494098,7 +494098,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 20.7,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.11
       },
       {
@@ -494121,7 +494121,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.2
       }
     ],
@@ -494153,7 +494153,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       },
       {
@@ -494190,7 +494190,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.6,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.2
       },
       {
@@ -494222,7 +494222,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       },
       {
@@ -494418,7 +494418,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 27.1,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.16
       }
     ],
@@ -494457,7 +494457,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.4,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       },
       {
@@ -494535,7 +494535,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.4,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       },
       {
@@ -508543,7 +508543,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 103.7,
-        "diff_lots": 1.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.75
       },
       {
@@ -508566,7 +508566,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 53.7,
-        "diff_lots": 0.7,
+        "diff_lots": 0.0,
         "market_value_bn": 0.64
       }
     ],
@@ -508582,7 +508582,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 70.6,
-        "diff_lots": 0.8,
+        "diff_lots": 0.0,
         "market_value_bn": 0.61
       },
       {
@@ -508605,7 +508605,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 16.3,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.54
       }
     ],
@@ -508637,7 +508637,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 14.2,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.27
       }
     ],
@@ -508653,7 +508653,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 40.0,
-        "diff_lots": 0.5,
+        "diff_lots": 0.0,
         "market_value_bn": 0.28
       }
     ],
@@ -508669,14 +508669,14 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 19.0,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.27
       },
       {
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 45.05,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.64
       },
       {
@@ -508706,7 +508706,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 42.9,
-        "diff_lots": 0.5,
+        "diff_lots": 0.0,
         "market_value_bn": 0.16
       },
       {
@@ -508743,7 +508743,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 15.1,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.18
       },
       {
@@ -508782,7 +508782,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 9.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       },
       {
@@ -508828,7 +508828,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 19.1,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.12
       }
     ],
@@ -508844,7 +508844,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.13
       }
     ],
@@ -508860,7 +508860,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 13.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.12
       }
     ],
@@ -508876,7 +508876,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 20.0,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.11
       },
       {
@@ -508899,7 +508899,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 32.6,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       }
     ],
@@ -508915,7 +508915,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.07
       }
     ],
@@ -508931,7 +508931,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -508947,7 +508947,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 14.3,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       }
     ],
@@ -518694,7 +518694,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 131.2,
-        "diff_lots": 1.7,
+        "diff_lots": 0.0,
         "market_value_bn": 0.82
       },
       {
@@ -518710,7 +518710,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 90.0,
-        "diff_lots": 1.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.55
       },
       {
@@ -518726,7 +518726,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.37
       },
       {
@@ -518749,7 +518749,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 40.6,
-        "diff_lots": 0.5,
+        "diff_lots": 0.0,
         "market_value_bn": 0.37
       }
     ],
@@ -518758,7 +518758,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 23.4,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.26
       }
     ],
@@ -518767,7 +518767,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 13.0,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.24
       },
       {
@@ -518783,7 +518783,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 581.4,
-        "diff_lots": 7.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.21
       }
     ],
@@ -518792,7 +518792,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 31.6,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.19
       }
     ],
@@ -518801,7 +518801,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 341.7,
-        "diff_lots": 4.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.18
       },
       {
@@ -518824,7 +518824,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 20.6,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.17
       }
     ],
@@ -518833,7 +518833,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.16
       },
       {
@@ -518856,7 +518856,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 13.3,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.15
       }
     ],
@@ -518865,7 +518865,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.13
       }
     ],
@@ -518874,7 +518874,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 22.6,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.13
       }
     ],
@@ -518883,7 +518883,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.11
       }
     ],
@@ -518892,7 +518892,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       }
     ],
@@ -518901,7 +518901,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       },
       {
@@ -518931,7 +518931,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 25.5,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       }
     ],
@@ -518940,7 +518940,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 34.1,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       },
       {
@@ -518956,7 +518956,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 29.8,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       }
     ],
@@ -518965,7 +518965,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.1
       }
     ],
@@ -518974,7 +518974,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       }
     ],
@@ -518983,7 +518983,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 20.2,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       },
       {
@@ -518999,7 +518999,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.8,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       }
     ],
@@ -519008,7 +519008,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 59.4,
-        "diff_lots": 0.8,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       },
       {
@@ -519031,7 +519031,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 20.0,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       }
     ],
@@ -519040,7 +519040,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 0.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.09
       }
     ],
@@ -519049,7 +519049,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -519058,7 +519058,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 14.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -519067,7 +519067,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 31.6,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -519076,7 +519076,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 16.8,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -519085,7 +519085,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.6,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -519094,7 +519094,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 8.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.08
       }
     ],
@@ -519103,7 +519103,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 9.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.07
       },
       {
@@ -519128,7 +519128,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.07
       }
     ],
@@ -519137,7 +519137,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 8.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.07
       }
     ],
@@ -519162,7 +519162,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.5,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       },
       {
@@ -519185,7 +519185,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 15.6,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519194,7 +519194,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 8.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519203,7 +519203,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519212,7 +519212,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 26.42,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519221,7 +519221,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 16.1,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       },
       {
@@ -519244,7 +519244,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519253,7 +519253,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519262,7 +519262,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       },
       {
@@ -519299,7 +519299,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       },
       {
@@ -519315,7 +519315,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.06
       }
     ],
@@ -519342,7 +519342,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -519351,7 +519351,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 9.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -519369,7 +519369,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -519378,7 +519378,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -519387,7 +519387,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       },
       {
@@ -519426,7 +519426,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 8.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       },
       {
@@ -519449,7 +519449,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.05
       }
     ],
@@ -519467,7 +519467,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       },
       {
@@ -519490,7 +519490,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 32.6,
-        "diff_lots": 0.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       }
     ],
@@ -519508,7 +519508,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       }
     ],
@@ -519551,7 +519551,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 9.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       }
     ],
@@ -519583,7 +519583,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.5,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       },
       {
@@ -519615,7 +519615,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       }
     ],
@@ -519624,7 +519624,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.04
       }
     ],
@@ -519642,7 +519642,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519660,7 +519660,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519669,7 +519669,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519687,7 +519687,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 14.8,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       },
       {
@@ -519703,7 +519703,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       },
       {
@@ -519719,7 +519719,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 11.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519737,7 +519737,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519746,7 +519746,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       },
       {
@@ -519778,7 +519778,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519787,7 +519787,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519796,7 +519796,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519805,7 +519805,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519814,7 +519814,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.5,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519823,7 +519823,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519832,7 +519832,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       },
       {
@@ -519855,7 +519855,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519864,7 +519864,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 22.7,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519891,7 +519891,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 13.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519909,7 +519909,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519918,7 +519918,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 10.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519936,7 +519936,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -519984,7 +519984,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.03
       }
     ],
@@ -520009,7 +520009,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520054,7 +520054,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -520070,7 +520070,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520079,7 +520079,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520088,7 +520088,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520097,7 +520097,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -520122,7 +520122,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 18.4,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520131,7 +520131,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520181,7 +520181,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520190,7 +520190,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 17.3,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520208,7 +520208,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 8.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -520224,7 +520224,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -520240,7 +520240,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520304,7 +520304,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520313,7 +520313,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520383,7 +520383,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520417,7 +520417,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520435,7 +520435,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520453,7 +520453,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.0,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -520485,7 +520485,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520512,7 +520512,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 12.1,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520521,7 +520521,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520539,7 +520539,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520548,7 +520548,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 13.2,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520557,7 +520557,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 69.5,
-        "diff_lots": 0.9,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520566,7 +520566,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520584,7 +520584,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       }
     ],
@@ -520602,7 +520602,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 19.0,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.02
       },
       {
@@ -520747,7 +520747,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       },
       {
@@ -520824,7 +520824,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 21.6,
-        "diff_lots": 0.3,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       },
       {
@@ -520930,7 +520930,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -520975,7 +520975,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.4,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -521271,7 +521271,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 7.9,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       },
       {
@@ -521534,7 +521534,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -521656,7 +521656,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -521692,7 +521692,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.7,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -521868,7 +521868,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -521886,7 +521886,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.8,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -522189,7 +522189,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.3,
-        "diff_lots": -0.5,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       },
       {
@@ -522468,7 +522468,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -522493,7 +522493,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 1.4,
-        "diff_lots": -0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -522958,7 +522958,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 3.5,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -522976,7 +522976,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 4.1,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -523021,7 +523021,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 2.3,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -523172,7 +523172,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 5.6,
-        "diff_lots": 0.1,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       },
       {
@@ -523294,7 +523294,7 @@
         "etf_code": "00645",
         "etf_name": "富邦日本東証",
         "lots": 6.1,
-        "diff_lots": -3.4,
+        "diff_lots": 0.0,
         "market_value_bn": 0.01
       }
     ],
@@ -534604,7 +534604,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 4.31,
-        "diff_lots": 0.01,
+        "diff_lots": 0.0,
         "market_value_bn": 0.68
       },
       {
@@ -534620,7 +534620,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 19.2,
-        "diff_lots": 0.02,
+        "diff_lots": 0.0,
         "market_value_bn": 0.68
       },
       {
@@ -534650,7 +534650,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 11.07,
-        "diff_lots": 0.01,
+        "diff_lots": 0.0,
         "market_value_bn": 0.67
       },
       {
@@ -534673,7 +534673,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 29.49,
-        "diff_lots": 0.04,
+        "diff_lots": 0.0,
         "market_value_bn": 0.66
       },
       {
@@ -534696,7 +534696,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 79.48,
-        "diff_lots": 0.09,
+        "diff_lots": 0.0,
         "market_value_bn": 0.65
       },
       {
@@ -534719,7 +534719,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 70.83,
-        "diff_lots": 0.08,
+        "diff_lots": 0.0,
         "market_value_bn": 0.63
       },
       {
@@ -534735,7 +534735,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 166.28,
-        "diff_lots": 0.2,
+        "diff_lots": 0.0,
         "market_value_bn": 0.6
       },
       {
@@ -534767,7 +534767,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 289.6,
-        "diff_lots": 0.34,
+        "diff_lots": 0.0,
         "market_value_bn": 0.6
       },
       {
@@ -534783,7 +534783,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 107.58,
-        "diff_lots": 0.13,
+        "diff_lots": 0.0,
         "market_value_bn": 0.6
       }
     ],
@@ -534792,7 +534792,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 44.85,
-        "diff_lots": 0.05,
+        "diff_lots": 0.0,
         "market_value_bn": 0.59
       },
       {
@@ -534815,7 +534815,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 21.18,
-        "diff_lots": 0.03,
+        "diff_lots": 0.0,
         "market_value_bn": 0.58
       },
       {
@@ -534831,7 +534831,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 73.94,
-        "diff_lots": 0.09,
+        "diff_lots": 0.0,
         "market_value_bn": 0.46
       },
       {
@@ -534847,7 +534847,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 32.81,
-        "diff_lots": 0.04,
+        "diff_lots": 0.0,
         "market_value_bn": 0.42
       }
     ],
@@ -534856,7 +534856,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 79.12,
-        "diff_lots": 0.09,
+        "diff_lots": 0.0,
         "market_value_bn": 0.41
       }
     ],
@@ -534865,7 +534865,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 22.52,
-        "diff_lots": 0.03,
+        "diff_lots": 0.0,
         "market_value_bn": 0.4
       },
       {
@@ -534881,7 +534881,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 51.78,
-        "diff_lots": 0.06,
+        "diff_lots": 0.0,
         "market_value_bn": 0.33
       },
       {
@@ -534897,7 +534897,7 @@
         "etf_code": "00897",
         "etf_name": "富邦基因免疫生技",
         "lots": 121.92,
-        "diff_lots": 0.14,
+        "diff_lots": 0.0,
         "market_value_bn": 0.31
       },
       {
@@ -575624,7 +575624,7 @@
     ]
   },
   "issuer_health": {
-    "checked_at": "2026-12-25 15:13:59",
+    "checked_at": "2026-12-25 18:53:31",
     "market_date": "2026-12-28",
     "overall": "warn",
     "alert_count": 0,
