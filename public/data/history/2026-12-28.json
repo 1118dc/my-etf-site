@@ -1,6 +1,6 @@
 {
   "trade_date": "2026-12-28",
-  "updated_at": "2026-12-25 07:13:57",
+  "updated_at": "2026-12-25 10:53:29",
   "available_dates": [
     "2026-12-28",
     "2026-12-24",
@@ -91228,7 +91228,7 @@
         "issued_units": 665541000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:54",
+        "nav_time": "16:27:47",
         "market_region": "歐美"
       }
     },
@@ -105710,7 +105710,7 @@
         "issued_units": 1459613000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "14:57:35",
+        "nav_time": "17:01:00",
         "market_region": "歐美"
       }
     },
@@ -114050,7 +114050,7 @@
         "issued_units": 471268000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:54",
+        "nav_time": "16:27:47",
         "market_region": "歐美"
       }
     },
@@ -167415,13 +167415,13 @@
       ],
       "nav": {
         "market_price": 12.22,
-        "est_nav": 11.97,
+        "est_nav": 11.98,
         "prev_nav": null,
-        "premium_discount_pct": 2.09,
+        "premium_discount_pct": 2.0,
         "issued_units": 454351000.0,
         "units_diff": -1500000.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:55",
+        "nav_time": "16:27:47",
         "market_region": "亞洲"
       }
     },
@@ -168254,7 +168254,7 @@
         "issued_units": 104939000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "14:57:35",
+        "nav_time": "17:01:00",
         "market_region": "全球"
       }
     },
@@ -182743,7 +182743,7 @@
         "issued_units": 112874000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:55",
+        "nav_time": "16:27:47",
         "market_region": "歐美"
       }
     },
@@ -221926,7 +221926,7 @@
         "issued_units": 220690000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "14:57:35",
+        "nav_time": "17:01:00",
         "market_region": "國內"
       }
     },
@@ -230452,7 +230452,7 @@
         "issued_units": 43923000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "14:57:36",
+        "nav_time": "17:01:00",
         "market_region": "國內"
       }
     },
@@ -264406,7 +264406,7 @@
         "issued_units": 161634000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "14:57:35",
+        "nav_time": "17:01:00",
         "market_region": "國內"
       }
     },
@@ -268799,7 +268799,7 @@
         "issued_units": 117271000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:55",
+        "nav_time": "16:27:47",
         "market_region": "歐美"
       }
     },
@@ -285985,7 +285985,7 @@
         "issued_units": 18198000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "14:57:35",
+        "nav_time": "17:01:00",
         "market_region": "歐美"
       }
     },
@@ -330157,7 +330157,7 @@
         "issued_units": 24509000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:01:22",
+        "nav_time": "17:09:52",
         "market_region": "國內"
       }
     },
@@ -331843,13 +331843,13 @@
       ],
       "nav": {
         "market_price": 49.39,
-        "est_nav": 49.5,
+        "est_nav": 49.49,
         "prev_nav": null,
-        "premium_discount_pct": -0.22,
+        "premium_discount_pct": -0.2,
         "issued_units": 4451000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:55",
+        "nav_time": "16:27:47",
         "market_region": "歐美"
       }
     },
@@ -342582,7 +342582,7 @@
         "issued_units": 3792000.0,
         "units_diff": 0.0,
         "nav_date": "2026-12-25",
-        "nav_time": "15:00:54",
+        "nav_time": "16:27:47",
         "market_region": "歐美"
       }
     },
@@ -575624,7 +575624,7 @@
     ]
   },
   "issuer_health": {
-    "checked_at": "2026-12-25 03:55:21",
+    "checked_at": "2026-12-25 15:13:59",
     "market_date": "2026-12-28",
     "overall": "warn",
     "alert_count": 0,
