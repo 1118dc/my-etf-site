@@ -1,7 +1,7 @@
 import json
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -67,7 +67,7 @@ PROVIDERS = [
     amundi,
 ]
 
-
+TW_TZ = timezone(timedelta(hours=8))
 TWSE_URL = "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL"
 TPEX_URL = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
@@ -303,12 +303,33 @@ def main(only_issuers: list[str] | None = None) -> None:
 
     history_dir = OUTPUT_DIR / "history"
     history_dir.mkdir(parents=True, exist_ok=True)
-    latest_date = max((e["data_date"] for e in updated_etfs), default=datetime.now().strftime("%Y-%m-%d"))
-    available_dates = sorted({p.stem for p in history_dir.glob("*.json")} | {latest_date}, reverse=True)
+
+    # 以證交所 MIS 報價日作為「官方最新交易日」（自動避開週末、國定假日與颱風假）
+    now_tw = datetime.now(TW_TZ)
+    today_str = now_tw.strftime("%Y-%m-%d")
+    nav_dates = [
+        e["nav"]["nav_date"]
+        for e in updated_etfs
+        if isinstance(e.get("nav"), dict)
+        and isinstance(e["nav"].get("nav_date"), str)
+        and len(e["nav"]["nav_date"]) == 10
+        and e["nav"]["nav_date"] <= today_str
+    ]
+    latest_trading_date = max(nav_dates, default=today_str)
+
+    valid_etf_dates = [
+        e["data_date"] for e in updated_etfs
+        if e.get("data_date") and e["data_date"] <= latest_trading_date
+    ]
+    latest_date = max(valid_etf_dates, default=latest_trading_date)
+    available_dates = sorted(
+        {p.stem for p in history_dir.glob("*.json") if p.stem <= latest_trading_date} | {latest_date},
+        reverse=True,
+    )
 
     payload = {
         "trade_date": latest_date,
-        "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "updated_at": now_tw.strftime("%Y-%m-%d %H:%M:%S"),
         "available_dates": available_dates,
         "etfs": updated_etfs,
         "stock_to_etf": stock_to_etf,
@@ -319,7 +340,7 @@ def main(only_issuers: list[str] | None = None) -> None:
     text = json.dumps(payload, ensure_ascii=False, indent=2)
     LATEST_PATH.write_text(text, encoding="utf-8")
     (history_dir / f"{latest_date}.json").write_text(text, encoding="utf-8")
-    print(f"[DONE] 已輸出 {len(updated_etfs)} 檔 ETF 真實資料（含淨值與折溢價）！")
+    print(f"[DONE] 已輸出 {len(updated_etfs)} 檔 ETF 真實資料（含淨值與折溢價，交易日 {latest_date}）！")
 
 
 if __name__ == "__main__":

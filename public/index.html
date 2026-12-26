@@ -1290,11 +1290,33 @@
       }
     }
 
+    function getTodayTw() {
+      return new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+    }
+
     function populateDateDropdown(latestData) {
       const sel = document.getElementById('dateSelect');
-      const latestTradeDate = latestData.trade_date || latestData.latest_date || latestData.data_date || '-';
+      const todayTw = getTodayTw();
+      const rawEtfs = Array.isArray(latestData.etfs) ? latestData.etfs : Object.values(latestData.etfs || {});
+
+      // 以證交所 MIS 報價日作為「官方最新交易日」（自動避開週末、國定假日與颱風假）
+      const navDates = rawEtfs
+        .map(e => e.nav && e.nav.nav_date)
+        .filter(d => typeof d === 'string' && d.length === 10 && d <= todayTw)
+        .sort();
+      const latestTradingDate = navDates.length ? navDates[navDates.length - 1] : todayTw;
+
+      let latestTradeDate = latestData.trade_date || latestData.latest_date || latestData.data_date || '-';
+      if (latestTradeDate > latestTradingDate) {
+        const nonFuture = rawEtfs
+          .map(e => e.data_date)
+          .filter(d => typeof d === 'string' && d <= latestTradingDate)
+          .sort();
+        latestTradeDate = nonFuture.length ? nonFuture[nonFuture.length - 1] : latestTradingDate;
+      }
+
       const validDates = (latestData.available_dates || [])
-        .filter(d => typeof d === 'string' && d >= MIN_HISTORY_DATE)
+        .filter(d => typeof d === 'string' && d >= MIN_HISTORY_DATE && d <= latestTradingDate)
         .sort()
         .reverse();
 
