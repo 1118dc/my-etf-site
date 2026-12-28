@@ -75,6 +75,7 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
 BASE_DIR = SCRIPT_DIR.parent
 OUTPUT_DIR = BASE_DIR / "public" / "data"
 LATEST_PATH = OUTPUT_DIR / "latest.json"
+PRICE_CACHE_PATH = OUTPUT_DIR / "prices_cache.json"
 
 
 def parse_float(value: Any, default: float = 0.0) -> float:
@@ -89,10 +90,12 @@ def parse_float(value: Any, default: float = 0.0) -> float:
         return default
 
 
-def fetch_json_with_retry(url: str, retries: int = 3, delay_sec: int = 10) -> list[dict[str, Any]]:
+def fetch_json_with_retry(
+    url: str, retries: int = 3, delay_sec: int = 10, timeout: int = 30
+) -> list[dict[str, Any]]:
     for attempt in range(1, retries + 1):
         try:
-            resp = requests.get(url, headers=HEADERS, timeout=20)
+            resp = requests.get(url, headers=HEADERS, timeout=timeout)
             resp.raise_for_status()
             data = resp.json()
             if isinstance(data, list) and data:
@@ -101,32 +104,72 @@ def fetch_json_with_retry(url: str, retries: int = 3, delay_sec: int = 10) -> li
             print(f"[重試 {attempt}/{retries}] 抓取失敗 {url}：{exc}")
             if attempt < retries:
                 time.sleep(delay_sec)
-    raise RuntimeError(f"無法取得盤後股價，終止更新以保留舊檔：{url}")
+    raise RuntimeError(f"無法取得盤後股價：{url}")
 
 
-def fetch_market_prices_strict() -> dict[str, dict[str, Any]]:
+def fetch_market_prices_safe() -> dict[str, dict[str, Any]]:
+    """分別抓取上市(TWSE)與上櫃(TPEx)盤後價量；若單邊官網異常，自動沿用前次真實快取。"""
     prices: dict[str, dict[str, Any]] = {}
-    for row in fetch_json_with_retry(TWSE_URL):
-        code = str(row.get("Code", "")).strip()
-        if not code:
-            continue
-        close = parse_float(row.get("ClosingPrice"))
-        vol = parse_float(row.get("TradeVolume"))
-        val = parse_float(row.get("TradeValue"))
-        vwap = (val / vol) if vol > 0 else close
-        prices[code] = {"name": str(row.get("Name", "")).strip(), "close": round(close, 2), "vwap": round(vwap, 2)}
+    if PRICE_CACHE_PATH.exists():
+        try:
+            cached = json.loads(PRICE_CACHE_PATH.read_text(encoding="utf-8"))
+            if isinstance(cached, dict):
+                prices.update(cached)
+        except Exception as exc:
+            print(f"[警告] 讀取股價快取失敗，忽略舊快取：{exc}")
 
-    for row in fetch_json_with_retry(TPEX_URL):
-        code = str(row.get("SecuritiesCompanyCode", "")).strip()
-        if not code:
-            continue
-        close = parse_float(row.get("Close"))
-        vol = parse_float(row.get("TradingShares"))
-        val = parse_float(row.get("TransactionAmount"))
-        vwap = (val / vol) if vol > 0 else close
-        prices[code] = {"name": str(row.get("CompanyName", "")).strip(), "close": round(close, 2), "vwap": round(vwap, 2)}
+    twse_ok = False
+    try:
+        for row in fetch_json_with_retry(TWSE_URL):
+            code = str(row.get("Code", "")).strip()
+            if not code:
+                continue
+            close = parse_float(row.get("ClosingPrice"))
+            vol = parse_float(row.get("TradeVolume"))
+            val = parse_float(row.get("TradeValue"))
+            vwap = (val / vol) if vol > 0 else close
+            prices[code] = {
+                "name": str(row.get("Name", "")).strip(),
+                "close": round(close, 2),
+                "vwap": round(vwap, 2),
+            }
+        twse_ok = True
+    except Exception as exc:
+        print(f"[警告] 證交所 TWSE 盤後股價抓取失敗，上市標的沿用快取：{exc}")
 
-    print(f"[OK] 已取得 {len(prices)} 檔台股上市櫃盤後價量")
+    tpex_ok = False
+    try:
+        for row in fetch_json_with_retry(TPEX_URL):
+            code = str(row.get("SecuritiesCompanyCode", "")).strip()
+            if not code:
+                continue
+            close = parse_float(row.get("Close"))
+            vol = parse_float(row.get("TradingShares"))
+            val = parse_float(row.get("TransactionAmount"))
+            vwap = (val / vol) if vol > 0 else close
+            prices[code] = {
+                "name": str(row.get("CompanyName", "")).strip(),
+                "close": round(close, 2),
+                "vwap": round(vwap, 2),
+            }
+        tpex_ok = True
+    except Exception as exc:
+        print(f"[警告] 櫃買中心 TPEx 盤後股價抓取失敗，上櫃標的沿用快取：{exc}")
+
+    if not prices:
+        raise RuntimeError("無法取得任何盤後股價且無快取，終止更新以保留舊檔")
+
+    if twse_ok or tpex_ok:
+        OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+        PRICE_CACHE_PATH.write_text(
+            json.dumps(prices, ensure_ascii=False, separators=(",", ":")),
+            encoding="utf-8",
+        )
+
+    print(
+        f"[OK] 已備妥 {len(prices)} 檔台股上市櫃盤後價量"
+        f"（TWSE={'即時' if twse_ok else '快取'}, TPEx={'即時' if tpex_ok else '快取'}）"
+    )
     return prices
 
 
@@ -230,7 +273,7 @@ def main(only_issuers: list[str] | None = None) -> None:
     prev_payload = json.loads(LATEST_PATH.read_text(encoding="utf-8")) if LATEST_PATH.exists() else {}
     prev_etf_map = {e["etf_code"]: e for e in prev_payload.get("etfs", [])}
 
-    prices = fetch_market_prices_strict()
+    prices = fetch_market_prices_safe()
     nav_map = fetch_nav_safe()
 
     # 若指定 only_issuers，僅跑指定投信（支援模組名如 "amundi" 或中文名如 "東方匯理投信"），其餘沿用舊檔
